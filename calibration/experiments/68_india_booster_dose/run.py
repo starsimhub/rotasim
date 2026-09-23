@@ -81,6 +81,20 @@ def compute_booster(args):
                 booster_take=booster_take, coverage=coverage, ir=ir, pct=pct)
 
 
+def rollup_ve(ir, pct, ir_u, idx):
+    """Population-weighted VE over a SUBSET of the 5 canonical age bins
+    (weights = the vaccinated-equilibrium pct_of_pop for those bins only,
+    renormalized) -- e.g. '<2y' (idx 0,1,2) or '6-23m' (idx 1,2), the bands
+    AK's real-world India VE analysis reports on, so model output is
+    directly comparable to that empirical anchor rather than only to the
+    full-population number."""
+    w = np.array([pct[i] for i in idx]); w = w / w.sum()
+    ir_v = np.array([ir[i] for i in idx]); ir_uv = np.array([ir_u[i] for i in idx])
+    return 1 - float(np.dot(w, ir_v)) / float(np.dot(w, ir_uv))
+
+
+ROLLUP_BINS = {'<2y (pop-weighted)': [0, 1, 2], '6-23m (pop-weighted)': [1, 2]}
+
 UNVAX_RAW = OUT_DIR / 'unvax_raw.jsonl'
 BOOSTER_RAW = OUT_DIR / 'booster_raw.jsonl'
 
@@ -143,6 +157,10 @@ if __name__ == '__main__':
         rows_out.append(dict(seed=seed, logL=SEED_LOGL[seed], timing=timing, primary_take=ptake,
                               booster_take=btake, coverage=cov, age_bin='ALL (population-wide)',
                               pop_impact_ve=overall_ve))
+        for label, idx in ROLLUP_BINS.items():
+            rows_out.append(dict(seed=seed, logL=SEED_LOGL[seed], timing=timing, primary_take=ptake,
+                                  booster_take=btake, coverage=cov, age_bin=label,
+                                  pop_impact_ve=rollup_ve(ir_b, pct_b, ir_unvax, idx)))
 
     df = pd.DataFrame(rows_out)
     df.to_csv(OUT_DIR / 'booster_results.csv', index=False)
@@ -174,6 +192,9 @@ if __name__ == '__main__':
             rows_nb.append(dict(seed=seed, primary_take=ptake, coverage=cov, age_bin=label, pop_impact_ve=ve))
         rows_nb.append(dict(seed=seed, primary_take=ptake, coverage=cov,
                              age_bin='ALL (population-wide)', pop_impact_ve=overall_ve))
+        for label, idx in ROLLUP_BINS.items():
+            rows_nb.append(dict(seed=seed, primary_take=ptake, coverage=cov, age_bin=label,
+                                 pop_impact_ve=rollup_ve(ir_b, pct_b, ir_unvax, idx)))
     df_nb = pd.DataFrame(rows_nb)
     df_nb.to_csv(OUT_DIR / 'noboost_reference.csv', index=False)
     print(f"Saved outputs/noboost_reference.csv ({len(df_nb)} rows)")

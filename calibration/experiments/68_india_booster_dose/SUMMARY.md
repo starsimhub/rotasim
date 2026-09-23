@@ -7,11 +7,34 @@ vs 9mo) barely matters population-wide, but matters specifically for the 6-11m a
 bin — the earlier timing protects that bin's incidence peak more directly. Coverage
 remains the dominant lever, as in exp63.
 
-| Scenario (coverage=0.664, primary take=0.5, booster take=0.85) | Overall pop. VE |
-|---|---|
-| No booster (primary series only) | 32.9% |
-| + booster @ 6mo | 52.4% [49.3, 64.7] (min-max, 6 ridge draws) |
-| + booster @ 9mo | 52.3% |
+| Scenario (coverage=0.664, primary take=0.5, booster take=0.85) | Overall (all ages) pop. VE | Under-2 pop. VE | 6-23m pop. VE |
+|---|---|---|---|
+| No booster (primary series only) | 32.9% | 44.2% [39.1, 55.6] | 45.6% [40.1, 57.1] |
+| + booster @ 6mo | 52.4% [49.3, 64.7] | 65.3% [59.7, 76.8] | 68.3% [62.2, 79.5] |
+| + booster @ 9mo | 52.3% | — | — |
+
+**"Overall (all ages)" is population-wide, dominated by the `36m+` bin (~95% of the
+modeled birth-to-death population at demographic equilibrium) — NOT restricted to
+young children.** The under-2 and 6-23m columns (population-weighted over just
+`<6m`+`6-11m`+`12-23m`, or `6-11m`+`12-23m`, respectively) are consistently
+~10-15 points higher, the same "population-wide framing understates child impact"
+lesson exp62/63 already established for the primary series alone. `run.py` now
+saves both rollups (`age_bin` = `<2y (pop-weighted)` / `6-23m (pop-weighted)`) as
+standing output rows for every scenario, not just this reference point.
+
+**Validation check against AK's real-world India VE analysis.** AK's own
+per-age-band VE estimates for the *actual* Rotavac primary series (not this ODE
+model) found 6-23m VE a little under 40%. The model's no-booster 6-23m VE across the
+primary-take sweep: 36.8% (take=0.40) / 45.6% (take=0.50) / 54.0% (take=0.60) — the
+real-world figure lands almost exactly on the model's take=0.40 prediction, at the
+low end of the swept range rather than the middle (take=0.50) used in the headline
+table above. This is a genuinely useful cross-check two ways: (1) it corroborates
+that primary-series take really is closer to the low end of the 0.40-0.60 sweep,
+consistent with AK's stated belief going into this experiment that take is "likely
+closer to 50%" but perhaps even a bit lower; (2) it's independent validation that
+the model's *mechanism* (not just its fitted natural-history parameters) produces
+realistic real-world VE magnitudes without any tuning specifically to this target —
+this comparison was not a calibration target anywhere in the exp57-68 arc.
 
 Incremental impact from adding the booster (avg over primary_take × coverage, at
 booster_take=0.85): **+19-23 percentage points** in every age bin except `<6m`
