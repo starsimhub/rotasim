@@ -95,12 +95,19 @@ happened.
 
 ## Addendum (per AK): visual diagnostic of the confirmed best fit
 
-![exp71's best-seed fit (logL=-260.43, the confirmed near-global optimum) vs. real MAL-ED India data. IR-by-age fits closely; the survival curve shows the mechanism of the miss precisely — the decline rate through 12-21 months is too slow, reaching Q25 at 21mo instead of 15.1mo](figures/best_fit_vs_data.png)
+![exp71's best-seed fit (logL=-260.43, the confirmed near-global optimum) vs. real MAL-ED India data, including the real Kaplan-Meier survival curve (individual-level ages, not just the Q25 summary). The model tracks the real curve almost exactly through ~12 months, then the real data drops sharply and plateaus while the model keeps declining smoothly](figures/best_fit_vs_data.png)
 
 The IR-by-age fit is close (`<6m` 0.375 vs 0.396, `6-11m` 1.870 vs 1.706,
 `12-23m` 0.558 vs 0.609) — this is NOT a model that's obviously broken
-everywhere. The miss is localized: the survival curve's slope through
-12-21 months is too shallow, so it crosses the 75th-percentile line 6
-months late. This narrows the diagnostic question considerably — it's not
-"the model is wrong," it's "something specific to the 12-21 month
-detection/reinfection window is off."
+everywhere. Plotting the real Kaplan-Meier curve (not just the Q25 point)
+localizes the miss precisely: the model matches the real data closely
+through ~12 months, then the **real data shows a sharp drop right at 12
+months followed by a plateau** (very few new first-detections 12-23mo),
+while the **model keeps declining smoothly with no such break**. That
+12-month location is exactly where MAL-ED's stool-collection protocol
+switches from monthly to quarterly — a real, known discontinuity in
+detection power that the model's `det_asymp_of_age_months` function
+already encodes (detection probability drops from ~36% to ~12% for
+asymptomatic infections at that exact age). This is a strong, visually
+precise lead for the detection-model diagnostic proposed as next steps
+below, not just IR-by-age fitting closely in general.
