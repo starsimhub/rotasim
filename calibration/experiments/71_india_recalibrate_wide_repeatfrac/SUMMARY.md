@@ -92,3 +92,15 @@ happened.
   resolve — exp71 confirms the tension is real, but doesn't diagnose *why*,
   which is exactly where the multi-year arc (exp31-61) already was before
   exp69/70/71.
+
+## Addendum (per AK): visual diagnostic of the confirmed best fit
+
+![exp71's best-seed fit (logL=-260.43, the confirmed near-global optimum) vs. real MAL-ED India data. IR-by-age fits closely; the survival curve shows the mechanism of the miss precisely — the decline rate through 12-21 months is too slow, reaching Q25 at 21mo instead of 15.1mo](figures/best_fit_vs_data.png)
+
+The IR-by-age fit is close (`<6m` 0.375 vs 0.396, `6-11m` 1.870 vs 1.706,
+`12-23m` 0.558 vs 0.609) — this is NOT a model that's obviously broken
+everywhere. The miss is localized: the survival curve's slope through
+12-21 months is too shallow, so it crosses the 75th-percentile line 6
+months late. This narrows the diagnostic question considerably — it's not
+"the model is wrong," it's "something specific to the 12-21 month
+detection/reinfection window is off."
