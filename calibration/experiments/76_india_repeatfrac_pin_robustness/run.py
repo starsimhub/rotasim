@@ -1,0 +1,31 @@
+"""Exp 76 orchestrator -- runs `run_one_seed.py <seed>` as a fresh OS
+process per seed (exp58's documented fd fix). Same 6 seeds as
+exp58/71/74/75.
+"""
+import pathlib, subprocess, sys, time, json
+
+HERE = pathlib.Path(__file__).resolve().parent
+WORKER = HERE / 'run_one_seed.py'
+RUNS_FILE = HERE / 'outputs' / 'seed_runs.jsonl'
+
+SEEDS = [20260817, 1, 2, 3, 4, 5]
+
+if __name__ == '__main__':
+    done = set()
+    if RUNS_FILE.exists():
+        done = {json.loads(l)['seed'] for l in RUNS_FILE.open()}
+        print(f"Resuming: seeds already completed = {sorted(done)}")
+
+    for seed in SEEDS:
+        if seed in done:
+            print(f"seed {seed}: already in {RUNS_FILE.name}, skipping")
+            continue
+        t0 = time.time()
+        r = subprocess.run([sys.executable, str(WORKER), str(seed)])
+        dt = time.time() - t0
+        if r.returncode != 0:
+            print(f"\n!!! seed {seed} FAILED (rc={r.returncode}) after {dt:.0f}s -- continuing")
+        else:
+            print(f"\nseed {seed} subprocess finished cleanly [{dt:.0f}s]")
+
+    print("\nAll seeds attempted.")
