@@ -1,6 +1,36 @@
 # Cross-setting symptom-model selection and the India VE identifiability problem
 
-*Status update, 2026-08-18.*
+*Status update, 2026-08-18. Updated 2026-10-15 — see the note immediately
+below and the refreshed parameter table further down; the rest of this
+document is left as the historical record and should be read with that
+update in mind.*
+
+## Update, 2026-10-15: Bangladesh model selection resolved — `age_binned` adopted
+
+The "genuinely non-identifiable" verdict in the table below was reached
+via the stochastic ABM/HM pipeline's posterior-mixing behavior (ESS,
+credible-interval overlap on VE) — a different kind of evidence from a
+clean peak-likelihood comparison. Bangladesh's full exp57-95 ODE arc
+(natural history through population-impact/booster, both structures
+carried in parallel throughout per the original non-identifiability
+finding) has since completed, and the peak-fit comparison **is** decisive
+and was decisive from the start: `age_binned` beats `infnum` by ~18-19
+log-units at every stage checked (exp64/65: ~19; exp89, after the
+visit-binned survival-likelihood correction: -183.5 vs. -201.5, ~18).
+Shown visually in `experiments/89_bangladesh_visit_binned_survival/figures/fit_vs_data_both_models.png`:
+`age_binned` nails the real 6-11m incidence peak (5.77 vs. target 5.37);
+`infnum` structurally cannot (3.16), for the same mechanistic reason
+India's `infnum` fit fails (order-keyed symptom probability can't target
+a specific age when a given age bin is a mix of infection orders).
+
+**Resolution: these are different questions, not a contradiction** (the
+same resolution India's exp52 reached for its own version of this
+question) — "which structure fits best" and "are the two structures
+posterior-non-identifiable" can both be true. Per AK's decision
+(2026-10-15), **Bangladesh now adopts `age_binned` as its primary model
+going forward**, on the strength of the peak-fit evidence. `infnum`'s
+fits remain on record (exp65/89/92-95) for comparison but are no longer
+carried forward as a co-equal candidate for future Bangladesh work.
 
 ## Project context
 
@@ -26,7 +56,7 @@ India.
 | Site | Result | Evidence |
 |---|---|---|
 | **UK** | **Infnum decisively required.** Every age-based structure tested fails by a wide margin. | exp28: clean 4-model head-to-head (infnum, age-quadratic, age_binned, age_and_infection) against real UK surveillance (England & Wales 2008-2012, N=3,498). Deviance: infnum 49-63 vs age_binned 544-614 (**NROY emptied — a fit failure**, not just worse), age-quadratic 834-856, age_and_infection 598-710. Infnum wins by **>10x**. |
-| **Bangladesh** | **Genuinely non-identifiable between the two structures** — not a clean win either way. | exp18-27 (HM, corrected maternal): infnum gets higher ESS (107.9) than age_binned (61.5), but both are "usable." exp20 (VE comparison over that same matched pair): *"pre-vaccine data alone cannot decisively distinguish the two models' achieved VE"* — infnum's median VE is ~1.7x higher, but 95% credible intervals overlap. exp29 (icddr,b Dhaka external validation): both models reproduce the observed risk peak — doesn't discriminate. exp28 states it directly: *"The MAL-ED Bangladesh birth cohort could not discriminate the symptom structure."* (An earlier, differently-parameterized test, exp09, had favored age decisively — that result used an older age form and does not survive the later re-test with the canonical `age_binned` structure.) |
+| **Bangladesh** | **Non-identifiable on posterior-mixing grounds (ABM/HM), but decisively `age_binned`-favored on peak-likelihood grounds — `age_binned` ADOPTED 2026-10-15, see the update note above.** | exp18-27 (HM, corrected maternal): infnum gets higher ESS (107.9) than age_binned (61.5), but both are "usable." exp20 (VE comparison over that same matched pair): *"pre-vaccine data alone cannot decisively distinguish the two models' achieved VE"* — infnum's median VE is ~1.7x higher, but 95% credible intervals overlap. exp29 (icddr,b Dhaka external validation): both models reproduce the observed risk peak — doesn't discriminate. exp28 states it directly: *"The MAL-ED Bangladesh birth cohort could not discriminate the symptom structure."* (An earlier, differently-parameterized test, exp09, had favored age decisively — that result used an older age form and does not survive the later re-test with the canonical `age_binned` structure.) **Later, independent ODE direct-fit evidence (exp64/65, exp89) found `age_binned` decisively beats `infnum` on peak likelihood by ~18-19 log-units, every time checked** — a different axis (best achievable fit, not posterior mixing) from the ABM/HM non-identifiability finding; both are true simultaneously, and AK adopted `age_binned` going forward on this basis. |
 | **India (Vellore)** | **age_binned decisively required**, confirmed twice — once in the original ABM/HM arc, and independently in a new, much faster ODE pipeline built this week. | Original arc (exp31-52, ABM/HM): every attempt to fit India under `infnum` hit the same &lt;6m/6-11m incidence-shape failure that `age_binned` eventually resolved. New confirmation (exp57-59, ODE direct-fit — see below): `age_binned`'s best fit (logL -284.2 to -284.7 across 6 seeds) beats `infnum`'s (-293.4 to -293.8 across 6 seeds) by **~9 log-units**, both equally stable. Visibly, infnum's best fit is a nearly flat IR-by-age curve that cannot reproduce the real, sharp 6-11m incidence peak — order-keyed symptom probability can't target a specific age the way age-keyed probability can. |
 
 ## Fitted parameters across sites
@@ -68,7 +98,62 @@ Bangladesh incidence peak. `base_beta` is kept in the tables for
 completeness, but `foi_eq` is the row to trust for a cross-site
 transmission-intensity comparison.
 
-### India vs Bangladesh, `age_binned` (both ODE, exp58 vs exp64, median [range across 6 seeds])
+### UPDATED, 2026-10-15: India vs Bangladesh, `age_binned`, under each site's visit-binned-survival-corrected likelihood (exp74 vs exp89, best [range across 6 seeds])
+
+Both sites' original exp58/exp64 fits (table below, kept for the
+historical record) used a survival-likelihood bug that over-penalized
+quarterly-resolution detections (1-month bins applied everywhere, vs.
+MAL-ED's real monthly-then-quarterly protocol). India's exp74 and
+Bangladesh's exp89 both fix this (India's exp69-77 diagnostic arc;
+Bangladesh's exp89, directly porting India's fix) — this table is the
+current, trustworthy comparison; the exp58/exp64 table below it is
+superseded for any specific parameter value (the qualitative findings
+beneath both tables still hold).
+
+| Parameter | India (exp74) | Bangladesh (exp89, `age_binned`, now primary) |
+|---|---|---|
+| `base_beta` (derived, see caveat above) | 0.311 [0.169, 0.311] | 0.086 [0.080, 0.518] |
+| **`foi_eq`** (derived — the trustworthy comparison) | **0.00141 [0.00127, 0.00147]** | **0.00403 [0.00403, 0.00431]** |
+| `sus_after_1` | 0.980 [0.859, 0.994] | **1.000** [0.998, 1.000] |
+| `sus_r2` (ratio, order-1->2) | 0.033 [0.033, 0.754] | **1.000** [0.562, 1.000] |
+| `sus_r3` (ratio, order-2->3+) | 0.287 [0.015, 0.350] | 0.295 [0.021, 0.385] |
+| `maternal_efficacy` | 0.519 [0.505, 0.521] | 0.500 [0.500, 0.507] |
+| `maternal_titer_median` (derived) | 4.05 [4.05, 4.34] | 4.00 [4.00, 5.61] |
+| `titer_half_life_days` | 25.2 [25.0, 27.2] | 28.9 [25.8, 29.3] |
+| `titer_gsd` / `hill_slope` | 2.77 / 7.98 | 2.89 / 3.44 |
+| `p_symp_age_<6m` | **0.167** [0.147, 0.205] | **0.332** [0.319, 0.336] |
+| `p_symp_age_6-11m` (the peak bin) | **0.736** [0.680, 0.886] | **0.998** [0.981, 1.000] |
+| `p_symp_age_12m+` | 0.282 [0.234, 0.282] | 0.458 [0.458, 0.527] |
+
+**What changed vs. the original (exp58/exp64) numbers below, and what
+didn't:**
+- **Bangladesh's force-of-infection gap widened slightly, in the same
+  direction**: `foi_eq` now ~2.9x India's (0.00403 vs 0.00141), vs. the
+  original ~2.2x — the corrected likelihood sharpened this real
+  cross-site difference rather than explaining it away.
+- **`sus_after_1`/`sus_r2` pin even harder at their 1.0 ceiling for
+  Bangladesh** under the correction (both were already near-ceiling
+  before) — still the cleanest, most structure-independent signal in
+  the whole comparison: Bangladesh's data wants essentially zero
+  protection from the first 1-2 infections, India wants (`sus_after_1`)
+  a modest reduction and (`sus_r2`, at its own best point) a much
+  stronger one, though `sus_r2`'s wide range for India (0.033-0.754)
+  means that strong-protection point estimate is not tightly pinned by
+  the natural-history data alone (same ridge caveat as always).
+- **`sus_r3` is now nearly IDENTICAL between sites as a raw parameter**
+  (0.287 vs. 0.295) — notably different from the framing in exp89's own
+  SUMMARY ("Bangladesh's floor is still clearly higher than India's,
+  worst case 0.19-0.33 vs 0.058"), which was about a *different*,
+  derived quantity (the equilibrium age-structured population model's
+  compartment-fraction floor, not this cohort-fit `sus_r3` ratio
+  directly) — don't conflate the two when citing either number.
+- **Bangladesh's symptom-detection probabilities rose further** across
+  all three age bins (6-11m now 0.998, essentially saturated, vs. the
+  original 0.999 — already near-ceiling; <6m 0.332 vs. 0.328; 12m+ 0.458
+  vs. 0.457) — consistent with, not contradicting, the original finding.
+- Maternal parameters remain close across sites, as before.
+
+### India vs Bangladesh, `age_binned` (both ODE, exp58 vs exp64, median [range across 6 seeds]) — SUPERSEDED, see table above
 
 | Parameter | India (exp58) | Bangladesh (exp64) |
 |---|---|---|
@@ -236,10 +321,17 @@ actually touches** — it isn't a general fix for the ridge.
 
 ## Bottom line for the cross-setting question
 
+*(Original framing below predates the 2026-10-15 update; Bangladesh's
+row should now be read as "age-based severity decisively wins on peak
+fit, though the two structures remain non-identifiable on ABM/HM
+posterior-mixing grounds" — see the update note at the top.)*
+
 The three sites appear to need genuinely different symptom/immune
 structures — not the same model with different parameters. UK requires
 infection-number-based severity; India requires age-based severity;
-Bangladesh's pre-vaccine data cannot distinguish the two. That heterogeneity
+Bangladesh's pre-vaccine data cannot distinguish the two on posterior-
+mixing grounds, though `age_binned` is the clear peak-fit winner and is
+now Bangladesh's adopted model. That heterogeneity
 is itself informative for the achieved-VE-gradient question this project is
 built around — but for India specifically, the added finding that natural-
 history model selection doesn't identify vaccine impact means any single-
