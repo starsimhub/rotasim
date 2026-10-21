@@ -91,3 +91,19 @@ Options: (a) refit infnum with P(symptomatic) constrained non-increasing
 in order; (b) decouple the vaccine from the symptom-order counter (dose
 advances susceptibility order only); (c) report all-infection impact as
 primary for infnum. Then build the 2-dose booster model.
+
+## Addendum (2026-10-21): reconciling exp97's ~45% direct VE with exp98's ~26%
+
+Cohort model, exp97 infnum seeds, one change at a time (medians):
+exp97's estimand (direct, coverage 1.0, 10wk-12mo) 44.7% → window 0-24mo
+38.2% → coverage 0.89 (no herd) 34.0% → exp98 population model ~26%. About
+half the gap is estimand (age window, coverage); the rest is the population
+model's coarse exponential-aging bins (its pre-vaccine distribution
+underweights 6-11mo, where VE is highest). Herd and aging not separately
+isolated.
+
+Per-age direct VE in exp97's own cohort fit: **<6m −27%**, 6-11m 66%,
+12-23m 70%. exp97's match to Madhi's 49.4% was an average of negative
+early-infancy VE (the order-2 symptom artifact) and strongly positive VE
+after 6mo — right aggregate number, wrong age profile. Real data show a
+large infant reduction (<6m case share −20 pts). Motivates exp99.
