@@ -74,3 +74,19 @@ ridge and exp61/77/82/83's India ridges played for those sites.
 booster work until all 4 sites (UK, India, Bangladesh, Malawi) have a
 consistent ODE-pipeline natural-history baseline — UK's ODE refit is
 queued next (see `project_malawi_surveillance_2026_10` memory).
+
+## Correction (2026-10-21, added after plotting — original text above left as written)
+
+![A: achieved VE per seed vs Madhi target; B/C: sus_r2 vs sus_r3 per seed, exp96 unconstrained (open) vs exp97 VE-constrained (filled)](figures/ve_and_ridge_narrowing.png)
+
+The "~36% / ~56% narrower" figures above are **min-max ranges over 6
+seeds and are driven by single points**, so they overstate the effect.
+Panel C shows most of exp96's unconstrained `infnum` seeds were *already*
+clustered near `sus_r2≈0.3, sus_r3≈0`; the wide unconstrained range came
+almost entirely from one outlier seed at (0.06, 0.70). The VE constraint
+removes that low-`sus_r2`/high-`sus_r3` corner, but exp97 has its own
+outlier at (0.46, 0.31). Accurate reading: **the VE constraint rules out
+one corner of the ridge rather than broadly tightening it.** It is not
+the strong `sus_r3` identifiability gain the text above claims. The
+model-selection conclusion is unaffected (`age_binned` cannot reach the
+VE target; `infnum` reaches it at ~0 natural-history cost).
