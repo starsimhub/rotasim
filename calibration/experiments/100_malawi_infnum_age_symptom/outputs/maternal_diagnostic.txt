@@ -1,0 +1,12 @@
+site/fit : mean maternal duration range over seeds (d) | frac still maternally immune at dose ages (min-max over seeds)
+Bangladesh exp92 infnum               :    30-   34 d | 42d=0.15-0.25, 70d=0.01-0.02, 98d=0.00-0.00
+Bangladesh exp92 age_binned           :    28-   33 d | 42d=0.12-0.22, 70d=0.00-0.01, 98d=0.00-0.00
+India exp83                           :    26-   30 d | 42d=0.08-0.15, 70d=0.00-0.00, 98d=0.00-0.00
+Malawi infnum exp97 (unconstrained)   :    31-   34 d | 42d=0.17-0.25, 70d=0.01-0.02
+Malawi age_binned exp97               :    83-   90 d | 42d=0.91-0.93, 70d=0.60-0.67
+Malawi infnum exp99 monotone (ve)     :   114-  117 d | 42d=0.97-0.98, 70d=0.83-0.84
+Malawi infnum+age exp100 (ve)         :    92-  114 d | 42d=0.94-0.97, 70d=0.69-0.83
+
+exp100 seed 4 (order mult [1.0, 0.0, 0.0]): frac in M at 42d=0.936, 70d=0.689
+  take=0.6: VE = 0.178
+  take=1.0: VE = 0.278
