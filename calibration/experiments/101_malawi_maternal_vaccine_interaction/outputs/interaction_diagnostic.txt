@@ -1,0 +1,28 @@
+[selftest] exp100 module VE=0.177939 | new module legacy path VE=0.177939 | new module take_M=0 VE=0.177939  (must all match)
+[selftest] mass conservation with take_M=0.6: min=1.000000000 max=1.000000000  (must be 1)
+[selftest] take_M=0.6 (=p_U) VE=0.8400 (> legacy 0.1779 expected)
+[selftest] solve_p_U(T=0.6, m=0.43): p_U=0.6922 feasible=True; course_take check=0.600000
+exp97 infnum (unconstrained, non-monotone)   seed 817 mat=   32d orig=0.431 legacy=0.431 | m=0.0:0.283 m=0.25:0.281 m=0.43:0.279 m=0.6:0.278 m=0.8:0.276 m=1.0:0.274
+exp97 infnum (unconstrained, non-monotone)   seed   1 mat=   31d orig=0.447 legacy=0.447 | m=0.0:0.285 m=0.25:0.284 m=0.43:0.282 m=0.6:0.281 m=0.8:0.280 m=1.0:0.278
+exp97 infnum (unconstrained, non-monotone)   seed   2 mat=   31d orig=0.448 legacy=0.448 | m=0.0:0.286 m=0.25:0.284 m=0.43:0.283 m=0.6:0.282 m=0.8:0.280 m=1.0:0.279
+exp97 infnum (unconstrained, non-monotone)   seed   3 mat=   31d orig=0.447 legacy=0.447 | m=0.0:0.285 m=0.25:0.284 m=0.43:0.282 m=0.6:0.281 m=0.8:0.280 m=1.0:0.278
+exp97 infnum (unconstrained, non-monotone)   seed   4 mat=   34d orig=0.504 legacy=0.504 | m=0.0:0.359 m=0.25:0.352 m=0.43:0.347 m=0.6:0.343 m=0.8:0.337 m=1.0:0.333
+exp97 infnum (unconstrained, non-monotone)   seed   5 mat=   33d orig=0.473 legacy=0.473 | m=0.0:0.322 m=0.25:0.318 m=0.43:0.315 m=0.6:0.312 m=0.8:0.308 m=1.0:0.305
+exp97 age_binned                             seed 817 mat=   83d orig=0.139 legacy=0.139 | m=0.0:infeas m=0.25:0.349 m=0.43:0.344 m=0.6:0.342 m=0.8:0.342 m=1.0:0.342
+exp97 age_binned                             seed   1 mat=   90d orig=0.111 legacy=0.111 | m=0.0:infeas m=0.25:0.339 m=0.43:0.332 m=0.6:0.330 m=0.8:0.329 m=1.0:0.329
+exp97 age_binned                             seed   2 mat=   89d orig=0.114 legacy=0.114 | m=0.0:infeas m=0.25:0.342 m=0.43:0.335 m=0.6:0.333 m=0.8:0.332 m=1.0:0.332
+exp97 age_binned                             seed   3 mat=   88d orig=0.116 legacy=0.116 | m=0.0:infeas m=0.25:0.341 m=0.43:0.334 m=0.6:0.332 m=0.8:0.331 m=1.0:0.331
+exp97 age_binned                             seed   4 mat=   86d orig=0.127 legacy=0.127 | m=0.0:infeas m=0.25:0.344 m=0.43:0.338 m=0.6:0.336 m=0.8:0.335 m=1.0:0.335
+exp97 age_binned                             seed   5 mat=   86d orig=0.123 legacy=0.123 | m=0.0:infeas m=0.25:0.344 m=0.43:0.338 m=0.6:0.336 m=0.8:0.335 m=1.0:0.335
+exp99 monotone infnum (ve)                   seed 817 mat=  117d orig=0.098 legacy=0.098 | m=0.0:infeas m=0.25:infeas m=0.43:0.600 m=0.6:0.600 m=0.8:0.600 m=1.0:0.600
+exp99 monotone infnum (ve)                   seed   1 mat=  117d orig=0.098 legacy=0.098 | m=0.0:infeas m=0.25:infeas m=0.43:0.600 m=0.6:0.600 m=0.8:0.600 m=1.0:0.600
+exp99 monotone infnum (ve)                   seed   2 mat=  114d orig=0.054 legacy=0.054 | m=0.0:infeas m=0.25:infeas m=0.43:0.317 m=0.6:0.315 m=0.8:0.314 m=1.0:0.313
+exp99 monotone infnum (ve)                   seed   3 mat=  114d orig=0.054 legacy=0.054 | m=0.0:infeas m=0.25:infeas m=0.43:0.317 m=0.6:0.315 m=0.8:0.314 m=1.0:0.313
+exp99 monotone infnum (ve)                   seed   4 mat=  114d orig=0.054 legacy=0.054 | m=0.0:infeas m=0.25:infeas m=0.43:0.317 m=0.6:0.315 m=0.8:0.314 m=1.0:0.313
+exp99 monotone infnum (ve)                   seed   5 mat=  117d orig=0.098 legacy=0.098 | m=0.0:infeas m=0.25:infeas m=0.43:0.600 m=0.6:0.600 m=0.8:0.600 m=1.0:0.600
+exp100 infnum+age (ve)                       seed 817 mat=  100d orig=0.097 legacy=0.097 | m=0.0:infeas m=0.25:infeas m=0.43:0.431 m=0.6:0.434 m=0.8:0.436 m=1.0:0.438
+exp100 infnum+age (ve)                       seed   1 mat=   94d orig=0.166 legacy=0.166 | m=0.0:infeas m=0.25:0.576 m=0.43:0.583 m=0.6:0.587 m=0.8:0.591 m=1.0:0.593
+exp100 infnum+age (ve)                       seed   2 mat=   99d orig=0.092 legacy=0.092 | m=0.0:infeas m=0.25:infeas m=0.43:0.380 m=0.6:0.381 m=0.8:0.383 m=1.0:0.384
+exp100 infnum+age (ve)                       seed   3 mat=  114d orig=0.058 legacy=0.058 | m=0.0:infeas m=0.25:infeas m=0.43:0.344 m=0.6:0.343 m=0.8:0.343 m=1.0:0.343
+exp100 infnum+age (ve)                       seed   4 mat=   92d orig=0.178 legacy=0.178 | m=0.0:infeas m=0.25:0.582 m=0.43:0.589 m=0.6:0.594 m=0.8:0.597 m=1.0:0.600
+exp100 infnum+age (ve)                       seed   5 mat=  103d orig=0.106 legacy=0.106 | m=0.0:infeas m=0.25:infeas m=0.43:0.505 m=0.6:0.508 m=0.8:0.511 m=1.0:0.513
