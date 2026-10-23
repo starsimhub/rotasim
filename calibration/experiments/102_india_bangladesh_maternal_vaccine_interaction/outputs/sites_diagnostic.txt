@@ -1,0 +1,29 @@
+[selftest] n-dose course_take vs exp101 two-dose formula
+  ok (9 combos)
+[selftest] india: max|source-patched| cum_symp (take_M None) = 3.70e-09; mass with take_M=0.3: [1.000000000, 1.000000000]
+[selftest] bd_age_binned: max|source-patched| cum_symp (take_M None) = 1.76e-09; mass with take_M=0.3: [1.000000000, 1.000000000]
+[selftest] passed
+Bangladesh age_binned (exp94)    seed 817 mat=  25d | a_orig: 0.483, 0.549 | a2_corrected_schedule_perdose: 0.307, 0.396 | b_course_m1: 0.171, 0.243 | c_course_m043: 0.171, 0.243
+Bangladesh age_binned (exp94)    seed   1 mat=  28d | a_orig: 0.480, 0.601 | a2_corrected_schedule_perdose: 0.291, 0.428 | b_course_m1: 0.157, 0.258 | c_course_m043: 0.157, 0.258
+Bangladesh age_binned (exp94)    seed   2 mat=  31d | a_orig: 0.454, 0.531 | a2_corrected_schedule_perdose: 0.300, 0.396 | b_course_m1: 0.168, 0.243 | c_course_m043: 0.168, 0.243
+Bangladesh age_binned (exp94)    seed   3 mat=  30d | a_orig: 0.459, 0.452 | a2_corrected_schedule_perdose: 0.335, 0.354 | b_course_m1: 0.197, 0.226 | c_course_m043: 0.197, 0.226
+Bangladesh age_binned (exp94)    seed   4 mat=  28d | a_orig: 0.431, 0.523 | a2_corrected_schedule_perdose: 0.263, 0.376 | b_course_m1: 0.143, 0.227 | c_course_m043: 0.143, 0.227
+Bangladesh age_binned (exp94)    seed   5 mat=  32d | a_orig: 0.436, 0.391 | a2_corrected_schedule_perdose: 0.340, 0.331 | b_course_m1: 0.202, 0.221 | c_course_m043: 0.202, 0.221
+Bangladesh infnum (exp94)        seed 817 mat=  29d | a_orig: 0.430, 0.566 | a2_corrected_schedule_perdose: 0.227, 0.416 | b_course_m1: 0.083, 0.256 | c_course_m043: 0.083, 0.256
+Bangladesh infnum (exp94)        seed   1 mat=  33d | a_orig: 0.436, 0.548 | a2_corrected_schedule_perdose: 0.264, 0.429 | b_course_m1: 0.112, 0.271 | c_course_m043: 0.112, 0.271
+Bangladesh infnum (exp94)        seed   2 mat=  32d | a_orig: 0.419, 0.465 | a2_corrected_schedule_perdose: 0.288, 0.391 | b_course_m1: 0.141, 0.257 | c_course_m043: 0.141, 0.257
+Bangladesh infnum (exp94)        seed   3 mat=  30d | a_orig: 0.452, 0.562 | a2_corrected_schedule_perdose: 0.267, 0.428 | b_course_m1: 0.116, 0.267 | c_course_m043: 0.116, 0.267
+Bangladesh infnum (exp94)        seed   4 mat=  30d | a_orig: 0.418, 0.535 | a2_corrected_schedule_perdose: 0.251, 0.424 | b_course_m1: 0.111, 0.269 | c_course_m043: 0.111, 0.269
+Bangladesh infnum (exp94)        seed   5 mat=  32d | a_orig: 0.437, 0.550 | a2_corrected_schedule_perdose: 0.258, 0.417 | b_course_m1: 0.110, 0.259 | c_course_m043: 0.110, 0.259
+India TN (exp83)                 seed 817 mat=  29d | a_orig: 0.364 | b_course_m1: 0.125 | c_course_m043: 0.125
+India TN (exp83)                 seed   1 mat=  28d | a_orig: 0.347 | b_course_m1: 0.095 | c_course_m043: 0.095
+India TN (exp83)                 seed   2 mat=  28d | a_orig: 0.360 | b_course_m1: 0.107 | c_course_m043: 0.107
+India TN (exp83)                 seed   3 mat=  27d | a_orig: 0.356 | b_course_m1: 0.106 | c_course_m043: 0.106
+India TN (exp83)                 seed   4 mat=  26d | a_orig: 0.349 | b_course_m1: 0.097 | c_course_m043: 0.097
+India TN (exp83)                 seed   5 mat=  30d | a_orig: 0.362 | b_course_m1: 0.127 | c_course_m043: 0.127
+India Nair (exp85)               seed 817 mat=  28d | a_orig: 0.567 | b_course_m1: 0.223 | c_course_m043: 0.223
+India Nair (exp85)               seed   1 mat=  27d | a_orig: 0.536 | b_course_m1: 0.208 | c_course_m043: 0.208
+India Nair (exp85)               seed   2 mat=  26d | a_orig: 0.550 | b_course_m1: 0.205 | c_course_m043: 0.205
+India Nair (exp85)               seed   3 mat=  26d | a_orig: 0.517 | b_course_m1: 0.207 | c_course_m043: 0.207
+India Nair (exp85)               seed   4 mat=  28d | a_orig: 0.525 | b_course_m1: 0.196 | c_course_m043: 0.196
+India Nair (exp85)               seed   5 mat=  26d | a_orig: 0.558 | b_course_m1: 0.228 | c_course_m043: 0.228
