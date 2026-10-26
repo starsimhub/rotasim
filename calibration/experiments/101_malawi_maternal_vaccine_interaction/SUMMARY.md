@@ -73,9 +73,16 @@ exp97/99/100 SUMMARYs left unedited).
 
 ## Next
 
-- Refit the **unconstrained infnum** (non-monotone, exp96/97 model) under the new mechanism,
-  same seeds, for a fair three-way model selection; then decide whether the monotone
-  constraint is still worth its cost (exp99: ~25 log-units for monotone infnum alone; ~16–17 with the age term).
+- **[Done, refit after this summary was written; no separate SUMMARY.]** The unconstrained
+  infnum (non-monotone, exp96/97 model) was refit under the new mechanism with the same seeds
+  (`outputs/seed_runs_infnum_{shape,ve}_m043.jsonl`). Shape logL −4131.7 (five seeds; −4147.3 for
+  one); VE-constrained joint logL −4133.2 to −4133.7 (five seeds; −4148.6 for one), i.e. ~15 above
+  infnum+age's −4148.9. But VE is 0.24–0.29 (below the 0.37–0.62 band), fitted `p_U` 0.39–0.50,
+  maternal duration 30–56 d, and the order-2 symptom multiplier is 0.58–1.0 against order 1 of
+  0.03–0.08 (the exp98 non-monotone artifact persists). So unconstrained infnum still wins on joint
+  fit but misses the VE band under the new mechanism; the monotone constraint remains a trade of
+  ~15 log-units for the VE target and a biologically sensible order effect (exp99: ~25 for monotone
+  infnum alone; ~16–17 with the age term).
 - Sensitivity: `m` = 0.25 and 1.0 on infnum+age (expected small effect on VE, per obs. 6),
   and the 0.43 course-take alternative to the 0.6 pin, to see whether the conclusions move.
 - Maternal duration is fit free (~90–100 d) but ROTAHOST suggests longer; try anchoring it
