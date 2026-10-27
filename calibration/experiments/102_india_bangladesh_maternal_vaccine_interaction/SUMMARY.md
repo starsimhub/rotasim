@@ -72,6 +72,22 @@ cost of ~3–6 (age_binned) and ~6 (infnum) log-units of joint fit.
    > 0.5. Independence is slightly low but not rejected. India (3-dose) first-dose-only gives
    0.17–0.28, not comparable to the 2-dose anchors.
 
+## Sensitivity: Bangladesh with a free course take
+
+Same worker as above but the course take is a 13th parameter, prior N(0.5, 0.25), floor 0.353 (lower 95% bound of the Year-1 VE target), mirroring India (`make_bd_freetake_workers.py`; 6/6 seeds per model, all rc=0; outputs `outputs/seed_runs_bd_{age_binned,infnum}_freetake.jsonl`).
+
+| | course take | Year 1 VE (0.507) | Year 2 VE (0.244) | joint logL | nh logL |
+|---|---|---|---|---|---|
+| age_binned, free | 0.74–0.93 | 0.35–0.44 | 0.39–0.48 | −189.1 to −187.0 | −186.3 to −184.4 |
+| age_binned, 0.6 | 0.6 | 0.23–0.30 | 0.26–0.38 | −193.1 to −190.1 | −187.1 to −186.0 |
+| infnum, free | 0.95–0.99 | 0.43–0.46 | 0.44–0.56 | −206.6 to −205.4 | −202.6 to −202.2 |
+| infnum, 0.6 | 0.6 | 0.26–0.27 | 0.35–0.41 | −210.8 to −210.3 | −205.8 to −205.2 |
+
+- Freeing the take recovers most of the lost fit (about 3 log-units for age_binned, 4–5 for infnum; exp94's old-mechanism joint was about −187 and −204.5) and moves Year 1 to within ~1–2 SE of 0.507, but does not fully reach it.
+- The cost is Year 2: infnum overshoots its 0.244 ± 0.157 target (0.44–0.56), and infnum sits at the 0.99 bound, so Year 1 still wants more take than the model can give.
+- **Interpretation (AK):** seroconversion generally understates protective response, so the Bangladesh trial figure (56–67%) is better read as a **lower bound** on the protective take than a point value. Together with India (fitted 0.67–0.89 vs 24–47% measured) this argues for using the seroconversion figure as a floor or prior, not a pin. The vaccine effect is already leaky in this model (a taking dose advances the order counter, so responders get only the partial `sus_after_*` / order-multiplier protection of a natural infection); "take" is only the fraction of infants who respond, and VE ≤ take because non-responders get nothing. Whether Bangladesh's wanted take of 0.74–0.99 is plausible as a protective-response fraction is untested; VE cannot separate a high responder fraction from stronger per-responder protection (note the fits set `sus_after_1` ≈ 1, so all first-dose protection comes through the symptom multipliers).
+- Consequence for downstream work: Bangladesh and India ridges that rest on a take pin of 0.6 (exp88–95) should be compared against these free-take ridges before reuse.
+
 ## Acceptance
 
 India: usable as an updated ridge under the new mechanism (anchors met, ridge shifted as in obs. 3),
@@ -83,8 +99,8 @@ ridges.
 
 ## Next
 
-- **Bangladesh free-take sensitivity:** same weak prior N(0.5, 0.25) with a VE floor, as for India,
-  to see whether Year-1 VE is reachable and what take it wants (not run; needs a go-ahead).
+- **Bangladesh free-take sensitivity:** done (section above). Open: reconcile take 0.74–0.99 with the
+  trial seroconversion (56–67%) through the responder-fraction/per-responder-protection split (e.g. let responders' protection vary with dose, or a take that is not the same for susceptibility and symptoms).
 - Sensitivity at `m` = 0.25 / 1.0 and course take 0.43 (shared with exp101 Next).
 - Chaudhary partial-series VE (Tables S3/S4) to inform dose dependence; the age gradient may need
   an age-dependent take or waning of vaccine protection.
