@@ -1,0 +1,66 @@
+MALAWI: infeasible fraction (seeds x cov) by course take and m; and top feasible take
+  m=0.25: max feasible take per seed median 0.50; feasible at 0.8: 0/6, 0.9: 0/6, 0.98: 0/6
+  m=0.43: max feasible take per seed median 0.75; feasible at 0.8: 0/6, 0.9: 0/6, 0.98: 0/6
+  m=0.7: max feasible take per seed median 0.90; feasible at 0.8: 6/6, 0.9: 6/6, 0.98: 0/6
+  m=1.0: max feasible take per seed median 0.98; feasible at 0.8: 6/6, 0.9: 6/6, 0.98: 6/6
+
+MALAWI <2y symptomatic VE, cov 0.89, FOI x1, take 0.6: median [min,max] by m   (all-infection in second column)
+  m=0.25: symp 51 [51, 52]   all 35 [30, 41]
+  m=0.43: symp 53 [34, 54]   all 31 [25, 46]
+  m=0.7: symp 53 [34, 54]   all 30 [24, 45]
+  m=1.0: symp 53 [34, 54]   all 29 [23, 44]
+
+MALAWI best case (cov 0.89, FOI x0.7): max over seeds and feasible takes of <2y symptomatic VE
+  m=0.25: 56.7% at take 0.6 (seed 3)
+  m=0.43: 72.5% at take 0.75 (seed 1)
+  m=0.7: 87.4% at take 0.9 (seed 1)
+  m=1.0: 95.4% at take 0.98 (seed 1)
+
+INDIA 6-23m symptomatic VE at each seed's fitted course take, cov 0.664 and 0.85, FOI x1, by m
+  india_tn cov 0.664 m=0.25: 39 [38, 40] (n=6)
+  india_tn cov 0.664 m=0.43: 41 [40, 42] (n=6)
+  india_tn cov 0.664 m=0.7: 44 [43, 45] (n=6)
+  india_tn cov 0.664 m=1.0: 47 [46, 48] (n=6)
+  india_tn cov 0.85 m=0.25: 45 [44, 46] (n=6)
+  india_tn cov 0.85 m=0.43: 47 [46, 48] (n=6)
+  india_tn cov 0.85 m=0.7: 50 [49, 51] (n=6)
+  india_tn cov 0.85 m=1.0: 53 [52, 54] (n=6)
+  india_nair cov 0.664 m=0.25: 55 [54, 57] (n=6)
+  india_nair cov 0.664 m=0.43: 58 [56, 60] (n=6)
+  india_nair cov 0.664 m=0.7: 61 [60, 63] (n=6)
+  india_nair cov 0.664 m=1.0: 65 [64, 67] (n=6)
+  india_nair cov 0.85 m=0.25: 63 [61, 65] (n=6)
+  india_nair cov 0.85 m=0.43: 65 [64, 67] (n=6)
+  india_nair cov 0.85 m=0.7: 68 [67, 71] (n=6)
+  india_nair cov 0.85 m=1.0: 72 [71, 74] (n=6)
+  india_chaud cov 0.664 m=0.25: 58 [56, 60] (n=6)
+  india_chaud cov 0.664 m=0.43: 60 [59, 63] (n=6)
+  india_chaud cov 0.664 m=0.7: 64 [62, 66] (n=6)
+  india_chaud cov 0.664 m=1.0: 68 [65, 70] (n=6)
+  india_chaud cov 0.85 m=0.25: 65 [64, 68] (n=6)
+  india_chaud cov 0.85 m=0.43: 68 [66, 70] (n=6)
+  india_chaud cov 0.85 m=0.7: 71 [69, 74] (n=6)
+  india_chaud cov 0.85 m=1.0: 75 [73, 77] (n=6)
+
+INDIA: smallest swept take reaching 75% in 6-23m symptomatic VE (cov 0.85, FOI x1), median over seeds, by m
+  india_tn: m=0.25: 0.98 (6/6 seeds reach); m=0.43: 0.98 (6/6 seeds reach); m=0.7: 0.98 (6/6 seeds reach); m=1.0: 0.90 (6/6 seeds reach)
+  india_nair: m=0.25: 0.98 (6/6 seeds reach); m=0.43: 0.90 (6/6 seeds reach); m=0.7: 0.90 (6/6 seeds reach); m=1.0: 0.90 (6/6 seeds reach)
+  india_chaud: m=0.25: 0.98 (6/6 seeds reach); m=0.43: 0.98 (6/6 seeds reach); m=0.7: 0.90 (6/6 seeds reach); m=1.0: 0.90 (6/6 seeds reach)
+
+BOOSTER increment (booster take 0.85, 6mo, cov 0.664, all-infection, pts), median [min,max], by m
+  malawi m=0.25: no-booster 27 [24, 30] -> +booster 47 [42, 52]; increment 20.2 [18.2, 22.2] (n=2)
+  malawi m=0.43: no-booster 24 [20, 34] -> +booster 44 [38, 61]; increment 20.6 [18.4, 26.7] (n=6)
+  malawi m=0.7: no-booster 23 [19, 34] -> +booster 46 [40, 63]; increment 22.8 [20.3, 29.7] (n=6)
+  malawi m=1.0: no-booster 23 [19, 33] -> +booster 48 [41, 66]; increment 25.1 [22.2, 32.4] (n=6)
+  india_tn m=0.25: no-booster 39 [38, 40] -> +booster 66 [65, 67]; increment 26.6 [26.0, 28.6] (n=6)
+  india_tn m=0.43: no-booster 41 [40, 42] -> +booster 68 [66, 68]; increment 26.3 [25.8, 28.3] (n=6)
+  india_tn m=0.7: no-booster 44 [43, 45] -> +booster 70 [69, 70]; increment 25.7 [25.3, 27.7] (n=6)
+  india_tn m=1.0: no-booster 47 [46, 48] -> +booster 72 [71, 73]; increment 25.0 [24.5, 27.0] (n=6)
+  india_nair m=0.25: no-booster 55 [54, 57] -> +booster 79 [77, 80]; increment 23.5 [22.8, 23.7] (n=6)
+  india_nair m=0.43: no-booster 58 [56, 59] -> +booster 80 [79, 82]; increment 22.7 [22.0, 22.9] (n=6)
+  india_nair m=0.7: no-booster 61 [60, 63] -> +booster 83 [81, 84]; increment 21.5 [20.7, 21.7] (n=6)
+  india_nair m=1.0: no-booster 64 [64, 66] -> +booster 85 [84, 86]; increment 20.1 [19.2, 20.3] (n=6)
+  india_chaud m=0.25: no-booster 57 [56, 60] -> +booster 79 [79, 81]; increment 22.6 [20.6, 23.0] (n=6)
+  india_chaud m=0.43: no-booster 60 [58, 62] -> +booster 81 [80, 83]; increment 21.8 [19.8, 22.2] (n=6)
+  india_chaud m=0.7: no-booster 64 [61, 66] -> +booster 83 [82, 85]; increment 20.5 [18.6, 21.0] (n=6)
+  india_chaud m=1.0: no-booster 67 [65, 70] -> +booster 86 [84, 87]; increment 18.9 [17.1, 19.6] (n=6)

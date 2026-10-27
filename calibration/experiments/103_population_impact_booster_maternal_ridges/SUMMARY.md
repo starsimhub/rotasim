@@ -85,7 +85,7 @@ not updated here.
 ## Next
 
 - Bangladesh impact/booster once its VE-anchor fit is resolved (exp102).
-- Sensitivity of these numbers to `m` (0.25 / 1.0) and to the booster-take interpretation (a booster is
+- **[Done for `m`, see [exp104](../104_m_sensitivity_population_impact/SUMMARY.md).]** Sensitivity to `m` (0.25 / 0.70 / 1.0). Still open: the booster-take interpretation (a booster is
   one dose, not a course).
 - Apply the planned MMR booster-coverage proxy (memory: booster coverage via MMR proxy) instead of reusing primary
   coverage.
