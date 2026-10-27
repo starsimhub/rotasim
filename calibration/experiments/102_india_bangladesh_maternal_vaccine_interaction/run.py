@@ -1,11 +1,13 @@
 """Exp 102 orchestrator for ONE site/model: 6 seeds, one fresh OS process per fit, resumable.
-Usage: run.py bd_age_binned | bd_infnum | india_tn | india_nair | india_chaud   (one tmux session each)"""
+Usage: run.py bd_age_binned | bd_infnum | india_tn | india_nair | india_chaud | bd_age_binned_freetake | bd_infnum_freetake   (one tmux session each)"""
 import pathlib, subprocess, sys, time, json
 HERE = pathlib.Path(__file__).resolve().parent
 SEEDS = [20260817, 1, 2, 3, 4, 5]
 if __name__ == '__main__':
     key = sys.argv[1]
-    if key.startswith('bd_'):
+    if key.endswith('_freetake'):
+        script, args, f = 'run_one_seed_' + key + '.py', [], HERE / 'outputs' / f'seed_runs_{key}.jsonl'
+    elif key.startswith('bd_'):
         script, args, f = 'run_one_seed_' + key + '.py', [], HERE / 'outputs' / f'seed_runs_{key}_m043.jsonl'
     else:
         anchor = key.split('_', 1)[1]
