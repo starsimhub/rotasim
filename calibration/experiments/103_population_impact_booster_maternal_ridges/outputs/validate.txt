@@ -1,0 +1,6 @@
+(1a) Malawi vs exp98: max rel diff ir_all 1.44e-15  ir_symp 1.22e-15
+(1b) India booster 6mo vs exp87: max rel diff ir_all 2.81e-12
+(1b) India booster 9mo vs exp87: max rel diff ir_all 7.41e-12
+(2) mass balance residual: 6.45e-13 (births-deaths = 3.568, sum rhs = 3.568)
+    ODEParams maternal mean 94.65 d vs fit jsonl 94.65 d; solved p_U 0.704 vs jsonl 0.704
+(3) Malawi infage seed 20260817: pop VE(6-23m, symptomatic)/eps = 0.366; cohort-fit VE = 0.382 (cohort window/weighting differ)

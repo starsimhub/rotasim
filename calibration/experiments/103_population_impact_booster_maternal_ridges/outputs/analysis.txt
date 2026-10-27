@@ -1,0 +1,50 @@
+IMPACT at realistic point (FOI x1), median [min, max] over 6 seeds, VE in %
+Malawi (infnum+age)      ir_symp  cov 0.89: <6m: 58 [31, 63]  6-11m: 56 [35, 58]  12-23m: 45 [35, 47]  24-35m: 33 [26, 36]  36m+: 16 [-8, 25]  <2y: 53 [34, 54]  6-23m: 51 [35, 52]  ALL: 49 [33, 51]   (n=6)
+Malawi (infnum+age)      ir_all   cov 0.89: <6m: 34 [24, 54]  6-11m: 32 [25, 48]  12-23m: 28 [24, 38]  24-35m: 24 [22, 29]  36m+: 21 [11, 22]  <2y: 31 [25, 46]  6-23m: 30 [25, 43]  ALL: 25 [24, 36]   (n=6)
+India TN                 ir_symp  cov 0.664: <6m: 36 [35, 37]  6-11m: 41 [40, 42]  12-23m: 41 [40, 42]  24-35m: 40 [38, 41]  36m+: 23 [20, 26]  <2y: 40 [40, 42]  6-23m: 41 [40, 42]  ALL: 30 [29, 32]   (n=6)
+India TN                 ir_all   cov 0.664: <6m: 36 [35, 37]  6-11m: 41 [40, 42]  12-23m: 41 [40, 42]  24-35m: 40 [38, 41]  36m+: 23 [20, 26]  <2y: 40 [39, 41]  6-23m: 41 [40, 42]  ALL: 29 [27, 30]   (n=6)
+India Nair               ir_symp  cov 0.664: <6m: 52 [50, 55]  6-11m: 58 [56, 61]  12-23m: 57 [56, 59]  24-35m: 55 [55, 56]  36m+: 35 [31, 39]  <2y: 57 [56, 59]  6-23m: 58 [56, 60]  ALL: 45 [42, 46]   (n=6)
+India Nair               ir_all   cov 0.664: <6m: 52 [50, 55]  6-11m: 58 [56, 61]  12-23m: 57 [56, 59]  24-35m: 55 [55, 56]  36m+: 35 [31, 39]  <2y: 56 [55, 58]  6-23m: 58 [56, 59]  ALL: 43 [40, 45]   (n=6)
+India Chaudhary          ir_symp  cov 0.664: <6m: 55 [53, 58]  6-11m: 61 [59, 63]  12-23m: 59 [57, 62]  24-35m: 57 [54, 59]  36m+: 36 [31, 39]  <2y: 60 [58, 62]  6-23m: 60 [59, 63]  ALL: 45 [42, 48]   (n=6)
+India Chaudhary          ir_all   cov 0.664: <6m: 55 [53, 58]  6-11m: 61 [59, 63]  12-23m: 59 [57, 62]  24-35m: 57 [54, 59]  36m+: 36 [31, 39]  <2y: 59 [57, 61]  6-23m: 60 [58, 62]  ALL: 43 [41, 46]   (n=6)
+
+CEILING (highest coverage, highest feasible take): max over seeds of <2y / 6-23m symptomatic VE, FOI x1 and x0.7
+Malawi (infnum+age)      FOI x1.0: top feasible take median 0.75; <2y 67 [45, 68]  6-23m 65 [46, 66]  max 68/66
+Malawi (infnum+age)      FOI x0.7: top feasible take median 0.75; <2y 70 [47, 73]  6-23m 69 [47, 71]  max 73/71
+India TN                 FOI x1.0: top feasible take median 0.98; <2y 86 [84, 89]  6-23m 86 [85, 89]  max 89/89
+India TN                 FOI x0.7: top feasible take median 0.98; <2y 89 [87, 91]  6-23m 89 [87, 91]  max 91/91
+India Nair               FOI x1.0: top feasible take median 0.98; <2y 90 [87, 91]  6-23m 90 [88, 92]  max 91/92
+India Nair               FOI x0.7: top feasible take median 0.98; <2y 92 [89, 93]  6-23m 92 [90, 93]  max 93/93
+India Chaudhary          FOI x1.0: top feasible take median 0.98; <2y 89 [85, 90]  6-23m 89 [86, 90]  max 90/90
+India Chaudhary          FOI x0.7: top feasible take median 0.98; <2y 92 [89, 92]  6-23m 92 [89, 93]  max 92/93
+
+BOOSTER increment (booster VE - same-layout no-booster VE), FOI x1, pct pts, median [min, max]; all-infection
+Malawi (infnum+age)      6mo cov 0.664 btake .85: no-booster 6-23m 24 [20, 34]  +booster 44 [38, 61]  increment 6-23m 20.6 [18.4, 26.7], <2y 17.9, ALL 15.7
+Malawi (infnum+age)      6mo cov 0.89 btake .85: no-booster 6-23m 30 [25, 43]  +booster 57 [49, 75]  increment 6-23m 26.8 [24.3, 32.5], <2y 23.6, ALL 21.1
+Malawi (infnum+age)      9mo cov 0.664 btake .85: no-booster 6-23m 24 [20, 34]  +booster 44 [37, 60]  increment 6-23m 20.0 [17.0, 25.4], <2y 17.8, ALL 16.8
+Malawi (infnum+age)      9mo cov 0.89 btake .85: no-booster 6-23m 30 [25, 43]  +booster 56 [47, 75]  increment 6-23m 26.2 [22.4, 31.6], <2y 23.5, ALL 22.6
+India TN                 6mo cov 0.664 btake .85: no-booster 6-23m 41 [40, 42]  +booster 68 [66, 68]  increment 6-23m 26.3 [25.8, 28.3], <2y 24.3, ALL 21.9
+India TN                 9mo cov 0.664 btake .85: no-booster 6-23m 41 [40, 42]  +booster 66 [65, 66]  increment 6-23m 24.3 [23.9, 26.1], <2y 22.8, ALL 21.7
+India Nair               6mo cov 0.664 btake .85: no-booster 6-23m 58 [56, 59]  +booster 80 [79, 82]  increment 6-23m 22.7 [22.0, 22.9], <2y 21.3, ALL 21.9
+India Nair               9mo cov 0.664 btake .85: no-booster 6-23m 58 [56, 59]  +booster 79 [77, 80]  increment 6-23m 21.0 [20.4, 21.3], <2y 20.0, ALL 21.6
+India Chaudhary          6mo cov 0.664 btake .85: no-booster 6-23m 60 [58, 62]  +booster 81 [80, 83]  increment 6-23m 21.8 [19.8, 22.2], <2y 20.2, ALL 21.4
+India Chaudhary          9mo cov 0.664 btake .85: no-booster 6-23m 60 [58, 62]  +booster 80 [79, 81]  increment 6-23m 20.2 [18.4, 20.6], <2y 19.0, ALL 21.2
+
+MALAWI by cohort-VE cluster (T=0.6, cov 0.89, FOI x1): symptomatic <2y VE
+  seed 1: cohort VE 0.59  order mult [1.0, 0.0, 0.0]  pop <2y 53.9  6-11m 57.6  12-23m 44.5
+  seed 2: cohort VE 0.58  order mult [1.0, 0.01, 0.0]  pop <2y 52.4  6-11m 55.0  12-23m 46.2
+  seed 3: cohort VE 0.59  order mult [1.0, 0.0, 0.0]  pop <2y 53.1  6-11m 56.1  12-23m 46.1
+  seed 4: cohort VE 0.38  order mult [1.0, 0.88, 0.02]  pop <2y 35.1  6-11m 36.0  12-23m 35.0
+  seed 5: cohort VE 0.59  order mult [1.0, 0.0, 0.0]  pop <2y 53.6  6-11m 56.3  12-23m 47.4
+  seed 20260817: cohort VE 0.38  order mult [1.0, 0.94, 0.03]  pop <2y 33.9  6-11m 34.8  12-23m 34.6
+REQUIRED take for 75% symptomatic VE (6-23m), FOI x1: smallest swept take reaching 0.75 per seed (median; NA = not reached)
+India TN                 cov 0.85: [0.95, 0.95, 0.95, 0.95, 0.95, 0.95]
+India TN                 cov 0.664: [0.98, 0.98, 0.98, 0.98, 0.98, 0.98]
+India Nair               cov 0.85: [0.95, 0.9, 0.9, 0.9, 0.9, 0.9]
+India Nair               cov 0.664: [0.98, 0.95, 0.95, 0.95, 0.95, 0.95]
+India Chaudhary          cov 0.85: [0.95, 0.95, 0.95, 0.95, 0.95, 0.9]
+India Chaudhary          cov 0.664: [0.98, 0.98, 0.95, 0.98, 0.95, 0.95]
+Malawi (infnum+age)      cov 0.89: [nan, nan, nan, nan, nan, nan]
+Malawi (infnum+age)      cov 0.85: [nan, nan, nan, nan, nan, nan]
+OLD india_tn (exp84/87, take 0.6 per dose): no-booster 6-23m 44.9, increment by booster take {0.75: 18.4, 0.8: 19.6, 0.85: 20.7, 0.9: 21.8, 0.95: 22.8}
+OLD india_nair (exp84/87, take 0.6 per dose): no-booster 6-23m 54.0, increment by booster take {0.75: 18.1, 0.8: 19.1, 0.85: 20.2, 0.9: 21.2, 0.95: 22.3}
