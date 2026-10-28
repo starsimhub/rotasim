@@ -1,0 +1,44 @@
+Malawi <2y VE (%), median [min,max]; cov 0.89, FOI x1; by scenario, course take, and exp101 cluster (A = 4 take-limited seeds, B = 2 weak-order-2 seeds)
+
+--- symp ---
+take 0.5 cluster A  : orig 44 [43, 44]  m2half 44 [43, 44]  m2zero 44 [44, 45]  susstrong 46 [45, 51]
+take 0.5 cluster B  : orig 28 [27, 28]  m2half 31 [30, 32]  m2zero 40 [39, 41]  susstrong 31 [30, 32]
+take 0.5 cluster all: orig 44 [27, 44]  m2half 44 [30, 44]  m2zero 44 [39, 45]  susstrong 45 [30, 51]
+take 0.6 cluster A  : orig 53 [52, 54]  m2half 53 [52, 54]  m2zero 53 [53, 54]  susstrong 56 [54, 61]
+take 0.6 cluster B  : orig 34 [34, 35]  m2half 38 [38, 39]  m2zero 49 [48, 50]  susstrong 39 [37, 40]
+take 0.6 cluster all: orig 53 [34, 54]  m2half 53 [38, 54]  m2zero 53 [48, 54]  susstrong 54 [37, 61]
+take 0.7 cluster A  : orig 63 [62, 63]  m2half 63 [62, 63]  m2zero 63 [62, 64]  susstrong 66 [63, 70]
+take 0.7 cluster B  : orig 42 [41, 43]  m2half 46 [45, 47]  m2zero 58 [57, 59]  susstrong 48 [46, 50]
+take 0.7 cluster all: orig 62 [41, 63]  m2half 62 [45, 63]  m2zero 62 [57, 64]  susstrong 64 [46, 70]
+take 0.75 cluster A  : orig 67 [66, 68]  m2half 67 [66, 68]  m2zero 67 [66, 68]  susstrong 70 [68, 75]
+take 0.75 cluster B  : orig 46 [45, 47]  m2half 50 [49, 51]  m2zero 62 [61, 63]  susstrong 53 [51, 55]
+take 0.75 cluster all: orig 67 [45, 68]  m2half 67 [49, 68]  m2zero 67 [61, 68]  susstrong 69 [51, 75]
+--- all ---
+take 0.5 cluster A  : orig 29 [22, 37]  m2half 29 [22, 37]  m2zero 29 [22, 37]  susstrong 39 [35, 42]
+take 0.5 cluster B  : orig 21 [20, 23]  m2half 21 [20, 23]  m2zero 21 [20, 23]  susstrong 31 [30, 32]
+take 0.5 cluster all: orig 25 [20, 37]  m2half 25 [20, 37]  m2zero 25 [20, 37]  susstrong 37 [30, 42]
+take 0.6 cluster A  : orig 36 [27, 46]  m2half 36 [27, 46]  m2zero 36 [27, 46]  susstrong 48 [44, 52]
+take 0.6 cluster B  : orig 27 [25, 28]  m2half 27 [25, 28]  m2zero 27 [25, 28]  susstrong 39 [38, 40]
+take 0.6 cluster all: orig 31 [25, 46]  m2half 31 [25, 46]  m2zero 31 [25, 46]  susstrong 45 [38, 52]
+take 0.7 cluster A  : orig 44 [34, 57]  m2half 44 [34, 57]  m2zero 44 [34, 57]  susstrong 58 [53, 62]
+take 0.7 cluster B  : orig 33 [31, 35]  m2half 33 [31, 35]  m2zero 33 [31, 35]  susstrong 48 [46, 49]
+take 0.7 cluster all: orig 38 [31, 57]  m2half 38 [31, 57]  m2zero 38 [31, 57]  susstrong 55 [46, 62]
+take 0.75 cluster A  : orig 49 [38, 62]  m2half 49 [38, 62]  m2zero 49 [38, 62]  susstrong 63 [59, 68]
+take 0.75 cluster B  : orig 37 [34, 39]  m2half 37 [34, 39]  m2zero 37 [34, 39]  susstrong 53 [51, 54]
+take 0.75 cluster all: orig 42 [34, 62]  m2half 42 [34, 62]  m2zero 42 [34, 62]  susstrong 61 [51, 68]
+
+Best case (cov 0.89, FOI x0.7, take 0.75), symptomatic <2y VE, max over seeds / median: 
+  orig: max 73, median 70
+  m2half: max 73, median 70
+  m2zero: max 73, median 70
+  susstrong: max 79, median 72
+
+VE as a fraction of the course take (symptomatic <2y, cov 0.89, FOI x1, take 0.6): median [min,max]
+  orig       cluster A: 89 [87, 90]
+  orig       cluster B: 57 [56, 58]
+  m2half     cluster A: 89 [87, 90]
+  m2half     cluster B: 64 [63, 65]
+  m2zero     cluster A: 89 [88, 90]
+  m2zero     cluster B: 81 [80, 83]
+  susstrong  cluster A: 93 [90, 101]
+  susstrong  cluster B: 65 [62, 67]

@@ -19,7 +19,7 @@ primary coverage 0.664, the 9-month 6-23m all-infection increment falls from 26.
 18.0 (Chaudhary); at primary coverage 0.85 (India) / 0.89 (Malawi) the fall is smaller (TN 32.2 → 28.0; Malawi 26.2 → 23.2). The "any primary dose" rule sits between
 (e.g. TN 31.3, Malawi 21.6 at 0.664).
 
-![6-23m all-infection VE by booster rule: no booster, blind, any primary dose, full series only](figures/booster_history.png)
+![6-23m all-infection VE by booster rule (no booster, blind, any primary dose, full series only); top row 6-month booster, bottom row 9-month](figures/booster_history.png)
 
 ## Observations
 
@@ -35,6 +35,21 @@ primary coverage 0.664, the 9-month 6-23m all-infection increment falls from 26.
 5. **Take and ordering unchanged.** The TN > Nair > Chaudhary ordering of increments holds under all three rules; booster take was held at 0.85 here, so the exp103/105 take slope (~0.3 pts per 0.01) was not re-run.
 6. **Choice of rule matters more than I assumed.** The blind rule overstates the increment by about 9–10 points relative to the full-series rule when primary coverage is 0.664; the any-dose rule is a smaller
    correction (2–5 points). Which rule is right depends on whether children who missed the primary series are less likely to attend the booster visit; this is an assumption, not tested against data.
+
+## Comparison of the no-booster base case with the VE data
+
+![Symptomatic VE in the anchor window with the data point and 95% CI](figures/booster_history_vs_data.png)
+
+Data anchors (point, 95% CI): Malawi 49.4% (24.9, 73.9; Madhi, taken as ±1.96×0.125, the sigma used in the exp101 fits); India TN 35.5% (28.1, 42.2); India Nair 54% (43.4, 64.6; ±1.96×0.054, the fit sigma);
+Chaudhary 46% (22, 63; 6-23 m complete series). Model: population-level symptomatic VE, no booster, median over 6 seeds (`outputs/vs_data.txt`).
+
+- **At primary coverage 0.664 (India) / 0.664 (Malawi) the model sits inside every CI** (all 6 seeds each): Malawi 46.6 [27.0, 49.1], TN 41.0 [40.3, 42.1], Nair 57.8 [56.4, 60.0], Chaudhary 60.5 [58.8, 62.8].
+  TN is at the upper edge of its CI (42.2) and Chaudhary at the upper edge of its (63).
+- **At the higher coverage the model drifts above the data** because herd protection adds VE: India 0.85 gives TN 46.8 (0/6 seeds inside the CI), Nair 65.1 (1/6), Chaudhary 68.0 (0/6); Malawi 0.89 gives 56.8 [33.6, 59.8] (inside, 6/6).
+  So whether the base case "matches" depends on the coverage assumed for the data programmes, which I have not matched to the studies.
+- **Caveats on comparability.** The data are direct VE from case-control/trial designs against hospitalised or severe disease; the model is symptomatic VE including herd effects. The fitted cohort (direct) VE meets these anchors by construction (exp101/102);
+  the gap here is the herd contribution plus differences of outcome definition. Malawi's window (70 d–12 m) is approximated by the model's <12 m bins, which include the first 10 weeks and so dilute VE slightly. Chaudhary's fit used two age windows (3.7–11 m and 12–23 m); the 6-23 m CI is used here for a single comparable window.
+  The Malawi range [27, 49] spans the two exp101 clusters.
 
 ## Acceptance
 
@@ -53,4 +68,5 @@ subnational TN value; (b) children with a partial series either boosted at MCV1 
 
 - `pop_model_hist.py` — exp103 model with per-`d` booster coverage (9 mo layout keeps `d`); `run.py` — runner (`malawi` or `india` argument); `analyze.py` — tables and figure.
 - `outputs/raw_malawi.jsonl`, `outputs/raw_india.jsonl` (432 runs), `outputs/ve_results.csv`, `outputs/analysis.txt` (all numbers quoted above), `outputs/run_malawi.log`, `outputs/run_india.log`.
-- `figures/booster_history.png` — 6-23m all-infection VE per site and primary coverage under no booster, blind, any-dose and full-series rules (9 mo, take 0.85).
+- `figures/booster_history_vs_data.png` — symptomatic VE in each anchor window with the data point and 95% CI (top 6 mo, bottom 9 mo); `outputs/vs_data.txt` — the numbers.
+- `figures/booster_history.png` — top row 6 mo, bottom row 9 mo; 6-23m all-infection VE per site and primary coverage under no booster, blind, any-dose and full-series rules (take 0.85).
