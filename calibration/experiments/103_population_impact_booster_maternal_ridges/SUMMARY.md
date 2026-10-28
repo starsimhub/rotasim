@@ -85,8 +85,8 @@ not updated here.
 ## Next
 
 - Bangladesh impact/booster once its VE-anchor fit is resolved (exp102).
-- **[Done for `m`, see [exp104](../104_m_sensitivity_population_impact/SUMMARY.md).]** Sensitivity to `m` (0.25 / 0.70 / 1.0). Still open: the booster-take interpretation (a booster is
-  one dose, not a course).
+- **[Done for `m`, see [exp104](../104_m_sensitivity_population_impact/SUMMARY.md).]** Sensitivity to `m` (0.25 / 0.70 / 1.0). The booster is a single dose assumed more immunogenic than the primary doses, so its take is swept over 0.75–0.95 by design
+  (increment moves ~0.25–0.3 pts per 0.01 of booster take).
 - Apply the planned MMR booster-coverage proxy (memory: booster coverage via MMR proxy) instead of reusing primary
   coverage.
 - Age-shift test for Malawi under the new ridge (exp98 failed it for both old structures).

@@ -56,7 +56,7 @@ infeasible for most Malawi seeds at take 0.6, so those Malawi numbers use 2 seed
 
 - Refit Malawi infnum+age at `m` = 0.70 (the feasibility cap and the fitted maternal duration may both move).
 - Anchor `m` externally (ROTAHOST IgG response by maternal-antibody level, or other seroresponse-by-maternal-IgG data) rather than by VE.
-- Booster-take interpretation (a booster is one dose, not a course) and the MMR-proxy booster coverage, still untested from exp103.
+- MMR-proxy booster coverage, still untested from exp103. (The booster is a single dose assumed more immunogenic than the primary doses; its take is swept over 0.75–0.95 by design.)
 - Bangladesh impact and booster once its VE anchor fit is resolved (exp102).
 
 ## Artifacts
