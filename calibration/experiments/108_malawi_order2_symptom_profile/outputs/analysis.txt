@@ -1,0 +1,12 @@
+--- ve mode (best exp101 free fit -4148.88) ---
+r2=0.00: per-seed logL [-4151.5, -4151.5, -4151.7]  best-vs-overall -4.0  VE [0.59]
+r2=0.25: per-seed logL [-4155.6, -4156.1, -4156.6]  best-vs-overall -8.1  VE [0.49]
+r2=0.50: per-seed logL [-4152.5, -4154.2, -4156.1]  best-vs-overall -5.0  VE [0.43]
+r2=0.75: per-seed logL [-4147.5, -4148.5, -4154.8]  best-vs-overall +0.0  VE [0.38, 0.39]
+r2=1.00: per-seed logL [-4149.1, -4152.2, -4153.7]  best-vs-overall -1.6  VE [0.37]
+--- shape mode (best exp101 free fit -4148.23) ---
+r2=0.00: per-seed logL [-4151.2, -4151.2, -4152.0]  best-vs-overall -6.6  VE []
+r2=0.25: per-seed logL [-4156.9, -4158.8, -4159.6]  best-vs-overall -12.3  VE []
+r2=0.50: per-seed logL [-4151.5, -4154.5, -4155.2]  best-vs-overall -7.0  VE []
+r2=0.75: per-seed logL [-4147.4, -4151.1, -4154.1]  best-vs-overall -2.9  VE []
+r2=1.00: per-seed logL [-4144.5, -4148.6, -4151.2]  best-vs-overall +0.0  VE []
