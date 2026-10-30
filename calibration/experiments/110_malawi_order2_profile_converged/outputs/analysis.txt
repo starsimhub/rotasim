@@ -1,0 +1,26 @@
+--- ve mode (exp101 free-fit best -4148.88) ---
+r2=0.00: exp110 per-seed [-4151.43, -4151.43, -4151.43] spread 0.01  vs-top -7.63  | exp108 best -4151.48 (gain +0.06)
+r2=0.25: exp110 per-seed [-4154.85, -4155.04, -4155.6] spread 0.74  vs-top -11.06  | exp108 best -4155.64 (gain +0.79)
+r2=0.50: exp110 per-seed [-4149.51, -4149.69, -4149.97] spread 0.45  vs-top -5.72  | exp108 best -4152.47 (gain +2.96)
+r2=0.75: exp110 per-seed [-4145.78, -4145.87, -4145.93] spread 0.14  vs-top -1.99  | exp108 best -4147.50 (gain +1.72)
+r2=1.00: exp110 per-seed [-4143.79, -4143.86, -4144.18] spread 0.38  vs-top +0.00  | exp108 best -4149.07 (gain +5.27)
+LR vs top (2*dlogL): r2=0.0: 15.3, r2=0.25: 22.1, r2=0.5: 11.4, r2=0.75: 4.0, r2=1.0: 0.0
+--- shape mode (exp101 free-fit best -4148.23) ---
+r2=0.00: exp110 per-seed [-4151.13, -4151.14, -4151.15] spread 0.02  vs-top -8.03  | exp108 best -4151.18 (gain +0.04)
+r2=0.25: exp110 per-seed [-4154.87, -4154.96, -4155.71] spread 0.85  vs-top -11.76  | exp108 best -4156.86 (gain +1.99)
+r2=0.50: exp110 per-seed [-4149.34, -4149.65, -4150.28] spread 0.94  vs-top -6.23  | exp108 best -4151.49 (gain +2.15)
+r2=0.75: exp110 per-seed [-4145.44, -4145.45, -4145.6] spread 0.17  vs-top -2.33  | exp108 best -4147.43 (gain +1.99)
+r2=1.00: exp110 per-seed [-4143.11, -4143.14, -4143.17] spread 0.06  vs-top +0.00  | exp108 best -4144.53 (gain +1.43)
+LR vs top (2*dlogL): r2=0.0: 16.1, r2=0.25: 23.5, r2=0.5: 12.5, r2=0.75: 4.7, r2=1.0: 0.0
+--- ve mode: VE and key parameters by multiplier (best fit per value) ---
+r2=0.00: VE 0.590 p_U 0.711 mat_mean_d 97 sus_after_1 0.99 sus_r2 0.11 sus_r3 0.03 order_mult [1.0, 0.0, 0.0] nit 150 wall 64min
+r2=0.25: VE 0.492 p_U 0.728 mat_mean_d 102 sus_after_1 1.00 sus_r2 0.26 sus_r3 0.01 order_mult [1.0, 0.25, 0.01] nit 150 wall 73min
+r2=0.50: VE 0.431 p_U 0.740 mat_mean_d 105 sus_after_1 1.00 sus_r2 0.22 sus_r3 0.00 order_mult [1.0, 0.5, 0.03] nit 150 wall 71min
+r2=0.75: VE 0.394 p_U 0.739 mat_mean_d 105 sus_after_1 0.99 sus_r2 0.17 sus_r3 0.02 order_mult [1.0, 0.75, 0.03] nit 150 wall 61min
+r2=1.00: VE 0.366 p_U 0.726 mat_mean_d 101 sus_after_1 0.99 sus_r2 0.16 sus_r3 0.03 order_mult [1.0, 1.0, 0.04] nit 150 wall 58min
+--- shape mode: best-fit parameters ---
+r2=0.00: sus_after_1 0.55 sus_r2 0.33 sus_r3 0.07 mat_mean_d 97 order_mult [1.0, 0.0, 0.0]
+r2=0.25: sus_after_1 1.00 sus_r2 0.28 sus_r3 0.00 mat_mean_d 102 order_mult [1.0, 0.25, 0.01]
+r2=0.50: sus_after_1 1.00 sus_r2 0.23 sus_r3 0.00 mat_mean_d 104 order_mult [1.0, 0.5, 0.02]
+r2=0.75: sus_after_1 0.98 sus_r2 0.18 sus_r3 0.02 mat_mean_d 105 order_mult [1.0, 0.75, 0.03]
+r2=1.00: sus_after_1 1.00 sus_r2 0.19 sus_r3 0.02 mat_mean_d 102 order_mult [1.0, 1.0, 0.04]
