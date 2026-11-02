@@ -37,8 +37,8 @@ box(7.9, 5.4, 7.9, 1.3, 'age_binned (12 params)\nP = p_age(a) only (3 params), n
 
 # ---------- C: vaccine ----------
 head(4.9, 'C. Vaccine mechanism (cohort for fitting; population ODE with herd effects for impact)')
-box(0.2, 3.1, 4.8, 1.5, 'Primary series: 2 doses (6, 10 wk)\ncourse take T = 0.6 (fixed) = 1 − ∏(1 − p_dose),\nindependent doses, averaged over the cohort\np_U solved so T is met; T ≤ ~0.75–0.78 at m = 0.43', VAX, 8.3)
-box(5.3, 3.1, 4.5, 1.5, 'Per-dose take depends on maternal status\nunprotected infant: p_U\nmaternally protected infant: p_M = m · p_U\nm = 0.43 (fixed; ROTAHOST proxy; 0.70 in exp109)', VAX, 8.3)
+box(0.2, 3.1, 4.8, 1.5, 'Primary series: 2 doses (42 d, 70 d)\ncourse take T = 0.6 (fixed) = 1 − ∏(1 − p_dose),\nindependent doses, averaged over maternal\nstatus at dose ages; p_U solved so T is met\n(not a <2 y quantity); max T ≈ 0.75–0.78 at m = 0.43', VAX, 8.3)
+box(5.3, 3.1, 4.5, 1.5, 'Per-dose take (probability a dose takes), by maternal status\np_U = per-dose take, unprotected infant (solved)\nm = relative take: p_M = m · p_U in a maternally protected infant\nm = 0.43 (fixed; ROTAHOST proxy; 0.70 in exp109)', VAX, 8.3)
 box(10.1, 3.1, 5.7, 1.5, 'A taking dose advances the infection-order counter (leaky, VE ≤ take)\nunprotected taker: S_j → S_j+1 now\nmaternally protected taker: stays in M on track t+1 (t = takes so far),\nexits M into S_min(t,3) instead of S₀', VAX, 8.3)
 arr(5.0, 3.85, 5.3, 3.85); arr(9.8, 3.85, 10.1, 3.85)
 box(0.2, 1.4, 7.4, 1.4, 'Booster (population model; exp103/105/106/111): single dose at 6 or 9 months,\nbooster take 0.85 (assumed more immunogenic), p_M = m · 0.85', VAX, 8.5)
