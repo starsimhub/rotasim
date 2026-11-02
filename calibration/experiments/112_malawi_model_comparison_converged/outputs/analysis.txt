@@ -1,0 +1,18 @@
+--- ve mode: best logL (3 seeds, spread) | exp101 best (6 seeds) | gain | AIC (2k - 2 logL) ---
+infnum     k=12  -4133.18 (spread 0.00) | -4133.18 | +0.00 | AIC 8290.4
+infage     k=14  -4143.79 (spread 0.00) | -4148.88 | +5.08 | AIC 8315.6
+mono       k=12  -4158.30 (spread 0.00) | -4158.30 | +0.00 | AIC 8340.6
+agebinned  k=12  -4161.25 (spread 0.00) | -4161.38 | +0.13 | AIC 8346.5
+gaps to infnum+age (logL): infnum +10.61, mono -14.51, agebinned -17.46
+--- shape mode: best logL (3 seeds, spread) | exp101 best (6 seeds) | gain | AIC (2k - 2 logL) ---
+infnum     k=12  -4131.74 (spread 0.00) | -4131.74 | +0.00 | AIC 8287.5
+infage     k=14  -4143.11 (spread 0.00) | -4148.23 | +5.13 | AIC 8314.2
+mono       k=12  -4157.29 (spread 0.00) | -4157.29 | +0.00 | AIC 8338.6
+agebinned  k=12  -4160.45 (spread 0.08) | -4160.54 | +0.09 | AIC 8344.9
+gaps to infnum+age (logL): infnum +11.36, mono -14.19, agebinned -17.34
+--- ve mode best fits ---
+infnum     VE 0.288 p_U 0.387 mat 30d sus(1,r2,r3) [0.8, 0.31, 0.0] base_beta 1.500 maternal_eff 0.51 p_age [1.0, 1.0, 1.0] order_mult [0.05, 0.98, 0.05]
+infage     VE 0.366 p_U 0.726 mat 101d sus(1,r2,r3) [0.99, 0.16, 0.03] base_beta 1.483 maternal_eff 0.63 p_age [0.24, 0.39, 0.61] order_mult [1.0, 1.0, 0.04]
+mono       VE 0.317 p_U 0.766 mat 115d sus(1,r2,r3) [1.0, 0.26, 0.0] base_beta 1.450 maternal_eff 0.83 p_age [0.82, 0.82, 0.82] order_mult [1.0, 1.0, 0.06]
+agebinned  VE 0.334 p_U 0.686 mat 90d sus(1,r2,r3) [1.0, 0.0, 0.9] base_beta 1.500 maternal_eff 0.82 p_age [0.61, 0.8, 0.71] order_mult [1.0, 1.0, 1.0]
+upper bound of base_beta: 1.50
