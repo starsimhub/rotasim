@@ -1,0 +1,43 @@
+=== exp114 model=mono mode=ve seed=31 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+mono ve seed 31: joint=-4158.30 nh=-4157.29 ve=0.3169 p_U=0.766 mat=115d mult=1.00/0.06 nit=150 [3138s]
+[mono ve] seed 31 rc=0 [3138s]
+=== exp114 model=mono mode=shape seed=31 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+mono shape seed 31: joint=-4157.29 nh=-4157.29 ve=nan p_U=nan mat=115d mult=1.00/0.06 nit=150 [1895s]
+[mono shape] seed 31 rc=0 [1895s]
+=== exp114 model=mono mode=ve seed=32 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+mono ve seed 32: joint=-4158.30 nh=-4157.29 ve=0.3169 p_U=0.766 mat=115d mult=1.00/0.06 nit=150 [2891s]
+[mono ve] seed 32 rc=0 [2892s]
+=== exp114 model=mono mode=shape seed=32 popsize=25 workers=40 ===
+mono shape seed 32: joint=-4157.29 nh=-4157.29 ve=nan p_U=nan mat=115d mult=1.00/0.06 nit=150 [2261s]
+[mono shape] seed 32 rc=0 [2261s]
+=== exp114 model=mono mode=ve seed=33 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+mono ve seed 33: joint=-4158.30 nh=-4157.29 ve=0.3169 p_U=0.766 mat=115d mult=1.00/0.06 nit=150 [2812s]
+[mono ve] seed 33 rc=0 [2813s]
+=== exp114 model=mono mode=shape seed=33 popsize=25 workers=40 ===
+mono shape seed 33: joint=-4157.29 nh=-4157.29 ve=nan p_U=nan mat=115d mult=1.00/0.06 nit=150 [2048s]
+[mono shape] seed 33 rc=0 [2048s]
+Shard 1 done.

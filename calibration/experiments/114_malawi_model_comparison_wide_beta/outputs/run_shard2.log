@@ -1,0 +1,49 @@
+=== exp114 model=agebinned mode=ve seed=31 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+agebinned ve seed 31: joint=-4151.44 nh=-4150.91 ve=0.3663 p_U=0.726 mat=101d mult=1.00/1.00 nit=150 [3493s]
+[agebinned ve] seed 31 rc=0 [3494s]
+=== exp114 model=agebinned mode=shape seed=31 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+agebinned shape seed 31: joint=-4150.92 nh=-4150.92 ve=nan p_U=nan mat=103d mult=1.00/1.00 nit=150 [2412s]
+[agebinned shape] seed 31 rc=0 [2412s]
+=== exp114 model=agebinned mode=ve seed=32 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+agebinned ve seed 32: joint=-4151.43 nh=-4150.90 ve=0.3654 p_U=0.731 mat=103d mult=1.00/1.00 nit=150 [3266s]
+[agebinned ve] seed 32 rc=0 [3266s]
+=== exp114 model=agebinned mode=shape seed=32 popsize=25 workers=40 ===
+agebinned shape seed 32: joint=-4150.90 nh=-4150.90 ve=nan p_U=nan mat=103d mult=1.00/1.00 nit=150 [2601s]
+[agebinned shape] seed 32 rc=0 [2601s]
+=== exp114 model=agebinned mode=ve seed=33 popsize=25 workers=40 ===
+agebinned ve seed 33: joint=-4151.41 nh=-4150.88 ve=0.3654 p_U=0.729 mat=102d mult=1.00/1.00 nit=150 [3374s]
+[agebinned ve] seed 33 rc=0 [3375s]
+=== exp114 model=agebinned mode=shape seed=33 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+agebinned shape seed 33: joint=-4150.94 nh=-4150.94 ve=nan p_U=nan mat=101d mult=1.00/1.00 nit=150 [1567s]
+[agebinned shape] seed 33 rc=0 [1567s]
+Shard 2 done.

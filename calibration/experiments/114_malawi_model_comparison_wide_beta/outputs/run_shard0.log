@@ -1,0 +1,37 @@
+=== exp114 model=infage mode=ve seed=31 popsize=25 workers=40 ===
+infage ve seed 31: joint=-4141.91 nh=-4141.40 ve=0.3675 p_U=0.736 mat=104d mult=1.00/0.05 nit=150 [4437s]
+[infage ve] seed 31 rc=0 [4437s]
+=== exp114 model=infage mode=shape seed=31 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:366: RuntimeWarning: overflow encountered in multiply
+  update = max_diff[ind] * scale_new < max_diff_new * scale[ind]
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infage shape seed 31: joint=-4141.75 nh=-4141.75 ve=nan p_U=nan mat=107d mult=1.00/0.05 nit=150 [3048s]
+[infage shape] seed 31 rc=0 [3049s]
+=== exp114 model=infage mode=ve seed=32 popsize=25 workers=40 ===
+infage ve seed 32: joint=-4142.28 nh=-4141.78 ve=0.3688 p_U=0.737 mat=104d mult=0.98/0.05 nit=150 [4048s]
+[infage ve] seed 32 rc=0 [4049s]
+=== exp114 model=infage mode=shape seed=32 popsize=25 workers=40 ===
+infage shape seed 32: joint=-4141.45 nh=-4141.45 ve=nan p_U=nan mat=106d mult=1.00/0.05 nit=150 [3262s]
+[infage shape] seed 32 rc=0 [3262s]
+=== exp114 model=infage mode=ve seed=33 popsize=25 workers=40 ===
+infage ve seed 33: joint=-4142.19 nh=-4141.64 ve=0.3634 p_U=0.737 mat=105d mult=1.00/0.05 nit=150 [2426s]
+[infage ve] seed 33 rc=0 [2427s]
+=== exp114 model=infage mode=shape seed=33 popsize=25 workers=40 ===
+infage shape seed 33: joint=-4141.48 nh=-4141.48 ve=nan p_U=nan mat=106d mult=1.00/0.04 nit=150 [1459s]
+[infage shape] seed 33 rc=0 [1459s]
+Shard 0 done.
