@@ -1,0 +1,53 @@
+=== exp116 profile mode=ve symp_r2=0.0 seed=41 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.0 seed 41: joint=-4151.43 nh=-4151.13 ve=0.5900 p_U=0.711 mat=97d p_age=0.23/0.39/0.59 mult=0.00/0.00 nit=150 [3815s]
+[ve r2=0.0] seed 41 rc=0 [3816s]
+=== exp116 profile mode=ve symp_r2=0.25 seed=42 popsize=25 workers=40 ===
+symp_r2=0.25 seed 42: joint=-4154.83 nh=-4154.83 ve=0.4920 p_U=0.735 mat=104d p_age=0.34/0.63/0.98 mult=0.25/0.01 nit=150 [3564s]
+[ve r2=0.25] seed 42 rc=0 [3565s]
+=== exp116 profile mode=ve symp_r2=0.5 seed=43 popsize=25 workers=40 ===
+symp_r2=0.5 seed 43: joint=-4149.22 nh=-4149.10 ve=0.4317 p_U=0.743 mat=106d p_age=0.27/0.51/0.81 mult=0.50/0.03 nit=150 [3849s]
+[ve r2=0.5] seed 43 rc=0 [3850s]
+=== exp116 profile mode=ve symp_r2=1.0 seed=41 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=1.0 seed 41: joint=-4141.86 nh=-4141.35 ve=0.3675 p_U=0.740 mat=106d p_age=0.29/0.48/0.80 mult=1.00/0.05 nit=150 [4076s]
+[ve r2=1.0] seed 41 rc=0 [4077s]
+=== exp116 profile mode=shape symp_r2=0.0 seed=42 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.0 seed 42: joint=-4151.13 nh=-4151.13 ve=nan p_U=nan mat=97d p_age=0.26/0.45/0.68 mult=0.00/0.00 nit=150 [2782s]
+[shape r2=0.0] seed 42 rc=0 [2782s]
+=== exp116 profile mode=shape symp_r2=0.25 seed=43 popsize=25 workers=40 ===
+symp_r2=0.25 seed 43: joint=-4154.79 nh=-4154.79 ve=nan p_U=nan mat=103d p_age=0.28/0.52/0.80 mult=0.25/0.01 nit=150 [2736s]
+[shape r2=0.25] seed 43 rc=0 [2737s]
+=== exp116 profile mode=shape symp_r2=0.75 seed=41 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.75 seed 41: joint=-4144.36 nh=-4144.36 ve=nan p_U=nan mat=107d p_age=0.26/0.47/0.79 mult=0.75/0.04 nit=150 [2716s]
+[shape r2=0.75] seed 41 rc=0 [2717s]
+=== exp116 profile mode=shape symp_r2=1.0 seed=42 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=1.0 seed 42: joint=-4141.33 nh=-4141.33 ve=nan p_U=nan mat=107d p_age=0.36/0.57/0.97 mult=1.00/0.05 nit=150 [1645s]
+[shape r2=1.0] seed 42 rc=0 [1646s]
+Shard 0 done.

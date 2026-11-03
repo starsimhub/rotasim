@@ -1,0 +1,61 @@
+=== exp116 profile mode=ve symp_r2=0.0 seed=42 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.0 seed 42: joint=-4151.43 nh=-4151.13 ve=0.5900 p_U=0.711 mat=97d p_age=0.23/0.39/0.59 mult=0.00/0.00 nit=150 [3815s]
+[ve r2=0.0] seed 42 rc=0 [3816s]
+=== exp116 profile mode=ve symp_r2=0.25 seed=43 popsize=25 workers=40 ===
+symp_r2=0.25 seed 43: joint=-4154.85 nh=-4154.85 ve=0.4924 p_U=0.728 mat=102d p_age=0.36/0.66/0.98 mult=0.25/0.01 nit=150 [3580s]
+[ve r2=0.25] seed 43 rc=0 [3580s]
+=== exp116 profile mode=ve symp_r2=0.75 seed=41 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.75 seed 41: joint=-4144.61 nh=-4144.29 ve=0.3954 p_U=0.742 mat=106d p_age=0.25/0.44/0.73 mult=0.75/0.04 nit=150 [3683s]
+[ve r2=0.75] seed 41 rc=0 [3684s]
+=== exp116 profile mode=ve symp_r2=1.0 seed=42 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=1.0 seed 42: joint=-4141.84 nh=-4141.32 ve=0.3670 p_U=0.738 mat=105d p_age=0.24/0.38/0.64 mult=1.00/0.05 nit=150 [4132s]
+[ve r2=1.0] seed 42 rc=0 [4133s]
+=== exp116 profile mode=shape symp_r2=0.0 seed=43 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.0 seed 43: joint=-4151.13 nh=-4151.13 ve=nan p_U=nan mat=97d p_age=0.27/0.46/0.69 mult=0.00/0.00 nit=150 [2566s]
+[shape r2=0.0] seed 43 rc=0 [2567s]
+=== exp116 profile mode=shape symp_r2=0.5 seed=41 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.5 seed 41: joint=-4149.16 nh=-4149.16 ve=nan p_U=nan mat=108d p_age=0.29/0.54/0.88 mult=0.50/0.03 nit=150 [2593s]
+[shape r2=0.5] seed 41 rc=0 [2593s]
+=== exp116 profile mode=shape symp_r2=0.75 seed=42 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+symp_r2=0.75 seed 42: joint=-4144.39 nh=-4144.39 ve=nan p_U=nan mat=105d p_age=0.18/0.30/0.48 mult=0.75/0.04 nit=150 [2759s]
+[shape r2=0.75] seed 42 rc=0 [2759s]
+=== exp116 profile mode=shape symp_r2=1.0 seed=43 popsize=25 workers=40 ===
+symp_r2=1.0 seed 43: joint=-4141.37 nh=-4141.37 ve=nan p_U=nan mat=106d p_age=0.34/0.55/0.93 mult=1.00/0.05 nit=150 [1847s]
+[shape r2=1.0] seed 43 rc=0 [1848s]
+Shard 1 done.

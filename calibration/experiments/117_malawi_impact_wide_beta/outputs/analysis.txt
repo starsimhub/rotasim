@@ -1,0 +1,55 @@
+NO-BOOSTER <2y SYMPTOMATIC VE (%), take 0.6, FOI x1, 6mo layout; median [min,max] over 3 seeds
+
+cov 0.664 r2=0.00: <2y symp 43.8 [43.8, 43.8]   <12m symp 47.4 [47.3, 47.4]   6-23m all-inf 26.9 [26.1, 26.9]
+cov 0.664 r2=0.25: <2y symp 36.5 [36.4, 36.7]   <12m symp 39.2 [39.1, 39.3]   6-23m all-inf 22.4 [22.3, 22.5]
+cov 0.664 r2=0.50: <2y symp 31.9 [31.9, 31.9]   <12m symp 33.3 [33.3, 33.3]   6-23m all-inf 21.8 [21.6, 21.9]
+cov 0.664 r2=0.75: <2y symp 29.2 [29.1, 29.2]   <12m symp 29.5 [29.5, 29.5]   6-23m all-inf 21.8 [21.7, 21.8]
+cov 0.664 r2=1.00: <2y symp 27.3 [27.3, 27.3]   <12m symp 26.7 [26.7, 26.7]   6-23m all-inf 21.7 [21.5, 21.8]
+cov 0.89 r2=0.00: <2y symp 53.9 [53.9, 53.9]   <12m symp 57.6 [57.5, 57.6]   6-23m all-inf 33.4 [32.5, 33.4]
+cov 0.89 r2=0.25: <2y symp 45.1 [45.0, 45.3]   <12m symp 48.0 [48.0, 48.2]   6-23m all-inf 28.0 [27.7, 28.1]
+cov 0.89 r2=0.50: <2y symp 39.5 [39.5, 39.5]   <12m symp 41.1 [41.1, 41.1]   6-23m all-inf 27.1 [27.0, 27.3]
+cov 0.89 r2=0.75: <2y symp 36.2 [36.2, 36.3]   <12m symp 36.5 [36.5, 36.6]   6-23m all-inf 27.1 [27.1, 27.2]
+cov 0.89 r2=1.00: <2y symp 33.9 [33.9, 33.9]   <12m symp 33.2 [33.1, 33.2]   6-23m all-inf 27.0 [26.9, 27.1]
+
+FEASIBLE MAXIMUM COURSE TAKE (highest swept take that is feasible) and best-case <2y symptomatic VE (cov 0.89, FOI x0.7 / x1, at that take), by r2
+r2=0.00: max feasible take per seed [0.75, 0.75, 0.75]  best <2y VE FOI x0.7 70.4 [70.3, 70.4]  FOI x1 67.8 [67.8, 67.8]
+r2=0.25: max feasible take per seed [0.7, 0.75, 0.75]  best <2y VE FOI x0.7 60.3 [55.7, 60.7]  FOI x1 58.2 [53.7, 58.5]
+r2=0.50: max feasible take per seed [0.7, 0.7, 0.7]  best <2y VE FOI x0.7 48.9 [48.9, 48.9]  FOI x1 47.5 [47.5, 47.5]
+r2=0.75: max feasible take per seed [0.7, 0.7, 0.7]  best <2y VE FOI x0.7 45.0 [45.0, 45.1]  FOI x1 43.9 [43.8, 44.0]
+r2=1.00: max feasible take per seed [0.7, 0.7, 0.7]  best <2y VE FOI x0.7 42.3 [42.2, 42.3]  FOI x1 41.3 [41.3, 41.3]
+
+BOOSTER (take 0.85, take 0.6 primary), 6-23m ALL-INFECTION VE (%) and increment over no booster, by rule; median [min,max] over 3 seeds
+9mo primary 0.664 r2=0.00: no booster 27.0 [26.2, 27.0]  primcov +20.5 [20.5, 20.6]  blind +27.4 [27.4, 27.4]  anydose +22.0 [22.0, 22.2]  series +17.6 [17.6, 17.8]
+9mo primary 0.664 r2=0.25: no booster 22.5 [22.3, 22.6]  primcov +18.7 [18.7, 18.9]  blind +25.1 [25.0, 25.2]  anydose +20.2 [20.2, 20.4]  series +16.3 [16.3, 16.4]
+9mo primary 0.664 r2=0.50: no booster 21.8 [21.7, 21.9]  primcov +18.2 [18.1, 18.3]  blind +24.4 [24.3, 24.5]  anydose +19.5 [19.4, 19.6]  series +15.6 [15.6, 15.7]
+9mo primary 0.664 r2=0.75: no booster 21.8 [21.8, 21.8]  primcov +18.3 [18.2, 18.3]  blind +24.5 [24.4, 24.5]  anydose +19.5 [19.4, 19.5]  series +15.6 [15.5, 15.6]
+9mo primary 0.664 r2=1.00: no booster 21.7 [21.6, 21.8]  primcov +18.3 [18.2, 18.3]  blind +24.5 [24.4, 24.5]  anydose +19.4 [19.4, 19.4]  series +15.5 [15.5, 15.5]
+9mo primary 0.89 r2=0.00: no booster 33.6 [32.6, 33.6]  primcov +26.5 [26.5, 26.7]  blind +26.5 [26.5, 26.7]  anydose +24.9 [24.9, 25.1]  series +23.4 [23.4, 23.6]
+9mo primary 0.89 r2=0.25: no booster 28.1 [27.8, 28.2]  primcov +24.7 [24.6, 24.8]  blind +24.7 [24.6, 24.8]  anydose +23.2 [23.2, 23.4]  series +21.8 [21.8, 22.0]
+9mo primary 0.89 r2=0.50: no booster 27.2 [27.0, 27.3]  primcov +23.9 [23.8, 24.0]  blind +23.9 [23.8, 24.0]  anydose +22.4 [22.3, 22.5]  series +21.1 [21.0, 21.1]
+9mo primary 0.89 r2=0.75: no booster 27.2 [27.1, 27.2]  primcov +23.9 [23.8, 24.0]  blind +23.9 [23.8, 24.0]  anydose +22.4 [22.3, 22.4]  series +21.0 [20.9, 21.0]
+9mo primary 0.89 r2=1.00: no booster 27.1 [27.0, 27.2]  primcov +23.8 [23.8, 23.8]  blind +23.8 [23.8, 23.8]  anydose +22.3 [22.3, 22.3]  series +20.9 [20.9, 20.9]
+6mo primary 0.664 r2=0.00: no booster 26.9 [26.1, 26.9]  primcov +21.5 [21.3, 21.5]  blind +28.5 [28.3, 28.5]  anydose +23.2 [23.1, 23.2]  series +18.7 [18.7, 18.7]
+6mo primary 0.664 r2=0.25: no booster 22.4 [22.3, 22.5]  primcov +19.3 [19.3, 19.4]  blind +25.7 [25.7, 25.9]  anydose +21.0 [21.0, 21.2]  series +17.0 [17.0, 17.2]
+6mo primary 0.664 r2=0.50: no booster 21.8 [21.6, 21.9]  primcov +19.0 [18.9, 19.1]  blind +25.4 [25.3, 25.5]  anydose +20.6 [20.5, 20.6]  series +16.6 [16.5, 16.6]
+6mo primary 0.664 r2=0.75: no booster 21.8 [21.7, 21.8]  primcov +19.3 [19.2, 19.4]  blind +25.8 [25.7, 25.9]  anydose +20.7 [20.6, 20.8]  series +16.6 [16.6, 16.7]
+6mo primary 0.664 r2=1.00: no booster 21.7 [21.5, 21.8]  primcov +19.4 [19.4, 19.4]  blind +25.9 [25.9, 26.0]  anydose +20.8 [20.8, 20.8]  series +16.7 [16.7, 16.7]
+6mo primary 0.89 r2=0.00: no booster 33.4 [32.5, 33.4]  primcov +27.7 [27.7, 27.7]  blind +27.7 [27.7, 27.7]  anydose +26.2 [26.1, 26.2]  series +24.6 [24.6, 24.6]
+6mo primary 0.89 r2=0.25: no booster 28.0 [27.7, 28.1]  primcov +25.5 [25.4, 25.6]  blind +25.5 [25.4, 25.6]  anydose +24.0 [24.0, 24.2]  series +22.7 [22.7, 22.8]
+6mo primary 0.89 r2=0.50: no booster 27.1 [27.0, 27.3]  primcov +25.1 [24.9, 25.1]  blind +25.1 [24.9, 25.1]  anydose +23.6 [23.5, 23.6]  series +22.2 [22.1, 22.2]
+6mo primary 0.89 r2=0.75: no booster 27.1 [27.1, 27.2]  primcov +25.3 [25.2, 25.4]  blind +25.3 [25.2, 25.4]  anydose +23.7 [23.6, 23.9]  series +22.3 [22.2, 22.4]
+6mo primary 0.89 r2=1.00: no booster 27.0 [26.9, 27.1]  primcov +25.4 [25.4, 25.4]  blind +25.4 [25.4, 25.4]  anydose +23.8 [23.8, 23.8]  series +22.4 [22.4, 22.4]
+
+BOOSTER <2y SYMPTOMATIC VE (%), 9mo, by rule
+primary 0.664 r2=0.00: none 43.6 [43.6, 43.6]  primcov 61.2 [61.1, 61.2]  blind 68.0 [67.9, 68.0]  anydose 59.7 [59.5, 59.7]  series 55.2 [55.1, 55.2]
+primary 0.664 r2=0.25: none 36.3 [36.3, 36.5]  primcov 51.2 [51.2, 51.5]  blind 57.0 [57.0, 57.3]  anydose 50.5 [50.5, 50.8]  series 46.8 [46.8, 47.1]
+primary 0.664 r2=0.50: none 31.8 [31.8, 31.8]  primcov 45.4 [45.3, 45.4]  blind 50.6 [50.5, 50.6]  anydose 45.0 [44.9, 45.0]  series 41.6 [41.6, 41.6]
+primary 0.664 r2=0.75: none 29.2 [29.1, 29.2]  primcov 42.4 [42.4, 42.5]  blind 47.5 [47.4, 47.6]  anydose 42.2 [42.2, 42.2]  series 38.9 [38.9, 38.9]
+primary 0.664 r2=1.00: none 27.3 [27.3, 27.3]  primcov 40.6 [40.5, 40.6]  blind 45.6 [45.5, 45.6]  anydose 40.3 [40.3, 40.3]  series 37.1 [37.1, 37.1]
+primary 0.89 r2=0.00: none 53.7 [53.7, 53.7]  primcov 74.7 [74.5, 74.7]  blind 74.7 [74.5, 74.7]  anydose 72.0 [71.9, 72.0]  series 70.3 [70.2, 70.3]
+primary 0.89 r2=0.25: none 44.9 [44.9, 45.1]  primcov 63.6 [63.5, 63.9]  blind 63.6 [63.5, 63.9]  anydose 61.5 [61.5, 61.8]  series 60.0 [60.0, 60.4]
+primary 0.89 r2=0.50: none 39.4 [39.4, 39.4]  primcov 56.7 [56.6, 56.7]  blind 56.7 [56.6, 56.7]  anydose 54.9 [54.8, 54.9]  series 53.6 [53.5, 53.6]
+primary 0.89 r2=0.75: none 36.2 [36.1, 36.3]  primcov 53.1 [53.1, 53.2]  blind 53.1 [53.1, 53.2]  anydose 51.4 [51.4, 51.5]  series 50.2 [50.1, 50.2]
+primary 0.89 r2=1.00: none 33.9 [33.9, 34.0]  primcov 50.8 [50.7, 50.8]  blind 50.8 [50.7, 50.8]  anydose 49.1 [49.1, 49.2]  series 47.9 [47.8, 47.9]
+
+OLD exp101-ridge Malawi (exp103, take 0.6, cov 0.89, FOI x1) <2y symptomatic VE per seed (%): {20260817: 33.9, 1: 53.9, 2: 52.4, 3: 53.1, 4: 35.1, 5: 53.6}
