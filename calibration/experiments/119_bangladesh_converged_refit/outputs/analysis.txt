@@ -1,0 +1,20 @@
+age_binned pin : exp119 per-seed joint [-190.1, -190.1, -190.1] (spread 0.00); exp102 best -190.10 (range -193.1 to -190.1); gain +0.00
+   best exp119: nh -186.01 VE y1 0.290 y2 0.365 take 0.600 nit 150 wall 68min | exp102 best VE y1 0.290 y2 0.364 take 0.600
+   exp119 VE y1 per seed [0.29, 0.29, 0.29]; take per seed [0.6, 0.6, 0.6]
+age_binned free: exp119 per-seed joint [-186.98, -186.98, -186.98] (spread 0.00); exp102 best -186.99 (range -189.1 to -187.0); gain +0.01
+   best exp119: nh -184.44 VE y1 0.429 y2 0.440 take 0.898 nit 150 wall 74min | exp102 best VE y1 0.434 y2 0.443 take 0.901
+   exp119 VE y1 per seed [0.429, 0.429, 0.429]; take per seed [0.898, 0.898, 0.898]
+infnum     pin : exp119 per-seed joint [-209.82, -209.93, -209.92] (spread 0.11); exp102 best -210.29 (range -210.8 to -210.3); gain +0.46
+   best exp119: nh -204.71 VE y1 0.268 y2 0.403 take 0.600 nit 150 wall 73min | exp102 best VE y1 0.274 y2 0.408 take 0.600
+   exp119 VE y1 per seed [0.268, 0.267, 0.28]; take per seed [0.6, 0.6, 0.6]
+infnum     free: exp119 per-seed joint [-205.38, -205.38, -205.38] (spread 0.00); exp102 best -205.39 (range -206.6 to -205.4); gain +0.00
+   best exp119: nh -202.53 VE y1 0.459 y2 0.437 take 0.990 nit 150 wall 69min | exp102 best VE y1 0.459 y2 0.438 take 0.990
+   exp119 VE y1 per seed [0.459, 0.459, 0.459]; take per seed [0.99, 0.99, 0.99]
+--- parameter differences, best exp119 per cell ---
+age_binned pin: log_base_beta=-0.425 sus_after_1=1 sus_r2=0.132 sus_r3=0.0468 log_titer_median=1.39 titer_gsd=2.85 titer_half_life_days=25.2 hill_slope=4.15 maternal_efficacy=0.5 p_symp_age_0_6=0.296 p_symp_age_6_11=1 p_symp_age_12plus=0.61
+age_binned free: log_base_beta=-1.94 sus_after_1=1 sus_r2=0.305 sus_r3=0.522 log_titer_median=1.39 titer_gsd=2.81 titer_half_life_days=25 hill_slope=7.48 maternal_efficacy=0.5 p_symp_age_0_6=0.31 p_symp_age_6_11=1 p_symp_age_12plus=0.54
+infnum pin: log_base_beta=-2.86 sus_after_1=0.998 sus_r2=0.961 sus_r3=0.52 log_titer_median=1.47 titer_gsd=2.23 titer_half_life_days=25.8 hill_slope=7.43 maternal_efficacy=0.539 p_symp_order1=0.689 p_symp_order2=0.712 p_symp_order3plus=0.0605
+infnum free: log_base_beta=-2.45 sus_after_1=1 sus_r2=0.32 sus_r3=1 log_titer_median=1.59 titer_gsd=1.86 titer_half_life_days=30.1 hill_slope=2.81 maternal_efficacy=0.5 p_symp_order1=0.392 p_symp_order2=0.721 p_symp_order3plus=0.56
+--- age_binned minus infnum, best joint / nh ---
+pin: joint +19.72, nh +18.71
+free: joint +18.40, nh +18.09

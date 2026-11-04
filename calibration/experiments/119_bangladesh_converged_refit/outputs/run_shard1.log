@@ -1,0 +1,17 @@
+[bangladesh] Targets: IR={'<6 m': (27, 1415.0), '6-11 m': (74, 1379.0), '12-23 m': (59, 2515.0)}, repeat=60/149, n_firstinf=265, n_censoring_ages=115
+=== exp119 model=age_binned variant=pin seed=61 popsize=25 workers=40 ===
+age_binned pin seed 61: joint=-190.10 nh=-186.01 ve_y1=0.290 ve_y2=0.365 take=0.600 nit=150 [4075s]
+[age_binned pin] seed 61 rc=0 [4075s]
+[bangladesh] Targets: IR={'<6 m': (27, 1415.0), '6-11 m': (74, 1379.0), '12-23 m': (59, 2515.0)}, repeat=60/149, n_firstinf=265, n_censoring_ages=115
+=== exp119 model=age_binned variant=pin seed=62 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/102_india_bangladesh_maternal_vaccine_interaction/cohort_bd_age_binned_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+age_binned pin seed 62: joint=-190.10 nh=-186.01 ve_y1=0.290 ve_y2=0.365 take=0.600 nit=150 [3901s]
+[age_binned pin] seed 62 rc=0 [3902s]
+[bangladesh] Targets: IR={'<6 m': (27, 1415.0), '6-11 m': (74, 1379.0), '12-23 m': (59, 2515.0)}, repeat=60/149, n_firstinf=265, n_censoring_ages=115
+=== exp119 model=age_binned variant=pin seed=63 popsize=25 workers=40 ===
+age_binned pin seed 63: joint=-190.10 nh=-186.01 ve_y1=0.290 ve_y2=0.365 take=0.600 nit=150 [3653s]
+[age_binned pin] seed 63 rc=0 [3654s]
+Shard 1 done.
