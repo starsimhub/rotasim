@@ -1,0 +1,29 @@
+--- shape mode (best of 3 seeds; deficit vs best; AIC/BIC use n = 3498 cases) ---
+infage    k=14 logL -5220.64 (deficit +0.00) AIC 10469.3 BIC 10555.5 | seeds [-5220.64, -5220.64, -5220.64] | mat 172d
+agebinned k=12 logL -5220.86 (deficit -0.21) AIC 10465.7 BIC 10539.6 | seeds [-5220.86, -5220.86, -5220.86] | mat 215d
+infnum    k=12 logL -5223.03 (deficit -2.38) AIC 10470.1 BIC 10544.0 | seeds [-5223.07, -5223.07, -5223.03] | mat 53d
+mono      k=12 logL -5237.63 (deficit -16.98) AIC 10499.3 BIC 10573.2 | seeds [-5237.63, -5237.63, -5237.63] | mat 125d
+--- ve mode (best of 3 seeds; deficit vs best; AIC/BIC use n = 3498 cases) ---
+infage    k=14 logL -5220.80 (deficit +0.00) nh -5220.73 VE-term -0.07 AIC 10469.6 BIC 10555.8 | seeds [-5220.82, -5220.8, -5220.8] | VE 0.866 p_U 0.906 mat 69d
+agebinned k=12 logL -5225.72 (deficit -4.92) nh -5220.72 VE-term -5.00 AIC 10475.4 BIC 10549.4 | seeds [-5225.94, -5225.73, -5225.72] | VE 0.713 p_U 0.685 mat 25d
+infnum    k=12 logL -5246.33 (deficit -25.53) nh -5240.03 VE-term -6.30 AIC 10516.7 BIC 10590.6 | seeds [-5246.33, -5246.33, -5246.33] | VE 0.696 p_U 0.685 mat 26d
+mono      k=12 logL -5292.40 (deficit -71.61) nh -5277.19 VE-term -15.21 AIC 10608.8 BIC 10682.7 | seeds [-5292.86, -5292.4, -5292.4] | VE 0.611 p_U 1.000 mat 79d
+--- fitted parameters, best per cell ---
+infage shape: base_beta 1.231 sus1 0.41 sus_r2 0.36 sus_r3 0.09 mat_eff 0.53 order_mult [1.0, 0.89, 0.24] p_age [0.6, 0.44, 0.81]
+infage ve: base_beta 1.069 sus1 0.32 sus_r2 0.03 sus_r3 0.31 mat_eff 0.96 order_mult [1.0, 0.12, 0.11] p_age [0.17, 0.35, 0.72]
+agebinned shape: base_beta 3.000 sus1 0.24 sus_r2 0.03 sus_r3 0.48 mat_eff 0.63 order_mult [1.0, 1.0, 1.0] p_age [0.74, 0.38, 0.63]
+agebinned ve: base_beta 2.981 sus1 0.31 sus_r2 0.02 sus_r3 0.23 mat_eff 0.50 order_mult [1.0, 1.0, 1.0] p_age [0.12, 0.51, 0.88]
+infnum shape: base_beta 0.760 sus1 0.85 sus_r2 0.94 sus_r3 0.03 mat_eff 0.74 order_mult [0.24, 0.87, 0.78] p_age [1.0, 1.0, 1.0]
+infnum ve: base_beta 2.745 sus1 0.13 sus_r2 0.05 sus_r3 0.95 mat_eff 0.50 order_mult [0.0, 0.09, 0.0] p_age [1.0, 1.0, 1.0]
+mono shape: base_beta 0.615 sus1 1.00 sus_r2 0.03 sus_r3 1.00 mat_eff 0.59 order_mult [1.0, 1.0, 0.78] p_age [0.44, 0.44, 0.44]
+mono ve: base_beta 1.070 sus1 1.00 sus_r2 0.01 sus_r3 0.36 mat_eff 0.67 order_mult [1.0, 1.0, 0.42] p_age [0.9, 0.9, 0.9]
+--- ve mode, VE per seed and target 0.85 (sigma 0.0434) ---
+infage: 0.856 0.866 0.866   z = [0.1, 0.4, 0.4]
+agebinned: 0.711 0.713 0.713   z = [-3.2, -3.2, -3.2]
+infnum: 0.696 0.696 0.696   z = [-3.5, -3.5, -3.5]
+mono: 0.611 0.611 0.611   z = [-5.5, -5.5, -5.5]
+--- cost of the VE anchor: best ve-mode nh minus best shape-mode logL ---
+infage: -0.09 (nh only) ; -0.15 (joint)
+agebinned: +0.14 (nh only) ; -4.86 (joint)
+infnum: -17.00 (nh only) ; -23.30 (joint)
+mono: -39.56 (nh only) ; -54.77 (joint)
