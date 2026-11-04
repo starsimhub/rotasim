@@ -1,0 +1,13 @@
+=== exp118 dip r2=0.05 branch=B seed=51 popsize=25 workers=40 ===
+r2=0.05 branch B seed 51: joint=-4151.83 sus1=1.00 base_beta=0.798 mat=101d p_age=0.30/0.53/0.87 nit=150 [2872s]
+[r2=0.05 branch B] rc=0 [2873s]
+=== exp118 dip r2=0.15 branch=B seed=51 popsize=25 workers=40 ===
+r2=0.15 branch B seed 51: joint=-4154.55 sus1=1.00 base_beta=0.930 mat=102d p_age=0.35/0.63/0.97 nit=150 [2854s]
+[r2=0.15 branch B] rc=0 [2855s]
+=== exp118 dip r2=0.25 branch=B seed=51 popsize=25 workers=40 ===
+r2=0.25 branch B seed 51: joint=-4154.70 sus1=1.00 base_beta=1.102 mat=104d p_age=0.34/0.62/0.95 nit=150 [2736s]
+[r2=0.25 branch B] rc=0 [2737s]
+=== exp118 dip r2=0.4 branch=B seed=51 popsize=25 workers=40 ===
+r2=0.4 branch B seed 51: joint=-4151.64 sus1=1.00 base_beta=1.436 mat=106d p_age=0.33/0.62/1.00 nit=150 [2061s]
+[r2=0.4 branch B] rc=0 [2061s]
+Shard 1 done.
