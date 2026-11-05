@@ -57,3 +57,11 @@ for a, site in zip(ax, LAB):
     a.bar(xs - w, [x[3] for x in o], w, label='no booster'); a.bar(xs, [x[5] for x in o], w, label='booster @ primary cov'); a.bar(xs + w, [x[4] for x in o], w, label='booster @ MCV1')
     a.set_xticks(xs); a.set_xticklabels([f'primary {x[2]}' for x in o]); a.set_title(f'{LAB[site]} (MCV1 {MCV[site]:.2f})')
 ax[0].set_ylabel('6-23m all-infection VE, % (9mo, take 0.85)'); ax[0].legend(fontsize=7); plt.tight_layout(); plt.savefig(HERE / 'figures/booster_mcv1.png', dpi=130)
+# Two-panel version (Malawi vs India TN) with the take stated in the labels; the four-panel figure above is kept
+PTAKE = {'malawi': 'primary course take 0.6', 'india_tn': 'primary course take fitted per seed'}
+fig, ax = plt.subplots(1, 2, figsize=(9, 4.2), sharey=True)
+for a, site in zip(ax, ('malawi', 'india_tn')):
+    o = [x for x in out if x[0] == site and x[1] == '9mo']; xs = np.arange(len(o)); w = 0.27
+    a.bar(xs - w, [x[3] for x in o], w, label='no booster'); a.bar(xs, [x[5] for x in o], w, label='booster @ primary cov'); a.bar(xs + w, [x[4] for x in o], w, label='booster @ MCV1')
+    a.set_xticks(xs); a.set_xticklabels([f'primary coverage {x[2]}' for x in o]); a.set_title(f'{LAB[site]} (MCV1 {MCV[site]:.2f})\n{PTAKE[site]}', fontsize=10)
+ax[0].set_ylabel('6-23m all-infection VE, %\n(9-month booster, booster take 0.85)'); ax[0].legend(fontsize=7); plt.tight_layout(); plt.savefig(HERE / 'figures/booster_mcv1_malawi_vs_india_tn.png', dpi=130)
