@@ -1,0 +1,33 @@
+--- v1 (best of 3 seeds; deficit vs best; joint = nh + take prior + VE term(s)) ---
+infage    k=15 logL -5220.74 (deficit +0.00) nh -5220.69 take-prior -0.03 VE1-term -0.02 VE2-term +0.00 | AIC 10471.4 (nh only) | seeds [-5220.74, -5220.76, -5220.76] | VE1 0.858 VE2 0.840 T 0.888 p_U 0.925 mat 74d
+agebinned k=13 logL -5221.73 (deficit -0.99) nh -5220.72 take-prior -0.90 VE1-term -0.11 VE2-term +0.00 | AIC 10467.4 (nh only) | seeds [-5221.75, -5221.79, -5221.73] | VE1 0.830 VE2 0.832 T 0.967 p_U 0.821 mat 28d
+infnum    k=13 logL -5226.17 (deficit -5.43) nh -5223.65 take-prior -1.62 VE1-term -0.89 VE2-term +0.00 | AIC 10473.3 (nh only) | seeds [-5232.57, -5226.17, -5227.51] | VE1 0.792 VE2 0.884 T 0.990 p_U 1.000 mat 48d
+mono      k=13 logL -5275.02 (deficit -54.28) nh -5267.37 take-prior -4.80 VE1-term -2.84 VE2-term +0.00 | AIC 10560.7 (nh only) | seeds [-5275.62, -5275.78, -5275.02] | VE1 0.747 VE2 0.735 T 0.745 p_U 1.000 mat 136d
+--- v2 (best of 3 seeds; deficit vs best; joint = nh + take prior + VE term(s)) ---
+infage    k=15 logL -5222.26 (deficit +0.00) nh -5220.72 take-prior -0.00 VE1-term -0.26 VE2-term -1.28 | AIC 10471.4 (nh only) | seeds [-5222.26, -5222.26, -5222.28] | VE1 0.819 VE2 0.785 T 0.902 p_U 0.867 mat 65d
+agebinned k=13 logL -5223.47 (deficit -1.21) nh -5220.72 take-prior -0.70 VE1-term -0.41 VE2-term -1.64 | AIC 10467.4 (nh only) | seeds [-5223.47, -5223.49, -5223.52] | VE1 0.811 VE2 0.817 T 0.959 p_U 0.801 mat 29d
+infnum    k=13 logL -5230.01 (deficit -7.75) nh -5224.45 take-prior -1.62 VE1-term -1.49 VE2-term -2.45 | AIC 10474.9 (nh only) | seeds [-5230.01, -5245.52, -5230.82] | VE1 0.775 VE2 0.878 T 0.990 p_U 0.905 mat 30d
+mono      k=13 logL -5276.25 (deficit -53.99) nh -5267.67 take-prior -4.83 VE1-term -2.97 VE2-term -0.79 | AIC 10561.3 (nh only) | seeds [-5276.25, -5276.33, -5276.28] | VE1 0.744 VE2 0.732 T 0.745 p_U 0.999 mat 136d
+--- per-seed VE1 / VE2 / take ---
+infage v1: VE1 [0.858, 0.856, 0.856] VE2 [0.84, 0.835, 0.834] T [0.888, 0.89, 0.891] mat [74, 63, 76]
+infage v2: VE1 [0.823, 0.819, 0.821] VE2 [0.785, 0.785, 0.775] T [0.909, 0.902, 0.914] mat [63, 65, 72]
+agebinned v1: VE1 [0.83, 0.829, 0.83] VE2 [0.833, 0.836, 0.832] T [0.968, 0.969, 0.967] mat [29, 28, 28]
+agebinned v2: VE1 [0.811, 0.81, 0.811] VE2 [0.817, 0.813, 0.816] T [0.959, 0.961, 0.962] mat [29, 31, 31]
+infnum v1: VE1 [0.762, 0.792, 0.814] VE2 [0.856, 0.884, 0.886] T [0.979, 0.99, 0.99] mat [54, 48, 48]
+infnum v2: VE1 [0.775, 0.616, 0.769] VE2 [0.878, 0.823, 0.872] T [0.99, 0.967, 0.987] mat [30, 47, 44]
+mono v1: VE1 [0.744, 0.747, 0.747] VE2 [0.731, 0.734, 0.735] T [0.744, 0.747, 0.745] mat [137, 135, 136]
+mono v2: VE1 [0.744, 0.746, 0.74] VE2 [0.732, 0.734, 0.728] T [0.745, 0.744, 0.739] mat [136, 135, 138]
+--- vs exp120 (take pinned 0.9, <12 m anchor): best nh logL, VE1 ---
+infage    exp120 joint -5220.80 nh -5220.73 VE 0.866 | exp121 v1 nh -5220.69 VE1 0.858 T 0.888 (nh gain +0.04)
+agebinned exp120 joint -5225.72 nh -5220.72 VE 0.713 | exp121 v1 nh -5220.72 VE1 0.830 T 0.967 (nh gain -0.00)
+infnum    exp120 joint -5246.33 nh -5240.03 VE 0.696 | exp121 v1 nh -5223.65 VE1 0.792 T 0.990 (nh gain +16.37)
+mono      exp120 joint -5292.40 nh -5277.19 VE 0.611 | exp121 v1 nh -5267.37 VE1 0.747 T 0.745 (nh gain +9.81)
+--- fitted parameters (best per cell) ---
+infage v1: base_beta 1.034 sus1 0.27 sus_r2 0.03 sus_r3 0.35 mat_eff 0.86 order_mult [1.0, 0.11, 0.09] p_age [0.17, 0.33, 0.67]
+infage v2: base_beta 1.036 sus1 0.55 sus_r2 0.04 sus_r3 0.28 mat_eff 0.84 order_mult [1.0, 0.22, 0.22] p_age [0.16, 0.38, 0.81]
+agebinned v1: base_beta 2.803 sus1 0.30 sus_r2 0.02 sus_r3 0.43 mat_eff 0.50 order_mult [1.0, 1.0, 1.0] p_age [0.13, 0.51, 0.89]
+agebinned v2: base_beta 3.000 sus1 0.32 sus_r2 0.02 sus_r3 0.14 mat_eff 0.52 order_mult [1.0, 1.0, 1.0] p_age [0.14, 0.54, 0.94]
+infnum v1: base_beta 2.521 sus1 0.58 sus_r2 0.00 sus_r3 0.83 mat_eff 0.56 order_mult [0.01, 0.07, 1.0] p_age [1.0, 1.0, 1.0]
+infnum v2: base_beta 1.741 sus1 0.59 sus_r2 0.01 sus_r3 0.80 mat_eff 0.56 order_mult [0.01, 0.11, 0.2] p_age [1.0, 1.0, 1.0]
+mono v1: base_beta 0.856 sus1 0.74 sus_r2 0.00 sus_r3 0.46 mat_eff 0.83 order_mult [1.0, 0.0, 0.0] p_age [0.8, 0.8, 0.8]
+mono v2: base_beta 0.571 sus1 0.64 sus_r2 0.04 sus_r3 0.44 mat_eff 0.98 order_mult [1.0, 0.01, 0.0] p_age [0.31, 0.31, 0.31]

@@ -1,0 +1,5 @@
+saturated multinomial logL -917.93
+infage    k=14 seeds [-917.93, -917.93, -917.93] best minus saturated -0.00 mat [308, 303, 231] d  wall [93, 95, 74] min
+agebinned k=12 seeds [-917.93, -917.93, -917.93] best minus saturated -0.00 mat [57, 61, 46] d  wall [87, 78, 77] min
+infnum    k=12 seeds [-925.26, -925.26, -925.26] best minus saturated -7.33 mat [182, 182, 182] d  wall [86, 92, 71] min
+mono      k=12 seeds [-927.47, -927.47, -927.47] best minus saturated -9.54 mat [311, 311, 311] d  wall [84, 83, 76] min
