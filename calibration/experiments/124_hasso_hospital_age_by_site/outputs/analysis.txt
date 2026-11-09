@@ -1,0 +1,15 @@
+--- bangladesh: N = 7296 pseudo-cases, 9 bins, saturated logL -11275.28 ---
+infage    k=14 seeds [-11320.58, -11317.41] (minus saturated [-45.3, -42.13]) spread 3.17 mat [210, 191] d
+agebinned k=12 seeds [-11315.5, -11319.12] (minus saturated [-40.22, -43.84]) spread 3.62 mat [186, 182] d
+infnum    k=12 seeds [-11293.72, -11329.86] (minus saturated [-18.44, -54.58]) spread 36.15 mat [108, 212] d
+mono      k=12 seeds [-11329.64, -11329.86] (minus saturated [-54.36, -54.58]) spread 0.22 mat [212, 211] d
+--- india: N = 930 pseudo-cases, 9 bins, saturated logL -1674.53 ---
+infage    k=14 seeds [-1678.76, -1679.35] (minus saturated [-4.23, -4.82]) spread 0.58 mat [75, 75] d
+agebinned k=12 seeds [-1678.72, -1678.74] (minus saturated [-4.19, -4.21]) spread 0.02 mat [75, 74] d
+infnum    k=12 seeds [-1675.35, -1674.59] (minus saturated [-0.82, -0.06]) spread 0.77 mat [35, 49] d
+mono      k=12 seeds [-1686.21, -1686.47] (minus saturated [-11.68, -11.94]) spread 0.27 mat [101, 100] d
+--- malawi: N = 806 pseudo-cases, 9 bins, saturated logL -1451.01 ---
+infage    k=14 seeds [-1454.91, -1454.91] (minus saturated [-3.9, -3.9]) spread 0.00 mat [77, 77] d
+agebinned k=12 seeds [-1457.4, -1457.67] (minus saturated [-6.39, -6.66]) spread 0.27 mat [100, 89] d
+infnum    k=12 seeds [-1451.1, -1451.11] (minus saturated [-0.09, -0.11]) spread 0.01 mat [54, 57] d
+mono      k=12 seeds [-1458.6, -1458.6] (minus saturated [-7.59, -7.59]) spread 0.00 mat [88, 88] d
