@@ -1,0 +1,55 @@
+=== malawi: Hasso data median 7.39 months (binned, n=806); columns: cohort-predictor median continuous / binned, nh logL here (recorded), mat duration
+infnum+age r2=0.75 seed 41: 7.7 / 7.9  logL -1479.4  mat 106d
+infnum+age r2=0.75 seed 43: 7.7 / 8.0  logL -1480.2  mat 107d
+infnum+age r2=0.75 seed 42: 7.8 / 8.0  logL -1479.0  mat 104d
+infnum+age r2=1.0 seed 42: 7.8 / 8.0  logL -1479.1  mat 105d
+infnum+age r2=1.0 seed 41: 7.8 / 8.0  logL -1478.4  mat 106d
+infnum+age r2=1.0 seed 43: 7.8 / 8.0  logL -1479.4  mat 104d
+hasso_its|agebinned seed 211: 7.4 / 7.5  logL -1457.7  mat 87d
+hasso_its|agebinned seed 212: 7.3 / 7.5  logL -1457.7  mat 88d
+hasso_its|infnum seed 211: 7.3 / 7.5  logL -1452.4  mat 76d
+hasso_its|infnum seed 212: 7.3 / 7.4  logL -1451.9  mat 69d
+hasso_shape|infage seed 111: 7.2 / 7.4  logL -1454.9 (recorded -1454.9)  mat 77d
+hasso_shape|infage seed 112: 7.2 / 7.4  logL -1454.9 (recorded -1454.9)  mat 77d
+hasso_shape|agebinned seed 111: 7.3 / 7.5  logL -1457.4 (recorded -1457.4)  mat 100d
+hasso_shape|agebinned seed 112: 7.3 / 7.5  logL -1457.7 (recorded -1457.7)  mat 89d
+hasso_shape|infnum seed 111: 7.2 / 7.4  logL -1451.1 (recorded -1451.1)  mat 54d
+hasso_shape|infnum seed 112: 7.2 / 7.4  logL -1451.1 (recorded -1451.1)  mat 57d
+hasso_shape|mono seed 111: 7.1 / 7.2  logL -1458.6 (recorded -1458.6)  mat 88d
+hasso_shape|mono seed 112: 7.1 / 7.2  logL -1458.6 (recorded -1458.6)  mat 88d
+=== bangladesh: Hasso data median 10.87 months (binned, n=7296); columns: cohort-predictor median continuous / binned, nh logL here (recorded), mat duration
+cohort_bd|age_binned seed 20260817: 13.5 / 14.0  logL -12902.8 (recorded -190.3)  mat 27d
+cohort_bd|age_binned seed 1: 13.8 / 14.4  logL -12964.0 (recorded -191.2)  mat 31d
+cohort_bd|age_binned seed 2: 15.7 / 16.4  logL -13655.1 (recorded -193.1)  mat 36d
+cohort_bd|age_binned seed 3: 13.5 / 13.9  logL -12872.4 (recorded -190.2)  mat 26d
+cohort_bd|age_binned seed 4: 13.7 / 14.2  logL -12938.5 (recorded -190.1)  mat 25d
+cohort_bd|age_binned seed 5: 14.0 / 14.6  logL -13049.7 (recorded -190.8)  mat 29d
+cohort_bd|infnum seed 20260817: 13.6 / 14.0  logL -13480.9 (recorded -210.5)  mat 35d
+cohort_bd|infnum seed 1: 14.2 / 14.8  logL -13701.2 (recorded -210.8)  mat 34d
+cohort_bd|infnum seed 2: 15.0 / 15.8  logL -14119.6 (recorded -210.6)  mat 39d
+cohort_bd|infnum seed 3: 13.5 / 14.0  logL -13508.1 (recorded -210.3)  mat 36d
+cohort_bd|infnum seed 4: 14.2 / 14.7  logL -13778.4 (recorded -210.4)  mat 31d
+cohort_bd|infnum seed 5: 14.7 / 15.3  logL -14020.2 (recorded -210.5)  mat 35d
+hasso_shape|agebinned seed 111: 10.7 / 10.8  logL -11315.5 (recorded -11315.5)  mat 186d
+hasso_shape|agebinned seed 112: 10.7 / 10.8  logL -11319.1 (recorded -11319.1)  mat 182d
+hasso_shape|infnum seed 111: 10.8 / 10.9  logL -11293.7 (recorded -11293.7)  mat 108d
+hasso_shape|infnum seed 112: 10.7 / 10.8  logL -11329.9 (recorded -11329.9)  mat 212d
+hasso_shape|infage seed 111: 10.8 / 10.8  logL -11320.6 (recorded -11320.6)  mat 210d
+hasso_shape|infage seed 112: 10.7 / 10.8  logL -11317.4 (recorded -11317.4)  mat 191d
+hasso_shape|mono seed 111: 10.7 / 10.8  logL -11329.6 (recorded -11329.6)  mat 212d
+hasso_shape|mono seed 112: 10.7 / 10.8  logL -11329.9 (recorded -11329.9)  mat 211d
+=== india: Hasso data median 10.59 months (binned, n=930); columns: cohort-predictor median continuous / binned, nh logL here (recorded), mat duration
+cohort_tn|age_binned seed 20260817: 18.6 / 18.8  logL -1985.1  mat 29d
+cohort_tn|age_binned seed 1: 21.5 / 21.6  logL -2049.4  mat 26d
+cohort_tn|age_binned seed 2: 18.1 / 18.4  logL -1972.7  mat 27d
+cohort_tn|age_binned seed 3: 17.8 / 18.0  logL -1991.9  mat 27d
+cohort_tn|age_binned seed 4: 19.1 / 19.3  logL -1989.7  mat 27d
+cohort_tn|age_binned seed 5: 19.6 / 19.8  logL -2003.9  mat 27d
+hasso_shape|infage seed 111: 10.4 / 10.5  logL -1678.8 (recorded -1678.8)  mat 75d
+hasso_shape|infage seed 112: 10.4 / 10.5  logL -1679.3 (recorded -1679.3)  mat 75d
+hasso_shape|agebinned seed 111: 10.5 / 10.5  logL -1678.7 (recorded -1678.7)  mat 75d
+hasso_shape|agebinned seed 112: 10.5 / 10.5  logL -1678.7 (recorded -1678.7)  mat 74d
+hasso_shape|infnum seed 111: 10.5 / 10.6  logL -1675.4 (recorded -1675.4)  mat 35d
+hasso_shape|infnum seed 112: 10.5 / 10.6  logL -1674.6 (recorded -1674.6)  mat 49d
+hasso_shape|mono seed 111: 10.5 / 10.5  logL -1686.2 (recorded -1686.2)  mat 101d
+hasso_shape|mono seed 112: 10.5 / 10.6  logL -1686.5 (recorded -1686.5)  mat 100d

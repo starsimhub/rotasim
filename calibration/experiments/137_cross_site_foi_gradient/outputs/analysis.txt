@@ -1,0 +1,35 @@
+VE (<2 y symptomatic, %) at primary coverage 0.85, course take 0.7; fit x1 median age of first infection (9-month layout) / VE none / VE blind 9 mo / increment
+
+bangladesh | cohort age_binned seed 1: 6.7 m / 31.8 / 59.9 / +28.1
+bangladesh | cohort age_binned seed 2: 6.9 m / 26.4 / 48.6 / +22.2
+bangladesh | cohort age_binned seed 3: 6.9 m / 33.3 / 61.7 / +28.4
+bangladesh | cohort age_binned seed 4: 6.8 m / 32.9 / 61.2 / +28.3
+bangladesh | cohort age_binned seed 5: 6.7 m / 32.2 / 60.0 / +27.7
+bangladesh | cohort age_binned seed 20260817: 6.9 m / 32.7 / 61.0 / +28.3
+bangladesh | cohort infnum seed 1: 7.9 m / 33.2 / 61.7 / +28.5
+bangladesh | cohort infnum seed 2: 7.9 m / 26.4 / 43.0 / +16.6
+bangladesh | cohort infnum seed 3: 8.1 m / 31.9 / 56.6 / +24.7
+bangladesh | cohort infnum seed 4: 8.1 m / 32.8 / 59.6 / +26.7
+bangladesh | cohort infnum seed 5: 7.9 m / 28.7 / 48.4 / +19.7
+bangladesh | cohort infnum seed 20260817: 8.1 m / 33.5 / 60.8 / +27.2
+bangladesh | Hasso infnum seed 111: 5.8 m / 24.3 / 51.1 / +26.9
+india | Hasso agebinned seed 111: 7.0 m / 44.4 / 70.2 / +25.7
+india | Hasso agebinned seed 112: 7.0 m / 44.5 / 70.1 / +25.7
+india | Hasso infnum seed 111: 2.4 m / 32.8 / 56.1 / +23.2
+india | Hasso infnum seed 112: 3.6 m / 28.8 / 56.7 / +28.0
+india | cohort TN age_binned seed 1: 21.3 m / 43.4 / 74.2 / +30.8
+india | cohort TN age_binned seed 2: 19.3 m / 48.4 / 79.8 / +31.4
+india | cohort TN age_binned seed 3: 20.3 m / 44.6 / 75.6 / +31.1
+india | cohort TN age_binned seed 4: 20.2 m / 43.7 / 74.6 / +30.9
+india | cohort TN age_binned seed 5: 18.8 m / 46.5 / 78.3 / +31.8
+india | cohort TN age_binned seed 20260817: 18.6 m / 46.5 / 77.2 / +30.8
+malawi | infnum+age r2=0.75 seed 41: 5.6 m / 42.4 / 58.2 / +15.8
+malawi | infnum+age r2=0.75 seed 42: 5.6 m / 42.3 / 58.3 / +16.0
+malawi | infnum+age r2=0.75 seed 43: 5.7 m / 42.4 / 58.2 / +15.7
+malawi | infnum+age r2=1.0 seed 41: 5.5 m / 39.9 / 55.7 / +15.7
+malawi | infnum+age r2=1.0 seed 42: 5.5 m / 39.9 / 55.7 / +15.8
+malawi | infnum+age r2=1.0 seed 43: 5.5 m / 39.9 / 55.7 / +15.8
+malawi | Hasso+ITS agebinned seed 211: 5.7 m / 47.0 / 68.4 / +21.4
+malawi | Hasso+ITS agebinned seed 212: 5.7 m / 47.2 / 68.5 / +21.3
+malawi | Hasso+ITS infnum seed 211: 4.2 m / 27.6 / 45.5 / +18.0
+malawi | Hasso+ITS infnum seed 212: 3.9 m / 26.6 / 45.1 / +18.5
