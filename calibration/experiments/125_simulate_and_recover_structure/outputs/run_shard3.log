@@ -1,0 +1,81 @@
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum shape seed 201: joint=-1443.55 nh=-1443.55 ve=nan p_U=nan mat=87d mult=0.97/0.18 nit=150 [6609s]
+[data infage_expected] fit infnum rc=0 [6611s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+infnum shape seed 201: joint=-1443.87 nh=-1443.87 ve=nan p_U=nan mat=93d mult=0.97/0.17 nit=150 [3794s]
+[data agebinned_expected] fit infnum rc=0 [3795s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+infnum shape seed 201: joint=-1450.48 nh=-1450.48 ve=nan p_U=nan mat=56d mult=0.87/0.19 nit=150 [3831s]
+[data infnum_expected] fit infnum rc=0 [3832s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum shape seed 201: joint=-1432.50 nh=-1432.50 ve=nan p_U=nan mat=97d mult=0.53/0.11 nit=150 [2102s]
+[data mono_expected] fit infnum rc=0 [2103s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum shape seed 201: joint=-1448.31 nh=-1448.31 ve=nan p_U=nan mat=78d mult=0.41/0.10 nit=150 [2507s]
+[data infage_draw] fit infnum rc=0 [2508s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum shape seed 201: joint=-1420.16 nh=-1420.16 ve=nan p_U=nan mat=91d mult=0.74/0.15 nit=150 [2627s]
+[data agebinned_draw] fit infnum rc=0 [2627s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum shape seed 201: joint=-1459.31 nh=-1459.31 ve=nan p_U=nan mat=93d mult=0.04/0.00 nit=150 [1981s]
+[data infnum_draw] fit infnum rc=0 [1981s]
+=== exp125 model=infnum mode=shape seed=201 popsize=25 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/rotasim/rotasim/calibration/experiments/101_malawi_maternal_vaccine_interaction/cohort_model_infnum_age_maternal.py:104: RuntimeWarning: overflow encountered in scalar multiply
+  new_inf = p.foi * p.sigma[j] * S
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum shape seed 201: joint=-1458.17 nh=-1458.17 ve=nan p_U=nan mat=118d mult=0.72/0.10 nit=150 [1748s]
+[data mono_draw] fit infnum rc=0 [1749s]
+Shard 3 done.

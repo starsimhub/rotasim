@@ -1,0 +1,8 @@
+infage    seed 211 joint -1456.30 shape -1456.17 (exp124 best -1454.91, shape change -1.26) popVE<12m 34.1% mat 91 d nit 80 wall 126 min
+infage    seed 212 joint -1457.28 shape -1455.89 (exp124 best -1454.91, shape change -0.98) popVE<12m 46.4% mat 78 d nit 80 wall 104 min
+agebinned seed 211 joint -1458.04 shape -1457.71 (exp124 best -1457.40, shape change -0.31) popVE<12m 41.6% mat 87 d nit 80 wall 89 min
+agebinned seed 212 joint -1458.06 shape -1457.69 (exp124 best -1457.40, shape change -0.29) popVE<12m 41.9% mat 88 d nit 80 wall 92 min
+infnum    seed 211 joint -1456.63 shape -1452.44 (exp124 best -1451.10, shape change -1.34) popVE<12m 20.8% mat 76 d nit 80 wall 150 min
+infnum    seed 212 joint -1456.50 shape -1451.88 (exp124 best -1451.10, shape change -0.78) popVE<12m 19.9% mat 69 d nit 80 wall 97 min
+mono      seed 211 joint -1457.58 shape -1457.26 (exp124 best -1458.60, shape change +1.34) popVE<12m 32.6% mat 92 d nit 80 wall 133 min
+mono      seed 212 joint -1457.58 shape -1457.26 (exp124 best -1458.60, shape change +1.34) popVE<12m 32.6% mat 92 d nit 80 wall 88 min

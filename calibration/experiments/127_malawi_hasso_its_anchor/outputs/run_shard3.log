@@ -1,0 +1,13 @@
+=== exp127 model=infnum mode=its seed=211 popsize=12 workers=40 ===
+infnum its seed 211: joint=-1456.63 nh=-1452.44 popVE<12m=0.2075 p_U=nan mat=76d mult=0.82/0.14 nit=80 [9006s]
+[malawi infnum its] seed 211 rc=0 [9007s]
+=== exp127 model=infnum mode=its seed=212 popsize=12 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infnum its seed 212: joint=-1456.50 nh=-1451.88 popVE<12m=0.1994 p_U=nan mat=69d mult=0.87/0.15 nit=80 [5848s]
+[malawi infnum its] seed 212 rc=0 [5849s]
+Shard 3 done.

@@ -1,0 +1,86 @@
+"""Exp 133: exp130's India impact and booster grid (unchanged settings) on the 8 exp132 fits (Hasso India curve + exp102 TN VE anchor, course take fitted, four structures x seeds 301, 302).
+Takes: common pins 0.5 and 0.6 plus each fit's own fitted take. Resumable; spawn pool (WORKERS env); BLAS pinned to 1.  Usage: python run.py [smoke]"""
+import os
+for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS', 'NUMEXPR_NUM_THREADS'):
+    os.environ[_v] = '1'
+import sys, pathlib, json, time, importlib.util
+import numpy as np
+import multiprocessing as mp
+HERE = pathlib.Path(__file__).resolve().parent; EXPS = HERE.parent
+E103 = EXPS / '103_population_impact_booster_maternal_ridges'; E106 = EXPS / '106_history_dependent_booster'
+sys.path.insert(0, str(E106)); sys.path.insert(0, str(E103))
+import pop_model_hist as PM
+_s = importlib.util.spec_from_file_location('exp103_run', E103 / 'run.py'); R0 = importlib.util.module_from_spec(_s); _s.loader.exec_module(R0)
+OUT = HERE / 'outputs'; OUT.mkdir(exist_ok=True)
+MCV1 = 0.97; BT = 0.85; DOSES = [42.0, 70.0, 98.0]; BIRTH, DEATH = 16, 7
+TAKES = [0.4, 0.5, 0.6, 0.7, 0.8]; FOIS = [1.0]; COVS = [0.664, 0.85]; BCOVS = [0.664, 0.85]; SCEN = ['primcov', 'blind', 'anydose', 'series']; BTAKES = [0.5, 0.6]
+
+
+def load():
+    """Ridges: the 8 exp132 fits (Hasso India curve + TN anchor); T_fit = the fitted course take."""
+    out = {}
+    for m in ('infage', 'agebinned', 'infnum', 'mono'):
+        for l in open(EXPS / f'132_india_hasso_tn_anchor/outputs/fits_india_{m}_tn.jsonl'):
+            r = json.loads(l); bp = {k: v for k, v in r['best_params'].items() if k != 'course_take'}
+            out[(f'hasso_tn|{m}', r['seed'])] = dict(bp=bp, spec=dict(p_age=r['p_symp_age'], order_mult=r['order_mult']), r2=r['order_mult'][1], logL=r['joint_logL'], T_fit=round(float(r['course_take']), 2))
+    return out
+
+
+def bcov_vec(scen, n, cov):
+    v = np.zeros(n + 1)
+    if scen == 'primcov': v[:] = cov
+    elif scen == 'blind': v[:] = MCV1
+    elif scen == 'anydose': v[1:] = MCV1
+    elif scen == 'series': v[n] = MCV1
+    return v
+
+
+def _run(task):
+    kind, grp, seed, foi, timing, cov, T, scen, ridge = task
+    p = R0.make_params(ridge['bp'], BIRTH, DEATH, foi); lay = PM.Layout(DOSES, timing); n = lay.n_doses
+    rec = dict(kind=kind, site='india', grp=grp, seed=seed, foi=foi, timing=timing, cov=cov, T=T, scen=scen, r2=ridge['r2'], mat_mean_d=p.mat_mean_duration)
+    pU = 0.0 if cov == 0.0 else PM.course_to_per_dose(T, R0.M_FIX, p.mat_mean_duration, DOSES)
+    if pU is None: rec['infeasible'] = True; return rec
+    rec['pU'] = pU; boost = scen != 'none'
+    sol, vp = PM.simulate(lay, p, pU, R0.M_FIX * pU, cov, pb=BT if boost else 0.0, pMb=R0.M_FIX * BT if boost else 0.0,
+                          booster_coverage=bcov_vec(scen, n, cov) if boost else 0.0)
+    s = PM.summarize(sol, vp, ridge['spec']); rec.update(n=s['n'], pct=s['pct'], ir_all=s['ir_all'], ir_symp=s['ir_symp'])
+    return rec
+
+
+def key(d): return (d['kind'], d['grp'], d['seed'], round(d['foi'], 4), d['timing'], round(d['cov'], 4), round(d['T'], 6), d['scen'])
+
+
+def takes_of(ridge):
+    t = [0.5, 0.6]
+    if ridge['T_fit'] is not None and ridge['T_fit'] not in t: t.append(ridge['T_fit'])
+    return t
+
+
+def build(Rg):
+    tasks = []
+    for (grp, seed), r in Rg.items():
+        for timing in ('6mo', '9mo'): tasks.append(('ref', grp, seed, 1.0, timing, 0.0, 0.0, 'none', r))
+        for cov in COVS:
+            for T in sorted(set(TAKES) | set(takes_of(r))): tasks.append(('impact', grp, seed, 1.0, '6mo', cov, T, 'none', r))
+        for timing in ('6mo', '9mo'):
+            for cov in BCOVS:
+                for T in takes_of(r):
+                    tasks.append(('boost', grp, seed, 1.0, timing, cov, T, 'none', r))
+                    for sc in SCEN: tasks.append(('boost', grp, seed, 1.0, timing, cov, T, sc, r))
+    return tasks
+
+
+if __name__ == '__main__':
+    smoke = len(sys.argv) > 1 and sys.argv[1] == 'smoke'
+    raw = OUT / ('raw_smoke.jsonl' if smoke else 'raw_results.jsonl'); Rg = load()
+    tasks = build(Rg)
+    if smoke: tasks = [t for t in tasks if t[1] == 'hasso_tn|infnum' and t[2] == 301][:10]
+    done = {key(json.loads(l)) for l in raw.open()} if raw.exists() else set()
+    todo = [t for t in tasks if key(dict(kind=t[0], grp=t[1], seed=t[2], foi=t[3], timing=t[4], cov=t[5], T=t[6], scen=t[7])) not in done]
+    print(f'{len(tasks) - len(todo)}/{len(tasks)} done; running {len(todo)}', flush=True); t0 = time.time()
+    with mp.get_context('spawn').Pool(processes=int(os.environ.get('WORKERS', mp.cpu_count()))) as pool, raw.open('a') as f:
+        for i, res in enumerate(pool.imap_unordered(_run, todo, chunksize=1)):
+            f.write(json.dumps(res) + '\n'); f.flush()
+            if (i + 1) % 200 == 0 or i + 1 == len(todo): print(f'  {i + 1}/{len(todo)} [{time.time() - t0:.0f}s]', flush=True)
+    print(f'Done in {time.time() - t0:.0f}s')

@@ -1,0 +1,11 @@
+0/1302 done; running 1302
+/opt/anaconda3/lib/python3.12/site-packages/scipy/integrate/_ivp/bdf.py:416: RuntimeWarning: invalid value encountered in subtract
+  D[order + 2] = d - D[order + 1]
+  200/1302 [161s]
+  400/1302 [330s]
+  600/1302 [509s]
+  800/1302 [688s]
+  1000/1302 [854s]
+  1200/1302 [1039s]
+  1302/1302 [1128s]
+Done in 1128s

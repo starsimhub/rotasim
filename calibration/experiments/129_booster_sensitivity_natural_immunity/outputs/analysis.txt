@@ -1,0 +1,22 @@
+PART 1: Spearman correlations across 28 existing ridges (12 distinct structure x source combinations); structure-confounded
+  blind 9-mo booster increment, <2y symptomatic (pts), primary 0.664: sus_after_1 rho -0.90, sus_r3 rho +0.61, mat rho -0.66, mat_eff rho -0.01   (range 16.0 to 25.3)
+  no-booster <2y symptomatic VE (%), cov 0.89, take 0.6: sus_after_1 rho -0.30, sus_r3 rho +0.59, mat rho +0.34, mat_eff rho +0.69   (range 18.0 to 56.7)
+
+PART 2: one-at-a-time sensitivity on 8 base fits (hasso_its seed 211, detailed_ve seed 31). Range = max - min over the parameter grid, median over bases [min, max over bases].
+Natural-history parameters are also screened against the Hasso Malawi curve: "compatible" = shape logL within 3 of the unperturbed base.
+sus_after_1  grid [0.2, 0.4, 0.6, 0.8, 1.0]: VE-level range all 6.0 [2.5, 9.8] | booster-increment range all 8.6 [6.4, 16.8]   || compatible only (n settings per base 1-3): level 0.3 [0.0, 1.5] | increment 1.2 [0.0, 2.7]
+sus_r2       grid [0.0, 0.25, 0.5, 0.75, 1.0]: VE-level range all 4.9 [0.3, 39.3] | booster-increment range all 4.7 [3.7, 23.7]   || compatible only (n settings per base 1-1): level 0.0 [0.0, 0.0] | increment 0.0 [0.0, 0.0]
+sus_r3       grid [0.0, 0.1, 0.25, 0.5]: VE-level range all 8.0 [0.0, 14.8] | booster-increment range all 12.7 [0.1, 16.3]   || compatible only (n settings per base 1-4): level 0.0 [0.0, 0.1] | increment 0.0 [0.0, 0.3]
+titer_scale  grid [0.5, 0.75, 1.0, 1.5, 2.0]: VE-level range all 4.0 [1.4, 5.5] | booster-increment range all 0.7 [0.3, 1.5]   || compatible only (n settings per base 1-3): level 1.6 [0.0, 3.1] | increment 0.1 [0.0, 1.1]
+T            grid [0.4, 0.5, 0.6, 0.7, 0.8, 0.9]: VE-level range all 20.9 [20.0, 24.4] | booster-increment range all 2.8 [2.1, 6.1]   || compatible only (n settings per base 4-6): level 20.9 [20.0, 24.4] | increment 2.8 [2.1, 6.1]
+BT           grid [0.5, 0.7, 0.85, 0.95]: VE-level range all 0.0 [0.0, 0.0] | booster-increment range all 10.7 [10.0, 13.5]   || compatible only (n settings per base 4-4): level 0.0 [0.0, 0.0] | increment 10.7 [10.0, 13.5]
+
+BASE shape logL (Hasso Malawi curve): hasso_its|infage -1456.2, hasso_its|agebinned -1457.7, hasso_its|infnum -1452.4, hasso_its|mono -1457.3, detailed_ve|infage -1479.5, detailed_ve|agebinned -1484.2, detailed_ve|infnum -1472.3, detailed_ve|mono -1480.3
+
+Direction (median over bases of slope per unit, sym <2y increment at 0.664 and no-booster VE level):
+  sus_after_1  level slope -7.10 pts per unit, increment slope -10.85 pts per unit
+  sus_r2       level slope -4.21 pts per unit, increment slope -4.21 pts per unit
+  sus_r3       level slope -14.30 pts per unit, increment slope -20.94 pts per unit
+  titer_scale  level slope +0.06 pts per unit, increment slope +0.01 pts per unit (unit = 1 day of maternal protection)
+  T            level slope +66.91 pts per unit, increment slope -8.40 pts per unit
+  BT           level slope -0.00 pts per unit, increment slope +23.71 pts per unit

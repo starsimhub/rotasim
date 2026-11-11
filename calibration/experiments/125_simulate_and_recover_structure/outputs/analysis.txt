@@ -1,0 +1,50 @@
+===== expected tables (N = 806, 9 bins)
+generator infage: logL at truth -1443.41, saturated -1443.41, truth minus saturated +0.00
+   fit infage    logL  -1443.41  minus saturated  -0.00  minus truth  -0.00  AIC   2914.8  mat 77 d
+   fit agebinned logL  -1444.30  minus saturated  -0.89  minus truth  -0.89  AIC   2912.6  mat 96 d
+   fit infnum    logL  -1443.55  minus saturated  -0.14  minus truth  -0.14  AIC   2911.1  mat 87 d
+   fit mono      logL  -1447.53  minus saturated  -4.12  minus truth  -4.12  AIC   2919.1  mat 87 d
+   best by logL: infage; best by AIC: infnum
+generator agebinned: logL at truth -1443.15, saturated -1443.15, truth minus saturated +0.00
+   fit infage    logL  -1443.18  minus saturated  -0.03  minus truth  -0.03  AIC   2914.4  mat 91 d
+   fit agebinned logL  -1443.16  minus saturated  -0.01  minus truth  -0.01  AIC   2910.3  mat 98 d
+   fit infnum    logL  -1443.87  minus saturated  -0.72  minus truth  -0.72  AIC   2911.7  mat 93 d
+   fit mono      logL  -1445.61  minus saturated  -2.45  minus truth  -2.45  AIC   2915.2  mat 93 d
+   best by logL: agebinned; best by AIC: agebinned
+generator infnum: logL at truth -1450.48, saturated -1450.48, truth minus saturated +0.00
+   fit infage    logL  -1454.43  minus saturated  -3.96  minus truth  -3.96  AIC   2936.9  mat 78 d
+   fit agebinned logL  -1457.40  minus saturated  -6.92  minus truth  -6.92  AIC   2938.8  mat 90 d
+   fit infnum    logL  -1450.48  minus saturated  -0.00  minus truth  -0.00  AIC   2925.0  mat 56 d
+   fit mono      logL  -1458.57  minus saturated  -8.09  minus truth  -8.09  AIC   2941.1  mat 88 d
+   best by logL: infnum; best by AIC: infnum
+generator mono: logL at truth -1432.42, saturated -1432.42, truth minus saturated +0.00
+   fit infage    logL  -1432.42  minus saturated  -0.00  minus truth  -0.00  AIC   2892.8  mat 88 d
+   fit agebinned logL  -1433.34  minus saturated  -0.92  minus truth  -0.92  AIC   2890.7  mat 107 d
+   fit infnum    logL  -1432.50  minus saturated  -0.07  minus truth  -0.07  AIC   2889.0  mat 97 d
+   fit mono      logL  -1432.42  minus saturated  -0.00  minus truth  -0.00  AIC   2888.8  mat 88 d
+   best by logL: mono; best by AIC: mono
+===== draw tables (N = 806, 9 bins)
+generator infage: logL at truth -1449.54, saturated -1446.35, truth minus saturated -3.19
+   fit infage    logL  -1447.47  minus saturated  -1.12  minus truth  +2.07  AIC   2922.9  mat 80 d
+   fit agebinned logL  -1450.90  minus saturated  -4.55  minus truth  -1.37  AIC   2925.8  mat 91 d
+   fit infnum    logL  -1448.31  minus saturated  -1.96  minus truth  +1.23  AIC   2920.6  mat 78 d
+   fit mono      logL  -1453.04  minus saturated  -6.69  minus truth  -3.51  AIC   2930.1  mat 81 d
+   best by logL: infage; best by AIC: infnum
+generator agebinned: logL at truth -1420.57, saturated -1416.55, truth minus saturated -4.02
+   fit infage    logL  -1419.28  minus saturated  -2.73  minus truth  +1.29  AIC   2866.6  mat 81 d
+   fit agebinned logL  -1417.87  minus saturated  -1.32  minus truth  +2.70  AIC   2859.7  mat 98 d
+   fit infnum    logL  -1420.16  minus saturated  -3.61  minus truth  +0.41  AIC   2864.3  mat 91 d
+   fit mono      logL  -1424.82  minus saturated  -8.27  minus truth  -4.25  AIC   2873.6  mat 91 d
+   best by logL: agebinned; best by AIC: agebinned
+generator infnum: logL at truth -1451.57, saturated -1448.39, truth minus saturated -3.18
+   fit infage    logL  -1457.36  minus saturated  -8.97  minus truth  -5.79  AIC   2942.7  mat 83 d
+   fit agebinned logL  -1459.45  minus saturated -11.05  minus truth  -7.88  AIC   2942.9  mat 106 d
+   fit infnum    logL  -1459.31  minus saturated -10.92  minus truth  -7.74  AIC   2942.6  mat 93 d
+   fit mono      logL  -1459.31  minus saturated -10.92  minus truth  -7.74  AIC   2942.6  mat 93 d
+   best by logL: infage; best by AIC: infnum
+generator mono: logL at truth -1461.19, saturated -1454.15, truth minus saturated -7.04
+   fit infage    logL  -1454.87  minus saturated  -0.72  minus truth  +6.32  AIC   2937.7  mat 93 d
+   fit agebinned logL  -1454.83  minus saturated  -0.68  minus truth  +6.35  AIC   2933.7  mat 92 d
+   fit infnum    logL  -1458.17  minus saturated  -4.02  minus truth  +3.02  AIC   2940.3  mat 118 d
+   fit mono      logL  -1459.75  minus saturated  -5.59  minus truth  +1.44  AIC   2943.5  mat 92 d
+   best by logL: agebinned; best by AIC: agebinned

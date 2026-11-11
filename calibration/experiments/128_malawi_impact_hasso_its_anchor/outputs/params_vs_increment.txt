@@ -1,0 +1,60 @@
+n fits = 28
+
+SPEARMAN rho (p) of fitted parameter vs outcome, pooled over all fits | within structure (n per structure shown)
+--- outcome none_9mo
+  sus1     pooled -0.29 (p=0.129, n=28) | infage -0.61, agebinned -0.96, infnum -0.73, mono -0.83
+  sus2     pooled -0.07 (p=0.737, n=28) | infage +0.50, agebinned +0.00, infnum -0.65, mono +0.19
+  sus3     pooled +0.56 (p=0.002, n=28) | infage +0.77, agebinned +0.93, infnum +0.96, mono +0.79
+  mat_eff  pooled +0.68 (p=0.000, n=28) | infage +0.57, agebinned +0.46, infnum +0.08, mono +0.35
+  mat_d    pooled +0.35 (p=0.067, n=28) | infage -0.75, agebinned -0.50, infnum +1.00, mono -0.38
+  beta     pooled -0.52 (p=0.005, n=28) | infage -0.54, agebinned -0.75, infnum +0.96, mono -0.38
+  titer    pooled +0.21 (p=0.286, n=28) | infage -0.64, agebinned +0.04, infnum +0.38, mono +0.19
+  symp2    pooled -0.07 (p=0.729, n=28) | infage -0.71, agebinned n/a, infnum -0.77, mono -0.83
+  symp3    pooled -0.22 (p=0.253, n=28) | infage -1.00, agebinned n/a, infnum +0.85, mono -0.96
+--- outcome inc_9mo
+  sus1     pooled -0.90 (p=0.000, n=28) | infage -0.86, agebinned -0.79, infnum +0.08, mono -0.83
+  sus2     pooled +0.11 (p=0.561, n=28) | infage +0.61, agebinned +0.18, infnum +0.96, mono -0.42
+  sus3     pooled +0.61 (p=0.001, n=28) | infage +0.63, agebinned +0.75, infnum -0.81, mono +0.79
+  mat_eff  pooled -0.01 (p=0.960, n=28) | infage +0.61, agebinned +0.00, infnum -0.38, mono -0.65
+  mat_d    pooled -0.66 (p=0.000, n=28) | infage -0.89, agebinned -0.75, infnum -0.73, mono -1.00
+  beta     pooled -0.26 (p=0.187, n=28) | infage -0.64, agebinned -1.00, infnum -0.65, mono -0.92
+  titer    pooled -0.29 (p=0.140, n=28) | infage -0.64, agebinned +0.21, infnum +0.27, mono +0.04
+  symp2    pooled -0.52 (p=0.004, n=28) | infage -0.89, agebinned n/a, infnum +0.96, mono -0.83
+  symp3    pooled -0.26 (p=0.182, n=28) | infage -0.89, agebinned n/a, infnum -0.65, mono -0.35
+--- outcome inc_6mo
+  sus1     pooled -0.87 (p=0.000, n=28) | infage -0.93, agebinned -0.75, infnum +0.15, mono -0.83
+  sus2     pooled +0.15 (p=0.445, n=28) | infage +0.71, agebinned +0.21, infnum +0.88, mono -0.42
+  sus3     pooled +0.56 (p=0.002, n=28) | infage +0.63, agebinned +0.79, infnum -0.88, mono +0.79
+  mat_eff  pooled -0.04 (p=0.833, n=28) | infage +0.64, agebinned -0.04, infnum -0.42, mono -0.65
+  mat_d    pooled -0.72 (p=0.000, n=28) | infage -0.96, agebinned -0.79, infnum -0.77, mono -1.00
+  beta     pooled -0.27 (p=0.165, n=28) | infage -0.75, agebinned -0.96, infnum -0.73, mono -0.92
+  titer    pooled -0.37 (p=0.049, n=28) | infage -0.71, agebinned +0.18, infnum +0.08, mono +0.04
+  symp2    pooled -0.55 (p=0.003, n=28) | infage -0.93, agebinned n/a, infnum +1.00, mono -0.83
+  symp3    pooled -0.25 (p=0.197, n=28) | infage -0.79, agebinned n/a, infnum -0.62, mono -0.35
+
+FITTED PARAMETERS AND OUTCOMES (medians per structure x source)
+                       sus1  sus2  sus3  mat_eff   mat_d  beta  titer  symp2  symp3  none_9mo  inc_9mo  inc_6mo
+model     src                                                                                                  
+agebinned detailed_ve  1.00  0.00  0.14     0.83  101.99  2.57   2.25   1.00   1.00     27.58    19.24    21.99
+          hasso_its    0.43  0.00  0.34     0.79   87.71  1.66   3.03   1.00   1.00     31.75    23.52    27.02
+          hasso_shape  0.70  0.09  0.19     0.67   94.47  2.36   3.29   1.00   1.00     26.06    19.77    22.89
+infage    detailed_ve  0.99  0.16  0.00     0.63  104.32  2.14   3.07   1.00   0.05     27.27    18.31    20.88
+          hasso_its    0.80  0.56  0.01     0.70   84.34  1.09   2.20   0.57   0.10     31.46    19.32    23.65
+          hasso_shape  0.41  0.37  0.10     0.68   77.23  0.41   1.48   0.02   0.01     44.12    24.13    28.60
+infnum    detailed_ve  0.80  0.31  0.00     0.51   30.46  1.50   1.56   0.98   0.05     14.53    22.82    26.87
+          hasso_its    0.49  0.22  0.01     0.57   72.17  2.96   1.92   0.84   0.15     17.91    20.05    23.13
+          hasso_shape  0.79  0.20  0.01     0.63   55.45  2.37   1.46   0.76   0.16     15.29    19.57    23.13
+mono      detailed_ve  1.00  0.26  0.00     0.83  115.42  1.45   2.28   1.00   0.06     27.79    17.72    19.80
+          hasso_its    1.00  0.17  0.00     0.56   91.68  1.45   2.67   1.00   0.16     26.26    18.02    20.68
+          hasso_shape  0.21  0.34  0.14     0.70   88.38  0.49   2.72   0.03   0.00     46.14    24.49    27.17
+
+WITHIN-STRUCTURE RANGE of increment (9mo) and of parameters (min-max)
+infage    inc_9mo 18.2-25.1; sus1 0.27-0.99; sus2 0.16-0.91; sus3 0.00-0.13; mat_d 77.20-104.63
+agebinned inc_9mo 16.0-23.6; sus1 0.41-1.00; sus2 0.00-0.17; sus3 0.01-0.37; mat_d 87.01-102.63
+infnum    inc_9mo 19.2-22.8; sus1 0.48-0.91; sus2 0.19-0.31; sus3 0.00-0.01; mat_d 30.46-75.52
+mono      inc_9mo 17.7-25.3; sus1 0.20-1.00; sus2 0.17-0.52; sus3 0.00-0.25; mat_d 88.36-115.42sus1 sus3 -0.56
+sus1 mat_d 0.63
+sus3 mat_d -0.13
+sus1 none_9mo -0.29
+['sus1'] [20.43 -2.21] R2 0.71
+['sus1', 'sus3', 'mat_d'] [20.43 -1.6   0.68 -0.99] R2 0.83

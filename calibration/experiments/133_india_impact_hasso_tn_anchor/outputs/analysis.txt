@@ -1,0 +1,58 @@
+FITS (exp132): per-seed joint logL, fitted course take, cohort VE (6-23 m), maternal duration; exp124 shape logL for the same structure
+  infage    seed 301 joint -1679.07 shape -1678.87 (exp124 best -1678.76, change -0.10) VE 36.3% take 0.35 mat 74 d
+  infage    seed 302 joint -1679.03 shape -1678.83 (exp124 best -1678.76, change -0.07) VE 35.6% take 0.34 mat 77 d
+  agebinned seed 301 joint -1678.97 shape -1678.75 (exp124 best -1678.72, change -0.04) VE 36.5% take 0.35 mat 75 d
+  agebinned seed 302 joint -1678.91 shape -1678.71 (exp124 best -1678.72, change +0.01) VE 35.8% take 0.34 mat 76 d
+  infnum    seed 301 joint -1674.67 shape -1674.57 (exp124 best -1674.59, change +0.02) VE 35.7% take 0.39 mat 48 d
+  infnum    seed 302 joint -1674.68 shape -1674.57 (exp124 best -1674.59, change +0.01) VE 35.8% take 0.39 mat 48 d
+  mono      seed 301 joint -1686.37 shape -1686.20 (exp124 best -1686.21, change +0.00) VE 35.8% take 0.36 mat 101 d
+  mono      seed 302 joint -1686.37 shape -1686.21 (exp124 best -1686.21, change +0.00) VE 35.8% take 0.36 mat 101 d
+
+NO-BOOSTER <2y SYMPTOMATIC VE (%), coverage 0.85, common take 0.5 / 0.6 (median [min, max] over seeds)
+take 0.5:
+   cohort_tn|age_binned     28.8 [27.4, 31.0]
+   hasso_shape|infage       27.9 [27.4, 28.4]
+   hasso_shape|agebinned    28.3 [28.3, 28.3]
+   hasso_shape|infnum       19.4 [17.6, 21.2]
+   hasso_shape|mono         26.8 [25.5, 28.1]
+   hasso_tn|infage          27.8 [27.6, 27.9]
+   hasso_tn|agebinned       28.6 [28.3, 28.8]
+   hasso_tn|infnum          16.2 [15.9, 16.5]
+   hasso_tn|mono            28.1 [28.1, 28.1]
+take 0.6:
+   cohort_tn|age_binned     36.6 [34.8, 39.1]
+   hasso_shape|infage       35.1 [34.5, 35.7]
+   hasso_shape|agebinned    35.7 [35.7, 35.7]
+   hasso_shape|infnum       24.6 [22.6, 26.6]
+   hasso_shape|mono         33.9 [32.2, 35.6]
+   hasso_tn|infage          35.0 [34.9, 35.1]
+   hasso_tn|agebinned       36.0 [35.7, 36.4]
+   hasso_tn|infnum          20.9 [20.6, 21.3]
+   hasso_tn|mono            35.6 [35.6, 35.6]
+
+AT EACH RIDGE'S OWN FITTED TAKE (cov 0.85, <2y symptomatic): cohort_tn 0.67-0.73; hasso_tn per seed
+   cohort_tn|age_binned     45.5 [45.2, 47.6] at takes [0.67, 0.69, 0.72, 0.73, 0.73] (n=5; fits whose take falls on the 0.4-0.8 grid are excluded here)
+   hasso_tn|infage          18.0 [17.6, 18.3] at takes [0.34, 0.35] (n=2; fits whose take falls on the 0.4-0.8 grid are excluded here)
+   hasso_tn|agebinned       18.5 [18.0, 19.0] at takes [0.34, 0.35] (n=2; fits whose take falls on the 0.4-0.8 grid are excluded here)
+   hasso_tn|infnum          11.9 [11.6, 12.1] at takes [0.39, 0.39] (n=2; fits whose take falls on the 0.4-0.8 grid are excluded here)
+   hasso_tn|mono            19.0 [19.0, 19.0] at takes [0.36, 0.36] (n=2; fits whose take falls on the 0.4-0.8 grid are excluded here)
+
+BOOSTER blind, <2y SYMPTOMATIC increment (points), primary 0.85, MCV1 0.97, take 0.6; 6mo / 9mo; and rule order
+6mo cohort_tn|age_binned     none 36.6 [34.8, 39.1] -> blind +37.5 [36.7, 38.5]   order blind > anydose > primcov > series > none
+6mo hasso_shape|infage       none 35.1 [34.5, 35.7] -> blind +30.1 [29.6, 30.6]   order blind > anydose > primcov > series > none
+6mo hasso_shape|agebinned    none 35.7 [35.7, 35.7] -> blind +31.0 [30.9, 31.0]   order blind > anydose > primcov > series > none
+6mo hasso_shape|infnum       none 24.6 [22.6, 26.6] -> blind +32.9 [32.1, 33.8]   order blind > anydose > primcov > series > none
+6mo hasso_shape|mono         none 33.9 [32.2, 35.6] -> blind +23.7 [21.8, 25.7]   order blind > anydose > primcov > series > none
+6mo hasso_tn|infage          none 35.0 [34.9, 35.1] -> blind +29.9 [29.4, 30.4]   order blind > anydose > primcov > series > none
+6mo hasso_tn|agebinned       none 36.0 [35.7, 36.4] -> blind +30.9 [30.8, 31.0]   order blind > anydose > primcov > series > none
+6mo hasso_tn|infnum          none 20.9 [20.6, 21.3] -> blind +30.4 [30.0, 30.8]   order blind > anydose > primcov > series > none
+6mo hasso_tn|mono            none 35.6 [35.6, 35.6] -> blind +25.7 [25.7, 25.7]   order blind > anydose > primcov > series > none
+9mo cohort_tn|age_binned     none 36.5 [34.8, 39.1] -> blind +33.7 [33.1, 34.7]   order blind > anydose > primcov > series > none
+9mo hasso_shape|infage       none 35.2 [34.6, 35.8] -> blind +26.7 [26.3, 27.2]   order blind > anydose > primcov > series > none
+9mo hasso_shape|agebinned    none 35.9 [35.8, 35.9] -> blind +27.6 [27.6, 27.6]   order blind > anydose > primcov > series > none
+9mo hasso_shape|infnum       none 24.8 [22.8, 26.7] -> blind +28.0 [26.2, 29.8]   order blind > anydose > primcov > series > none
+9mo hasso_shape|mono         none 34.0 [32.3, 35.7] -> blind +21.5 [18.7, 24.2]   order blind > anydose > primcov > series > none
+9mo hasso_tn|infage          none 35.1 [35.0, 35.3] -> blind +26.7 [26.3, 27.0]   order blind > anydose > primcov > series > none
+9mo hasso_tn|agebinned       none 36.2 [35.8, 36.5] -> blind +27.5 [27.5, 27.6]   order blind > anydose > primcov > series > none
+9mo hasso_tn|infnum          none 21.1 [20.8, 21.5] -> blind +28.1 [27.7, 28.4]   order blind > anydose > primcov > series > none
+9mo hasso_tn|mono            none 35.7 [35.7, 35.7] -> blind +24.2 [24.2, 24.2]   order blind > anydose > primcov > series > none

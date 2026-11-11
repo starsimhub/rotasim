@@ -1,0 +1,19 @@
+=== exp127 model=mono mode=its seed=211 popsize=12 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+mono its seed 211: joint=-1457.58 nh=-1457.26 popVE<12m=0.3257 p_U=nan mat=92d mult=1.00/0.16 nit=80 [7953s]
+[malawi mono its] seed 211 rc=0 [7953s]
+=== exp127 model=mono mode=its seed=212 popsize=12 workers=40 ===
+mono its seed 212: joint=-1457.58 nh=-1457.26 popVE<12m=0.3257 p_U=nan mat=92d mult=1.00/0.16 nit=80 [5262s]
+[malawi mono its] seed 212 rc=0 [5263s]
+Shard 1 done.

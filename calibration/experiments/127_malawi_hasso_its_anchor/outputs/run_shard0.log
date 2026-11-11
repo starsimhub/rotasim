@@ -1,0 +1,19 @@
+=== exp127 model=infage mode=its seed=211 popsize=12 workers=40 ===
+infage its seed 211: joint=-1456.30 nh=-1456.17 popVE<12m=0.3411 p_U=nan mat=91d mult=0.89/0.16 nit=80 [7587s]
+[malawi infage its] seed 211 rc=0 [7588s]
+=== exp127 model=infage mode=its seed=212 popsize=12 workers=40 ===
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+/home/akraay/ukvenv/lib/python3.11/site-packages/numpy/core/fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:326: RuntimeWarning: invalid value encountered in subtract
+  h = (y + factor * y_scale) - y
+/home/akraay/ukvenv/lib/python3.11/site-packages/scipy/integrate/_ivp/common.py:347: RuntimeWarning: invalid value encountered in subtract
+  diff = f_new - f[:, None]
+infage its seed 212: joint=-1457.28 nh=-1455.89 popVE<12m=0.4635 p_U=nan mat=78d mult=0.24/0.04 nit=80 [6262s]
+[malawi infage its] seed 212 rc=0 [6263s]
+Shard 0 done.
