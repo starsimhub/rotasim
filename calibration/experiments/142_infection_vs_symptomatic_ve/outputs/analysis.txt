@@ -1,0 +1,21 @@
+=== year-5 <2 y VE (%), median [min-max] over fits ===
+common  primary Malawi     n=10  infection 32.6 [28.8-46.2] | symptomatic 41.1 [26.6-47.3] | residual-risk ratio 0.89 [0.86-1.03] | year 1: inf 29.2 symp 37.8
+common  primary Bangladesh n=12  infection 29.3 [17.9-30.8] | symptomatic 25.1 [12.1-30.5] | residual-risk ratio 1.03 [0.99-1.12] | year 1: inf 23.0 symp 18.2
+common  primary India      n=14  infection 44.6 [30.0-49.8] | symptomatic 45.0 [26.5-50.7] | residual-risk ratio 0.99 [0.94-1.05] | year 1: inf 35.0 symp 37.6
+common  boost   Malawi     n=10  infection 51.4 [46.9-68.4] | symptomatic 57.0 [45.1-68.3] | residual-risk ratio 0.91 [0.86-1.04] | year 1: inf 47.9 symp 55.5
+common  boost   Bangladesh n=12  infection 55.2 [29.7-58.8] | symptomatic 52.2 [24.8-58.9] | residual-risk ratio 1.02 [0.96-1.14] | year 1: inf 49.8 symp 47.0
+common  boost   India      n=14  infection 70.2 [52.7-82.4] | symptomatic 70.7 [52.7-82.7] | residual-risk ratio 0.98 [0.95-1.00] | year 1: inf 64.9 symp 66.1
+fitted  primary Malawi     n=10  infection 26.3 [23.3-37.5] | symptomatic 33.9 [21.4-38.4] | residual-risk ratio 0.91 [0.88-1.02] | year 1: inf 23.4 symp 31.2
+fitted  primary Bangladesh n=12  infection 41.2 [31.6-59.3] | symptomatic 41.2 [30.6-49.8] | residual-risk ratio 1.03 [0.98-1.23] | year 1: inf 30.4 symp 30.4
+fitted  primary India      n=14  infection 18.8 [13.7-48.2] | symptomatic 19.1 [11.6-48.9] | residual-risk ratio 0.99 [0.97-1.02] | year 1: inf 16.8 symp 17.1
+fitted  boost   Malawi     n=10  infection 45.5 [41.8-61.2] | symptomatic 51.0 [40.8-60.9] | residual-risk ratio 0.92 [0.88-1.03] | year 1: inf 42.5 symp 49.9
+fitted  boost   Bangladesh n=12  infection 65.8 [43.0-80.6] | symptomatic 65.5 [38.5-75.9] | residual-risk ratio 1.02 [0.96-1.24] | year 1: inf 55.4 symp 56.9
+fitted  boost   India      n=14  infection 49.6 [38.1-80.3] | symptomatic 50.2 [42.1-80.7] | residual-risk ratio 0.98 [0.91-0.99] | year 1: inf 48.3 symp 49.0
+
+=== age distribution of infections (common take) ===
+Malawi primary: share of infections in <36 m that are in <24 m (median [min-max]): before 88.7 [88.1-90.9], year 5 87.3 [86.8-89.1]; share of <12 m infections among <24 m: before 71.1, year 5 69.6; share 36m+ of all infections: before 8.8, year 5 11.9
+Bangladesh primary: share of infections in <36 m that are in <24 m (median [min-max]): before 79.3 [75.3-81.0], year 5 78.5 [74.4-79.9]; share of <12 m infections among <24 m: before 61.4, year 5 61.6; share 36m+ of all infections: before 78.2, year 5 79.8
+India primary: share of infections in <36 m that are in <24 m (median [min-max]): before 82.2 [71.0-87.7], year 5 80.0 [70.8-85.6]; share of <12 m infections among <24 m: before 61.6, year 5 60.1; share 36m+ of all infections: before 43.9, year 5 48.2
+Malawi boost: share of infections in <36 m that are in <24 m (median [min-max]): before 88.7 [88.1-90.9], year 5 88.8 [87.7-91.2]; share of <12 m infections among <24 m: before 71.1, year 5 76.1; share 36m+ of all infections: before 8.8, year 5 13.4
+Bangladesh boost: share of infections in <36 m that are in <24 m (median [min-max]): before 79.3 [75.3-81.0], year 5 79.9 [74.5-81.6]; share of <12 m infections among <24 m: before 61.4, year 5 67.4; share 36m+ of all infections: before 78.2, year 5 81.3
+India boost: share of infections in <36 m that are in <24 m (median [min-max]): before 82.2 [71.0-87.7], year 5 81.2 [73.4-87.3]; share of <12 m infections among <24 m: before 61.6, year 5 66.3; share 36m+ of all infections: before 43.9, year 5 51.2
