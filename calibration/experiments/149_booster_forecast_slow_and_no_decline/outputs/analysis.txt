@@ -1,0 +1,68 @@
+Malawi | booster 2035 | fast (forecast: -7.66%/-4.29%) | cohort / surveillance fits (n=6): cumulative averted by 2050 798k (range 762-829k)
+Malawi | booster 2035 | fast (forecast: -7.66%/-4.29%) | Hasso-curve fits (n=4): cumulative averted by 2050 908k (range 690-1151k)
+Malawi | booster 2035 | slow (-1.45%/yr) | cohort / surveillance fits (n=6): cumulative averted by 2050 1428k (range 1392-1459k)
+Malawi | booster 2035 | slow (-1.45%/yr) | Hasso-curve fits (n=4): cumulative averted by 2050 1447k (range 1303-1621k)
+Malawi | booster 2035 | no decline | cohort / surveillance fits (n=6): cumulative averted by 2050 1135k (range 1128-1146k)
+Malawi | booster 2035 | no decline | Hasso-curve fits (n=4): cumulative averted by 2050 1450k (range 1310-1562k)
+Malawi | booster 2040 | fast (forecast: -7.66%/-4.29%) | cohort / surveillance fits (n=6): cumulative averted by 2050 475k (range 446-499k)
+Malawi | booster 2040 | fast (forecast: -7.66%/-4.29%) | Hasso-curve fits (n=4): cumulative averted by 2050 561k (range 395-746k)
+Malawi | booster 2040 | slow (-1.45%/yr) | cohort / surveillance fits (n=6): cumulative averted by 2050 968k (range 940-994k)
+Malawi | booster 2040 | slow (-1.45%/yr) | Hasso-curve fits (n=4): cumulative averted by 2050 985k (range 861-1129k)
+Malawi | booster 2040 | no decline | cohort / surveillance fits (n=6): cumulative averted by 2050 777k (range 772-785k)
+Malawi | booster 2040 | no decline | Hasso-curve fits (n=4): cumulative averted by 2050 995k (range 897-1075k)
+Bangladesh | booster 2035 | fast (forecast: -7.66%/-4.29%) | cohort / surveillance fits (n=12): cumulative averted by 2050 330k (range 275-340k)
+Bangladesh | booster 2035 | fast (forecast: -7.66%/-4.29%) | Hasso-curve fits (n=1): cumulative averted by 2050 402k (range 402-402k)
+Bangladesh | booster 2035 | slow (-1.45%/yr) | cohort / surveillance fits (n=12): cumulative averted by 2050 967k (range 685-1024k)
+Bangladesh | booster 2035 | slow (-1.45%/yr) | Hasso-curve fits (n=1): cumulative averted by 2050 1073k (range 1073-1073k)
+Bangladesh | booster 2035 | no decline | cohort / surveillance fits (n=12): cumulative averted by 2050 1144k (range 667-1208k)
+Bangladesh | booster 2035 | no decline | Hasso-curve fits (n=1): cumulative averted by 2050 1122k (range 1122-1122k)
+Bangladesh | booster 2040 | fast (forecast: -7.66%/-4.29%) | cohort / surveillance fits (n=12): cumulative averted by 2050 175k (range 130-182k)
+Bangladesh | booster 2040 | fast (forecast: -7.66%/-4.29%) | Hasso-curve fits (n=1): cumulative averted by 2050 229k (range 229-229k)
+Bangladesh | booster 2040 | slow (-1.45%/yr) | cohort / surveillance fits (n=12): cumulative averted by 2050 639k (range 457-678k)
+Bangladesh | booster 2040 | slow (-1.45%/yr) | Hasso-curve fits (n=1): cumulative averted by 2050 727k (range 727-727k)
+Bangladesh | booster 2040 | no decline | cohort / surveillance fits (n=12): cumulative averted by 2050 781k (range 449-827k)
+Bangladesh | booster 2040 | no decline | Hasso-curve fits (n=1): cumulative averted by 2050 768k (range 768-768k)
+India | booster 2035 | fast (forecast: -7.66%/-4.29%) | cohort / surveillance fits (n=6): cumulative averted by 2050 6518k (range 5219-6909k)
+India | booster 2035 | fast (forecast: -7.66%/-4.29%) | Hasso-curve fits (n=4): cumulative averted by 2050 7995k (range 7525-13379k)
+India | booster 2035 | slow (-1.45%/yr) | cohort / surveillance fits (n=6): cumulative averted by 2050 32623k (range 31947-33346k)
+India | booster 2035 | slow (-1.45%/yr) | Hasso-curve fits (n=4): cumulative averted by 2050 29035k (range 29001-34881k)
+India | booster 2035 | no decline | cohort / surveillance fits (n=6): cumulative averted by 2050 42657k (range 42015-43131k)
+India | booster 2035 | no decline | Hasso-curve fits (n=4): cumulative averted by 2050 35473k (range 30693-38575k)
+India | booster 2040 | fast (forecast: -7.66%/-4.29%) | cohort / surveillance fits (n=6): cumulative averted by 2050 2479k (range 1761-2801k)
+India | booster 2040 | fast (forecast: -7.66%/-4.29%) | Hasso-curve fits (n=4): cumulative averted by 2050 3896k (range 3409-7642k)
+India | booster 2040 | slow (-1.45%/yr) | cohort / surveillance fits (n=6): cumulative averted by 2050 21281k (range 20908-21758k)
+India | booster 2040 | slow (-1.45%/yr) | Hasso-curve fits (n=4): cumulative averted by 2050 19256k (range 19058-23428k)
+India | booster 2040 | no decline | cohort / surveillance fits (n=6): cumulative averted by 2050 28908k (range 28579-29317k)
+India | booster 2040 | no decline | Hasso-curve fits (n=4): cumulative averted by 2050 24338k (range 20880-26411k)
+
+=== SLOW B ===
+Malawi | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 43/50/57; booster-2035 VE 2036/2045 74/84; booster-2040 VE 2041/2045 77/84; increment 2036(2035 start) 24, 2041(2040 start) 23, 2050 (2035 start) 28
+Malawi | Hasso-curve fits (n=4): VE primary 2022/2035/2045 39/45/49; booster-2035 VE 2036/2045 69/76; booster-2040 VE 2041/2045 72/76; increment 2036(2035 start) 23, 2041(2040 start) 24, 2050 (2035 start) 28
+Bangladesh | cohort / surveillance fits (n=12): VE primary 2022/2035/2045 0/35/38; booster-2035 VE 2036/2045 64/70; booster-2040 VE 2041/2045 66/70; increment 2036(2035 start) 28, 2041(2040 start) 29, 2050 (2035 start) 32
+Bangladesh | Hasso-curve fits (n=1): VE primary 2022/2035/2045 -0/26/29; booster-2035 VE 2036/2045 60/64; booster-2040 VE 2041/2045 62/64; increment 2036(2035 start) 33, 2041(2040 start) 34, 2050 (2035 start) 37
+India | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 47/52/53; booster-2035 VE 2036/2045 87/85; booster-2040 VE 2041/2045 87/84; increment 2036(2035 start) 35, 2041(2040 start) 35, 2050 (2035 start) 33
+India | Hasso-curve fits (n=4): VE primary 2022/2035/2045 40/42/43; booster-2035 VE 2036/2045 70/74; booster-2040 VE 2041/2045 71/74; increment 2036(2035 start) 24, 2041(2040 start) 25, 2050 (2035 start) 30
+
+=== SLOW A ===
+Malawi | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 42/45/46; booster-2035 VE 2036/2045 62/63; booster-2040 VE 2041/2045 63/63; increment 2036(2035 start) 17, 2041(2040 start) 17, 2050 (2035 start) 18
+Malawi | Hasso-curve fits (n=4): VE primary 2022/2035/2045 38/42/43; booster-2035 VE 2036/2045 64/65; booster-2040 VE 2041/2045 64/65; increment 2036(2035 start) 21, 2041(2040 start) 22, 2050 (2035 start) 22
+Bangladesh | cohort / surveillance fits (n=12): VE primary 2022/2035/2045 0/36/39; booster-2035 VE 2036/2045 64/72; booster-2040 VE 2041/2045 67/71; increment 2036(2035 start) 28, 2041(2040 start) 28, 2050 (2035 start) 32
+Bangladesh | Hasso-curve fits (n=1): VE primary 2022/2035/2045 -0/25/27; booster-2035 VE 2036/2045 54/57; booster-2040 VE 2041/2045 56/57; increment 2036(2035 start) 29, 2041(2040 start) 29, 2050 (2035 start) 31
+India | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 47/54/55; booster-2035 VE 2036/2045 89/88; booster-2040 VE 2041/2045 89/84; increment 2036(2035 start) 35, 2041(2040 start) 34, 2050 (2035 start) 34
+India | Hasso-curve fits (n=4): VE primary 2022/2035/2045 40/41/41; booster-2035 VE 2036/2045 68/70; booster-2040 VE 2041/2045 68/70; increment 2036(2035 start) 26, 2041(2040 start) 26, 2050 (2035 start) 29
+
+=== NONE ===
+Malawi | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 42/45/45; booster-2035 VE 2036/2045 60/60; booster-2040 VE 2041/2045 60/60; increment 2036(2035 start) 15, 2041(2040 start) 15, 2050 (2035 start) 15
+Malawi | Hasso-curve fits (n=4): VE primary 2022/2035/2045 38/41/41; booster-2035 VE 2036/2045 60/60; booster-2040 VE 2041/2045 60/60; increment 2036(2035 start) 19, 2041(2040 start) 19, 2050 (2035 start) 19
+Bangladesh | cohort / surveillance fits (n=12): VE primary 2022/2035/2045 0/33/35; booster-2035 VE 2036/2045 59/62; booster-2040 VE 2041/2045 60/62; increment 2036(2035 start) 26, 2041(2040 start) 26, 2050 (2035 start) 27
+Bangladesh | Hasso-curve fits (n=1): VE primary 2022/2035/2045 -0/25/26; booster-2035 VE 2036/2045 52/53; booster-2040 VE 2041/2045 52/53; increment 2036(2035 start) 27, 2041(2040 start) 27, 2050 (2035 start) 27
+India | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 46/50/49; booster-2035 VE 2036/2045 84/79; booster-2040 VE 2041/2045 84/80; increment 2036(2035 start) 34, 2041(2040 start) 35, 2050 (2035 start) 31
+India | Hasso-curve fits (n=4): VE primary 2022/2035/2045 40/42/42; booster-2035 VE 2036/2045 65/66; booster-2040 VE 2041/2045 65/66; increment 2036(2035 start) 25, 2041(2040 start) 25, 2050 (2035 start) 25
+
+=== FAST B (EXP140) ===
+Malawi | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 43/53/68; booster-2035 VE 2036/2045 78/96; booster-2040 VE 2041/2045 90/96; increment 2036(2035 start) 24, 2041(2040 start) 29, 2050 (2035 start) 13
+Malawi | Hasso-curve fits (n=4): VE primary 2022/2035/2045 39/51/63; booster-2035 VE 2036/2045 81/93; booster-2040 VE 2041/2045 88/93; increment 2036(2035 start) 29, 2041(2040 start) 31, 2050 (2035 start) 26
+Bangladesh | cohort / surveillance fits (n=12): VE primary 2022/2035/2045 0/44/58; booster-2035 VE 2036/2045 84/99; booster-2040 VE 2041/2045 89/100; increment 2036(2035 start) 41, 2041(2040 start) 40, 2050 (2035 start) 27
+Bangladesh | Hasso-curve fits (n=1): VE primary 2022/2035/2045 0/31/42; booster-2035 VE 2036/2045 73/98; booster-2040 VE 2041/2045 91/96; increment 2036(2035 start) 41, 2041(2040 start) 56, 2050 (2035 start) 27
+India | cohort / surveillance fits (n=6): VE primary 2022/2035/2045 48/65/83; booster-2035 VE 2036/2045 94/100; booster-2040 VE 2041/2045 95/100; increment 2036(2035 start) 27, 2041(2040 start) 21, 2050 (2035 start) 3
+India | Hasso-curve fits (n=4): VE primary 2022/2035/2045 42/48/65; booster-2035 VE 2036/2045 89/100; booster-2040 VE 2041/2045 96/100; increment 2036(2035 start) 33, 2041(2040 start) 30, 2050 (2035 start) 12

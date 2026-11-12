@@ -1,0 +1,121 @@
+annual booster-attributable cases averted per 100,000 children aged 0-1 (median over fits; year 2036 / 2045 / 2050 for a 2035 start, 2041 / 2045 / 2050 for a 2040 start), and vaccine-free incidence per 100k in 2022 / 2035 / 2050
+fast forecast (exp140, mode B) | booster 2035 | Malawi | cohort / surveillance fits (n=6): 3988 / 3123 / 1085
+fast forecast (exp140, mode B) | booster 2035 | Malawi | Hasso-curve fits (n=4): 4920 / 3349 / 2262
+fast forecast (exp140, mode B) | booster 2035 | Bangladesh | cohort / surveillance fits (n=12): 672 / 364 / 162
+fast forecast (exp140, mode B) | booster 2035 | Bangladesh | Hasso-curve fits (n=1): 685 / 485 / 163
+fast forecast (exp140, mode B) | booster 2035 | India | cohort / surveillance fits (n=6): 1851 / 624 / 76
+fast forecast (exp140, mode B) | booster 2035 | India | Hasso-curve fits (n=4): 2257 / 1056 / 295
+fast forecast (exp140, mode B) | booster 2040 | Malawi | cohort / surveillance fits (n=6): 3884 / 3139 / 1085
+fast forecast (exp140, mode B) | booster 2040 | Malawi | Hasso-curve fits (n=4): 4105 / 3318 / 2261
+fast forecast (exp140, mode B) | booster 2040 | Bangladesh | cohort / surveillance fits (n=12): 468 / 367 / 162
+fast forecast (exp140, mode B) | booster 2040 | Bangladesh | Hasso-curve fits (n=1): 658 / 472 / 163
+fast forecast (exp140, mode B) | booster 2040 | India | cohort / surveillance fits (n=6): 1005 / 624 / 76
+fast forecast (exp140, mode B) | booster 2040 | India | Hasso-curve fits (n=4): 1408 / 1052 / 295
+slow -1.45%/yr (mode B) | booster 2035 | Malawi | cohort / surveillance fits (n=6): 6032 / 5699 / 5437
+slow -1.45%/yr (mode B) | booster 2035 | Malawi | Hasso-curve fits (n=4): 5855 / 5703 / 5393
+slow -1.45%/yr (mode B) | booster 2035 | Bangladesh | cohort / surveillance fits (n=12): 1140 / 1236 / 1196
+slow -1.45%/yr (mode B) | booster 2035 | Bangladesh | Hasso-curve fits (n=1): 1364 / 1366 / 1365
+slow -1.45%/yr (mode B) | booster 2035 | India | cohort / surveillance fits (n=6): 5945 / 5292 / 5054
+slow -1.45%/yr (mode B) | booster 2035 | India | Hasso-curve fits (n=4): 4088 / 4588 / 4570
+slow -1.45%/yr (mode B) | booster 2040 | Malawi | cohort / surveillance fits (n=6): 5321 / 5707 / 5439
+slow -1.45%/yr (mode B) | booster 2040 | Malawi | Hasso-curve fits (n=4): 5566 / 5710 / 5391
+slow -1.45%/yr (mode B) | booster 2040 | Bangladesh | cohort / surveillance fits (n=12): 1167 / 1242 / 1200
+slow -1.45%/yr (mode B) | booster 2040 | Bangladesh | Hasso-curve fits (n=1): 1376 / 1369 / 1366
+slow -1.45%/yr (mode B) | booster 2040 | India | cohort / surveillance fits (n=6): 5724 / 5113 / 5133
+slow -1.45%/yr (mode B) | booster 2040 | India | Hasso-curve fits (n=4): 4081 / 4549 / 4570
+no decline (case counts constant) | booster 2035 | Malawi | cohort / surveillance fits (n=6): 4790 / 4544 / 4445
+no decline (case counts constant) | booster 2035 | Malawi | Hasso-curve fits (n=4): 6026 / 5770 / 5649
+no decline (case counts constant) | booster 2035 | Bangladesh | cohort / surveillance fits (n=12): 1311 / 1492 / 1524
+no decline (case counts constant) | booster 2035 | Bangladesh | Hasso-curve fits (n=1): 1354 / 1462 / 1496
+no decline (case counts constant) | booster 2035 | India | cohort / surveillance fits (n=6): 7163 / 6858 / 7251
+no decline (case counts constant) | booster 2035 | India | Hasso-curve fits (n=4): 5207 / 5593 / 5833
+no decline (case counts constant) | booster 2040 | Malawi | cohort / surveillance fits (n=6): 4664 / 4544 / 4445
+no decline (case counts constant) | booster 2040 | Malawi | Hasso-curve fits (n=4): 5867 / 5765 / 5645
+no decline (case counts constant) | booster 2040 | Bangladesh | cohort / surveillance fits (n=12): 1378 / 1498 / 1527
+no decline (case counts constant) | booster 2040 | Bangladesh | Hasso-curve fits (n=1): 1426 / 1462 / 1496
+no decline (case counts constant) | booster 2040 | India | cohort / surveillance fits (n=6): 7469 / 7116 / 7152
+no decline (case counts constant) | booster 2040 | India | Hasso-curve fits (n=4): 5405 / 5580 / 5823
+average per 100,000 child-years, 2035-2050 | fast forecast (exp140, mode B) | Malawi | cohort / surveillance fits: 3199 (range 3054-3323)
+average per 100,000 child-years, 2035-2050 | fast forecast (exp140, mode B) | Malawi | Hasso-curve fits: 3639 (range 2765-4614)
+average per 100,000 child-years, 2035-2050 | fast forecast (exp140, mode B) | Bangladesh | cohort / surveillance fits: 417 (range 347-431)
+average per 100,000 child-years, 2035-2050 | fast forecast (exp140, mode B) | Bangladesh | Hasso-curve fits: 508 (range 508-508)
+average per 100,000 child-years, 2035-2050 | fast forecast (exp140, mode B) | India | cohort / surveillance fits: 1001 (range 801-1061)
+average per 100,000 child-years, 2035-2050 | fast forecast (exp140, mode B) | India | Hasso-curve fits: 1227 (range 1155-2054)
+average per 100,000 child-years, 2035-2050 | slow -1.45%/yr (mode B) | Malawi | cohort / surveillance fits: 5723 (range 5579-5847)
+average per 100,000 child-years, 2035-2050 | slow -1.45%/yr (mode B) | Malawi | Hasso-curve fits: 5802 (range 5222-6496)
+average per 100,000 child-years, 2035-2050 | slow -1.45%/yr (mode B) | Bangladesh | cohort / surveillance fits: 1223 (range 867-1295)
+average per 100,000 child-years, 2035-2050 | slow -1.45%/yr (mode B) | Bangladesh | Hasso-curve fits: 1357 (range 1357-1357)
+average per 100,000 child-years, 2035-2050 | slow -1.45%/yr (mode B) | India | cohort / surveillance fits: 5008 (range 4904-5119)
+average per 100,000 child-years, 2035-2050 | slow -1.45%/yr (mode B) | India | Hasso-curve fits: 4457 (range 4452-5355)
+average per 100,000 child-years, 2035-2050 | no decline (case counts constant) | Malawi | cohort / surveillance fits: 4548 (range 4521-4595)
+average per 100,000 child-years, 2035-2050 | no decline (case counts constant) | Malawi | Hasso-curve fits: 5810 (range 5252-6262)
+average per 100,000 child-years, 2035-2050 | no decline (case counts constant) | Bangladesh | cohort / surveillance fits: 1446 (range 843-1527)
+average per 100,000 child-years, 2035-2050 | no decline (case counts constant) | Bangladesh | Hasso-curve fits: 1419 (range 1419-1419)
+average per 100,000 child-years, 2035-2050 | no decline (case counts constant) | India | cohort / surveillance fits: 6549 (range 6450-6621)
+average per 100,000 child-years, 2035-2050 | no decline (case counts constant) | India | Hasso-curve fits: 5446 (range 4712-5922)
+average per 100,000 child-years, 2040-2050 | fast forecast (exp140, mode B) | Malawi | cohort / surveillance fits: 2739 (range 2572-2876)
+average per 100,000 child-years, 2040-2050 | fast forecast (exp140, mode B) | Malawi | Hasso-curve fits: 3237 (range 2279-4302)
+average per 100,000 child-years, 2040-2050 | fast forecast (exp140, mode B) | Bangladesh | cohort / surveillance fits: 328 (range 245-342)
+average per 100,000 child-years, 2040-2050 | fast forecast (exp140, mode B) | Bangladesh | Hasso-curve fits: 429 (range 429-429)
+average per 100,000 child-years, 2040-2050 | fast forecast (exp140, mode B) | India | cohort / surveillance fits: 565 (range 401-639)
+average per 100,000 child-years, 2040-2050 | fast forecast (exp140, mode B) | India | Hasso-curve fits: 888 (range 777-1742)
+average per 100,000 child-years, 2040-2050 | slow -1.45%/yr (mode B) | Malawi | cohort / surveillance fits: 5582 (range 5418-5733)
+average per 100,000 child-years, 2040-2050 | slow -1.45%/yr (mode B) | Malawi | Hasso-curve fits: 5679 (range 4963-6511)
+average per 100,000 child-years, 2040-2050 | slow -1.45%/yr (mode B) | Bangladesh | cohort / surveillance fits: 1201 (range 858-1274)
+average per 100,000 child-years, 2040-2050 | slow -1.45%/yr (mode B) | Bangladesh | Hasso-curve fits: 1365 (range 1365-1365)
+average per 100,000 child-years, 2040-2050 | slow -1.45%/yr (mode B) | India | cohort / surveillance fits: 4851 (range 4766-4960)
+average per 100,000 child-years, 2040-2050 | slow -1.45%/yr (mode B) | India | Hasso-curve fits: 4390 (range 4345-5341)
+average per 100,000 child-years, 2040-2050 | no decline (case counts constant) | Malawi | cohort / surveillance fits: 4480 (range 4453-4526)
+average per 100,000 child-years, 2040-2050 | no decline (case counts constant) | Malawi | Hasso-curve fits: 5738 (range 5171-6201)
+average per 100,000 child-years, 2040-2050 | no decline (case counts constant) | Bangladesh | cohort / surveillance fits: 1468 (range 843-1555)
+average per 100,000 child-years, 2040-2050 | no decline (case counts constant) | Bangladesh | Hasso-curve fits: 1442 (range 1442-1442)
+average per 100,000 child-years, 2040-2050 | no decline (case counts constant) | India | cohort / surveillance fits: 6590 (range 6515-6683)
+average per 100,000 child-years, 2040-2050 | no decline (case counts constant) | India | Hasso-curve fits: 5548 (range 4760-6021)
+
+vaccine-free incidence per 100,000 children aged 0-1 (2022 / 2035 / 2050): 
+fast forecast (exp140, mode B) | Malawi: 37131 / 17839 / 8605
+fast forecast (exp140, mode B) | Bangladesh: 4491 / 1771 / 603
+fast forecast (exp140, mode B) | India: 19766 / 7325 / 2500
+slow -1.45%/yr (mode B) | Malawi: 37131 / 26090 / 19514
+slow -1.45%/yr (mode B) | Bangladesh: 4491 / 4127 / 3732
+slow -1.45%/yr (mode B) | India: 19766 / 17072 / 15466
+no decline (case counts constant) | Malawi: 37131 / 31545 / 29375
+no decline (case counts constant) | Bangladesh: 4491 / 4990 / 5617
+no decline (case counts constant) | India: 19766 / 20642 / 23281
+cumulative booster-attributable cases averted (ages 0-1 cases) from the booster start to 2050, per 100,000 total population (all ages; denominator = mean total population over the booster years); median [range] over fits
+booster 2035 | fast forecast (exp140, mode B) | Malawi | cohort / surveillance fits: 2449 [2338-2545] per 100,000 population
+booster 2035 | fast forecast (exp140, mode B) | Malawi | Hasso-curve fits: 2787 [2117-3533] per 100,000 population
+booster 2035 | fast forecast (exp140, mode B) | Bangladesh | cohort / surveillance fits: 166 [138-172] per 100,000 population
+booster 2035 | fast forecast (exp140, mode B) | Bangladesh | Hasso-curve fits: 203 [203-203] per 100,000 population
+booster 2035 | fast forecast (exp140, mode B) | India | cohort / surveillance fits: 401 [321-425] per 100,000 population
+booster 2035 | fast forecast (exp140, mode B) | India | Hasso-curve fits: 492 [463-823] per 100,000 population
+booster 2035 | slow -1.45%/yr (mode B) | Malawi | cohort / surveillance fits: 4382 [4272-4477] per 100,000 population
+booster 2035 | slow -1.45%/yr (mode B) | Malawi | Hasso-curve fits: 4442 [3998-4974] per 100,000 population
+booster 2035 | slow -1.45%/yr (mode B) | Bangladesh | cohort / surveillance fits: 488 [346-517] per 100,000 population
+booster 2035 | slow -1.45%/yr (mode B) | Bangladesh | Hasso-curve fits: 541 [541-541] per 100,000 population
+booster 2035 | slow -1.45%/yr (mode B) | India | cohort / surveillance fits: 2007 [1965-2051] per 100,000 population
+booster 2035 | slow -1.45%/yr (mode B) | India | Hasso-curve fits: 1786 [1784-2145] per 100,000 population
+booster 2035 | no decline (case counts constant) | Malawi | cohort / surveillance fits: 3482 [3461-3518] per 100,000 population
+booster 2035 | no decline (case counts constant) | Malawi | Hasso-curve fits: 4449 [4021-4795] per 100,000 population
+booster 2035 | no decline (case counts constant) | Bangladesh | cohort / surveillance fits: 577 [336-609] per 100,000 population
+booster 2035 | no decline (case counts constant) | Bangladesh | Hasso-curve fits: 566 [566-566] per 100,000 population
+booster 2035 | no decline (case counts constant) | India | cohort / surveillance fits: 2624 [2584-2653] per 100,000 population
+booster 2035 | no decline (case counts constant) | India | Hasso-curve fits: 2182 [1888-2373] per 100,000 population
+booster 2040 | fast forecast (exp140, mode B) | Malawi | cohort / surveillance fits: 1393 [1307-1462] per 100,000 population
+booster 2040 | fast forecast (exp140, mode B) | Malawi | Hasso-curve fits: 1646 [1158-2187] per 100,000 population
+booster 2040 | fast forecast (exp140, mode B) | Bangladesh | cohort / surveillance fits: 87 [65-91] per 100,000 population
+booster 2040 | fast forecast (exp140, mode B) | Bangladesh | Hasso-curve fits: 114 [114-114] per 100,000 population
+booster 2040 | fast forecast (exp140, mode B) | India | cohort / surveillance fits: 151 [107-170] per 100,000 population
+booster 2040 | fast forecast (exp140, mode B) | India | Hasso-curve fits: 237 [207-465] per 100,000 population
+booster 2040 | slow -1.45%/yr (mode B) | Malawi | cohort / surveillance fits: 2838 [2754-2914] per 100,000 population
+booster 2040 | slow -1.45%/yr (mode B) | Malawi | Hasso-curve fits: 2887 [2523-3309] per 100,000 population
+booster 2040 | slow -1.45%/yr (mode B) | Bangladesh | cohort / surveillance fits: 319 [228-338] per 100,000 population
+booster 2040 | slow -1.45%/yr (mode B) | Bangladesh | Hasso-curve fits: 362 [362-362] per 100,000 population
+booster 2040 | slow -1.45%/yr (mode B) | India | cohort / surveillance fits: 1294 [1272-1324] per 100,000 population
+booster 2040 | slow -1.45%/yr (mode B) | India | Hasso-curve fits: 1171 [1159-1425] per 100,000 population
+booster 2040 | no decline (case counts constant) | Malawi | cohort / surveillance fits: 2277 [2263-2301] per 100,000 population
+booster 2040 | no decline (case counts constant) | Malawi | Hasso-curve fits: 2917 [2629-3152] per 100,000 population
+booster 2040 | no decline (case counts constant) | Bangladesh | cohort / surveillance fits: 390 [224-413] per 100,000 population
+booster 2040 | no decline (case counts constant) | Bangladesh | Hasso-curve fits: 383 [383-383] per 100,000 population
+booster 2040 | no decline (case counts constant) | India | cohort / surveillance fits: 1758 [1738-1783] per 100,000 population
+booster 2040 | no decline (case counts constant) | India | Hasso-curve fits: 1480 [1270-1607] per 100,000 population

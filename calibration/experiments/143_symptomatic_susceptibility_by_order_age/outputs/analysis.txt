@@ -1,0 +1,9 @@
+Bangladesh: cohort age_binned (6 seeds) | age <6 m: 1st 0.317, 2nd 0.317, 3rd 0.085, 4th+ 0.026
+Bangladesh: cohort age_binned (6 seeds) | age 6-11 m: 1st 1.000, 2nd 1.000, 3rd 0.270, 4th+ 0.088
+Bangladesh: cohort age_binned (6 seeds) | age 12+ m: 1st 0.565, 2nd 0.563, 3rd 0.152, 4th+ 0.052
+India: cohort age_binned (6 seeds) | age <6 m: 1st 0.176, 2nd 0.155, 3rd 0.019, 4th+ 0.004
+India: cohort age_binned (6 seeds) | age 6-11 m: 1st 0.785, 2nd 0.675, 3rd 0.089, 4th+ 0.017
+India: cohort age_binned (6 seeds) | age 12+ m: 1st 0.270, 2nd 0.255, 3rd 0.029, 4th+ 0.006
+Malawi: infnum+age, r2 = 1.0 (3 seeds) | age <6 m: 1st 0.254, 2nd 0.252, 3rd 0.002, 4th+ 0.000
+Malawi: infnum+age, r2 = 1.0 (3 seeds) | age 6-11 m: 1st 0.417, 2nd 0.414, 3rd 0.003, 4th+ 0.000
+Malawi: infnum+age, r2 = 1.0 (3 seeds) | age 12+ m: 1st 0.701, 2nd 0.697, 3rd 0.005, 4th+ 0.000

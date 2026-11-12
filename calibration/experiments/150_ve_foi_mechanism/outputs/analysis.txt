@@ -1,0 +1,22 @@
+VE at FOI x1 (primary / booster, %), VE gain when unvaccinated <2 y symptomatic incidence halves (points, primary / booster), unvaccinated median first-infection age at x1 (months); median over fits [n]
+Malawi infnum+age              fitted (base)              [3] VE x1  32.8 /  49.9 | gain on halving   nan /   nan | median first infection  5.5 mo | unvax inc 3.30
+Malawi infnum+age              maternal 180 d             [3] VE x1  33.3 /  50.7 | gain on halving   nan /   nan | median first infection  7.9 mo | unvax inc 3.53
+Malawi infnum+age              susceptibility literature  [3] VE x1  25.5 /  32.9 | gain on halving   nan /   nan | median first infection  4.3 mo | unvax inc 3.50
+Malawi infnum+age              no natural protection      [3] VE x1  25.4 /  32.7 | gain on halving   nan /   nan | median first infection  4.3 mo | unvax inc 3.52
+Malawi infnum+age              symptom prob literature    [3] VE x1  28.6 /  46.0 | gain on halving   nan /   nan | median first infection  5.5 mo | unvax inc 2.76
+Malawi infnum+age              symptom prob flat 0.3      [3] VE x1  26.2 /  45.3 | gain on halving   nan /   nan | median first infection  5.5 mo | unvax inc 3.08
+Malawi infnum+age              all literature             [3] VE x1   5.0 /   6.2 | gain on halving   nan /   nan | median first infection  6.6 mo | unvax inc 5.51
+Bangladesh cohort age_binned   fitted (base)              [6] VE x1  24.4 /  51.8 | gain on halving   3.7 /   9.6 | median first infection  7.1 mo | unvax inc 4.37
+Bangladesh cohort age_binned   maternal 180 d             [6] VE x1  31.2 /  56.8 | gain on halving   4.5 /   8.1 | median first infection 13.4 mo | unvax inc 3.80
+Bangladesh cohort age_binned   susceptibility literature  [6] VE x1   1.5 /   2.6 | gain on halving   7.2 /  14.1 | median first infection  1.8 mo | unvax inc 12.90
+Bangladesh cohort age_binned   no natural protection      [6] VE x1  -0.0 /  -0.0 | gain on halving   0.0 /   0.0 | median first infection  1.7 mo | unvax inc 16.43
+Bangladesh cohort age_binned   symptom prob literature    [6] VE x1  25.7 /  52.3 | gain on halving   4.2 /  10.6 | median first infection  7.1 mo | unvax inc 2.00
+Bangladesh cohort age_binned   symptom prob flat 0.3      [6] VE x1  23.8 /  50.5 | gain on halving   4.0 /  10.0 | median first infection  7.1 mo | unvax inc 2.14
+Bangladesh cohort age_binned   all literature             [6] VE x1   8.8 /  11.9 | gain on halving  11.9 /  20.4 | median first infection  7.2 mo | unvax inc 4.20
+India cohort age_binned        fitted (base)              [6] VE x1  36.5 /  70.3 | gain on halving   3.0 /   6.3 | median first infection 19.7 mo | unvax inc 1.23
+India cohort age_binned        maternal 180 d             [6] VE x1  44.9 /  73.4 | gain on halving   3.6 /   5.3 | median first infection 25.8 mo | unvax inc 1.01
+India cohort age_binned        susceptibility literature  [6] VE x1   1.6 /   2.7 | gain on halving   7.9 /  14.0 | median first infection  1.8 mo | unvax inc 8.30
+India cohort age_binned        no natural protection      [6] VE x1   0.0 /   0.0 | gain on halving   nan /   nan | median first infection  1.7 mo | unvax inc 10.46
+India cohort age_binned        symptom prob literature    [6] VE x1  37.2 /  71.3 | gain on halving   3.4 /   6.5 | median first infection 19.7 mo | unvax inc 0.93
+India cohort age_binned        symptom prob flat 0.3      [6] VE x1  36.0 /  70.1 | gain on halving   3.2 /   6.5 | median first infection 19.7 mo | unvax inc 0.95
+India cohort age_binned        all literature             [6] VE x1   8.9 /  11.7 | gain on halving  12.5 /  20.6 | median first infection  6.9 mo | unvax inc 4.30

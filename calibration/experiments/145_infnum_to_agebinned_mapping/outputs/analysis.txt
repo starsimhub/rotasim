@@ -1,0 +1,14 @@
+foi/yr | literature-implied w (<6m, 6-11m, 12+m) | reinfection share 0-6/6-12/12-24/24-36 m | infections per child, year 1 / year 2 (mat 180 d)
+0.20 | 0.30 0.30 0.29 | 0.00 0.02 0.09 0.20 | 0.10 / 0.18
+0.32 | 0.30 0.30 0.29 | 0.00 0.03 0.14 0.31 | 0.15 / 0.27
+0.52 | 0.30 0.30 0.28 | 0.01 0.04 0.22 0.47 | 0.24 / 0.40
+0.85 | 0.30 0.30 0.26 | 0.01 0.07 0.34 0.66 | 0.36 / 0.57
+1.37 | 0.30 0.30 0.24 | 0.01 0.11 0.50 0.84 | 0.53 / 0.77
+2.22 | 0.30 0.30 0.22 | 0.02 0.18 0.68 0.96 | 0.75 / 1.00
+3.59 | 0.30 0.29 0.21 | 0.04 0.27 0.84 0.99 | 1.01 / 1.26
+5.80 | 0.30 0.29 0.19 | 0.06 0.39 0.93 1.00 | 1.28 / 1.54
+
+fitted age_binned winners at their own FOI (median over seeds): fitted weights | literature-implied weights at the same FOI (180 d) | year-1 infections: own fit / literature
+bangladesh: FOI 1.60/yr | fitted [0.32 1.   0.56] | lit-implied [0.3  0.3  0.23] | 1.07 / 0.60
+india: FOI 0.49/yr | fitted [0.18 0.78 0.27] | lit-implied [0.3  0.3  0.28] | 0.41 / 0.23
+malawi: FOI 8.86/yr | fitted [0.25 0.42 0.7 ] | lit-implied [0.3  0.28 0.19] | 1.90 / 1.53

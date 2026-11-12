@@ -1,0 +1,25 @@
+first calendar year primary-only VE >= 75% (years from 2022 in brackets; Bangladesh also years from the 2028 introduction); per-fit range, number of fits that reach it by 2050, and the median-curve year
+
+=== fast forecast (exp140, mode B) ===
+malawi     | cohort / surveillance fits  | 6/6 fits reach 75% by 2050; first year per fit 2047-2048 (median 2048), i.e. 25-26 years from 2022; median-curve year 2048 (26 y); highest VE any fit in 2050 90%, median curve 2050 87%
+malawi     | Hasso-curve fits            | 2/4 fits reach 75% by 2050; first year per fit 2043-2044 (median 2043), i.e. 21-22 years from 2022; median-curve year never; highest VE any fit in 2050 87%, median curve 2050 73%
+bangladesh | cohort / surveillance fits  | 4/12 fits reach 75% by 2050; first year per fit 2050-2050 (median 2050), i.e. 28-28 years from 2022 (22-22 from 2028); median-curve year never; highest VE any fit in 2050 79%, median curve 2050 73%
+bangladesh | Hasso-curve fits            | 0/1 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 73%, median curve 2050 73%
+india      | cohort / surveillance fits  | 6/6 fits reach 75% by 2050; first year per fit 2040-2043 (median 2042), i.e. 18-21 years from 2022; median-curve year 2042 (20 y); highest VE any fit in 2050 99%, median curve 2050 97%
+india      | Hasso-curve fits            | 3/4 fits reach 75% by 2050; first year per fit 2045-2049 (median 2045), i.e. 23-27 years from 2022; median-curve year 2047 (25 y); highest VE any fit in 2050 96%, median curve 2050 88%
+
+=== slow -1.45%/yr (mode B) ===
+malawi     | cohort / surveillance fits  | 0/6 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 65%, median curve 2050 62%
+malawi     | Hasso-curve fits            | 0/4 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 65%, median curve 2050 51%
+bangladesh | cohort / surveillance fits  | 0/12 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 41%, median curve 2050 39%
+bangladesh | Hasso-curve fits            | 0/1 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 30%, median curve 2050 30%
+india      | cohort / surveillance fits  | 0/6 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 57%, median curve 2050 53%
+india      | Hasso-curve fits            | 0/4 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 56%, median curve 2050 44%
+
+=== no decline ===
+malawi     | cohort / surveillance fits  | 0/6 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 46%, median curve 2050 45%
+malawi     | Hasso-curve fits            | 0/4 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 51%, median curve 2050 41%
+bangladesh | cohort / surveillance fits  | 0/12 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 36%, median curve 2050 35%
+bangladesh | Hasso-curve fits            | 0/1 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 27%, median curve 2050 27%
+india      | cohort / surveillance fits  | 0/6 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 53%, median curve 2050 49%
+india      | Hasso-curve fits            | 0/4 fits reach 75% by 2050; median-curve year never; highest VE any fit in 2050 48%, median curve 2050 42%

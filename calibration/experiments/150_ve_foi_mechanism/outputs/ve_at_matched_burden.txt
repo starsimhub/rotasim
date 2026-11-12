@@ -1,0 +1,10 @@
+VE (primary / booster, %) at matched unvaccinated <2y symptomatic incidence (per 100 person-months), median over fits; '-' = outside the simulated range for that variant
+malawi     unvax inc 0.5: base:-  mat180:-  sig_lit:-  sig_none:-  sym_lit:-  sym_flat:-  all_lit:-
+malawi     unvax inc 1.0: base:-  mat180:-  sig_lit:-  sig_none:-  sym_lit:-  sym_flat:-  all_lit:-
+malawi     unvax inc 2.0: base:-  mat180:-  sig_lit:-  sig_none:-  sym_lit:35/59  sym_flat:-  all_lit:-
+bangladesh unvax inc 0.5: base:33/77  mat180:42/75  sig_lit:45/85  sig_none:-  sym_lit:32/69  sym_flat:30/68  all_lit:45/71
+bangladesh unvax inc 1.0: base:30/68  mat180:38/69  sig_lit:36/70  sig_none:-  sym_lit:29/62  sym_flat:27/60  all_lit:35/56
+bangladesh unvax inc 2.0: base:27/61  mat180:34/63  sig_lit:27/54  sig_none:-  sym_lit:26/52  sym_flat:24/52  all_lit:21/34
+india      unvax inc 0.5: base:40/79  mat180:49/79  sig_lit:43/76  sig_none:-  sym_lit:40/77  sym_flat:39/76  all_lit:46/71
+india      unvax inc 1.0: base:37/72  mat180:45/74  sig_lit:33/60  sig_none:-  sym_lit:37/71  sym_flat:36/70  all_lit:36/56
+india      unvax inc 2.0: base:34/64  mat180:40/66  sig_lit:22/40  sig_none:-  sym_lit:31/57  sym_flat:30/58  all_lit:23/35
