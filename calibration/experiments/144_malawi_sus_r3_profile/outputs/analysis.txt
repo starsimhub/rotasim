@@ -1,0 +1,20 @@
+sus_r3  best-logL  vs-best  2*dlogL | per-seed logL
+ 0.00  -4141.83  +0.00  0.0 | -4141.83, -4141.83
+ 0.05  -4144.73  -2.89  5.8 | -4144.73, -4145.15
+ 0.10  -4145.92  -4.09  8.2 | -4145.92, -4146.38
+ 0.25  -4150.81  -8.97  17.9 | -4150.81, -4151.38
+ 0.50  -4151.60  -9.77  19.5 | -4151.60, -4152.03
+ 1.00  -4150.32  -8.49  17.0 | -4150.32, -4151.78
+--- per fit ---
+r3=0.00 seed 51: logL -4141.83 VE 0.368 p_U 0.740 mat 105d base_beta 2.18 sus_after_1 1.00 sus_r2 0.15 order_mult [1.0, 1.0, 0.05] p_symp_age [0.29, 0.48, 0.8] wall 65min
+r3=0.00 seed 52: logL -4141.83 VE 0.368 p_U 0.740 mat 105d base_beta 2.18 sus_after_1 1.00 sus_r2 0.15 order_mult [1.0, 1.0, 0.05] p_symp_age [0.29, 0.48, 0.8] wall 65min
+r3=0.05 seed 51: logL -4144.73 VE 0.372 p_U 0.731 mat 103d base_beta 1.35 sus_after_1 1.00 sus_r2 0.14 order_mult [1.0, 1.0, 0.03] p_symp_age [0.35, 0.59, 1.0] wall 65min
+r3=0.05 seed 52: logL -4145.15 VE 0.351 p_U 0.801 mat 135d base_beta 5.90 sus_after_1 0.24 sus_r2 0.13 order_mult [1.0, 0.99, 0.03] p_symp_age [0.3, 0.51, 0.89] wall 85min
+r3=0.10 seed 51: logL -4145.92 VE 0.348 p_U 0.809 mat 141d base_beta 5.98 sus_after_1 0.19 sus_r2 0.12 order_mult [1.0, 1.0, 0.02] p_symp_age [0.28, 0.44, 0.78] wall 63min
+r3=0.10 seed 52: logL -4146.38 VE 0.370 p_U 0.745 mat 107d base_beta 1.10 sus_after_1 0.98 sus_r2 0.13 order_mult [1.0, 0.99, 0.02] p_symp_age [0.32, 0.52, 0.9] wall 59min
+r3=0.25 seed 51: logL -4151.38 VE 0.364 p_U 0.735 mat 104d base_beta 1.95 sus_after_1 0.96 sus_r2 0.01 order_mult [1.0, 0.98, 0.08] p_symp_age [0.38, 0.57, 0.9] wall 66min
+r3=0.25 seed 52: logL -4150.81 VE 0.583 p_U 0.716 mat 98d base_beta 0.43 sus_after_1 0.53 sus_r2 0.23 order_mult [1.0, 0.01, 0.0] p_symp_age [0.22, 0.4, 0.67] wall 66min
+r3=0.50 seed 51: logL -4151.60 VE 0.374 p_U 0.736 mat 104d base_beta 1.13 sus_after_1 0.90 sus_r2 0.03 order_mult [1.0, 0.92, 0.02] p_symp_age [0.24, 0.39, 0.62] wall 68min
+r3=0.50 seed 52: logL -4152.03 VE 0.363 p_U 0.743 mat 106d base_beta 0.38 sus_after_1 0.73 sus_r2 0.18 order_mult [1.0, 0.97, 0.01] p_symp_age [0.4, 0.65, 0.98] wall 67min
+r3=1.00 seed 51: logL -4151.78 VE 0.368 p_U 0.726 mat 101d base_beta 1.69 sus_after_1 0.98 sus_r2 0.01 order_mult [1.0, 0.96, 0.1] p_symp_age [0.35, 0.54, 0.82] wall 59min
+r3=1.00 seed 52: logL -4150.32 VE 0.351 p_U 0.814 mat 146d base_beta 1.07 sus_after_1 0.10 sus_r2 0.51 order_mult [1.0, 0.96, 0.0] p_symp_age [0.21, 0.33, 0.62] wall 57min

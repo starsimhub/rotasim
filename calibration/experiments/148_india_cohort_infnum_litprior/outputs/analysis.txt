@@ -1,0 +1,5 @@
+--- India Vellore/TN cohort ---
+seed 801: objective -280.25 (no-prior logL -275.17, NH logL -274.80, prior -5.08) sigma [1.0, 0.64, 0.49, 0.17] P(symp) [0.31, 0.29, 0.18] maternal 30d base_beta 0.11 extras {'ve': 0.35589852983092396, 'course_take': 0.7143206822178025} nit 60 wall 21min
+seed 802: objective -279.96 (no-prior logL -274.78, NH logL -274.48, prior -5.18) sigma [1.0, 0.73, 0.48, 0.26] P(symp) [0.3, 0.28, 0.14] maternal 28d base_beta 0.09 extras {'ve': 0.3529031837092035, 'course_take': 0.6938619641177826} nit 60 wall 17min
+seed 803: objective -280.31 (no-prior logL -275.51, NH logL -275.13, prior -4.80) sigma [1.0, 0.66, 0.45, 0.19] P(symp) [0.33, 0.3, 0.2] maternal 35d base_beta 0.10 extras {'ve': 0.35456745781781884, 'course_take': 0.7178497465346612} nit 60 wall 33min
+baseline: exp59 India infnum best of 6 (seed 5): logL -293.37 (older composite, not comparable), sigma [1, 0.95, 0.01, 0.01], P(symp) [0.34, 0.38, 0.71]; maternal duration not recomputed

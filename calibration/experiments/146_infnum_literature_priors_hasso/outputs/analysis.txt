@@ -1,0 +1,15 @@
+--- bangladesh ---
+seed 601: objective -1559.58 (no-prior logL -11337.96, NH logL -11336.44, prior -4.28) sigma [1.0, 0.65, 0.43, 0.0] P(symp) [0.36, 0.23, 0.06] maternal 236d base_beta 2.51 extras {'ve1': 0.4372638722235269, 've2': 0.48031955231418644, 'p_U': 0.9931836838581375, 'T': 0.7} nit 150 wall 52min
+seed 602: objective -1559.59 (no-prior logL -11337.96, NH logL -11336.43, prior -4.27) sigma [1.0, 0.65, 0.43, 0.0] P(symp) [0.36, 0.23, 0.06] maternal 236d base_beta 2.61 extras {'ve1': 0.4349274653467735, 've2': 0.47889582143868936, 'p_U': 0.9936159765330557, 'T': 0.7} nit 150 wall 48min
+seed 603: objective -1559.60 (no-prior logL -11337.76, NH logL -11336.24, prior -4.31) sigma [1.0, 0.65, 0.41, 0.0] P(symp) [0.36, 0.23, 0.06] maternal 239d base_beta 2.95 extras {'ve1': 0.43189408082338476, 've2': 0.4741634972682438, 'p_U': 0.9960196273411105, 'T': 0.7} nit 150 wall 39min
+baseline: exp124 infnum shape fit (best of 2 seeds, seed 111): case-age logL -11293.72 (unscaled, no priors), P(symp) [0.05, 0.75, 0.05], maternal 108d
+--- india ---
+seed 601: objective -1684.46 (no-prior logL -1675.58, NH logL -1675.51, prior -8.88) sigma [1.0, 0.67, 0.34, 0.01] P(symp) [0.06, 0.34, 0.14] maternal 60d base_beta 1.80 extras {'ve1': 0.3562780120729012, 've2': nan, 'p_U': 0.33052981285831196, 'T': 0.4084829899651507} nit 150 wall 48min
+seed 602: objective -1684.46 (no-prior logL -1675.62, NH logL -1675.56, prior -8.84) sigma [1.0, 0.67, 0.34, 0.01] P(symp) [0.06, 0.34, 0.14] maternal 61d base_beta 1.77 extras {'ve1': 0.35708020408525254, 've2': nan, 'p_U': 0.33280287409930004, 'T': 0.4085063746664285} nit 150 wall 52min
+seed 603: objective -1684.46 (no-prior logL -1675.65, NH logL -1675.58, prior -8.81) sigma [1.0, 0.67, 0.34, 0.01] P(symp) [0.06, 0.34, 0.14] maternal 61d base_beta 1.77 extras {'ve1': 0.35730585601293485, 've2': nan, 'p_U': 0.33422520393876715, 'T': 0.40865570304021714} nit 150 wall 50min
+baseline: exp124 infnum shape fit (best of 2 seeds, seed 112): case-age logL -1674.59 (unscaled, no priors), P(symp) [0.1, 0.99, 0.18], maternal 49d
+--- malawi ---
+seed 601: objective -1465.25 (no-prior logL -1458.09, NH logL -1456.76, prior -7.16) sigma [1.0, 0.72, 0.19, 0.0] P(symp) [0.24, 0.35, 0.07] maternal 95d base_beta 1.89 extras {'ve': 0.27821274362533666, 'p_U': nan, 'T': 0.6} nit 80 wall 70min
+seed 602: objective -1465.25 (no-prior logL -1458.08, NH logL -1456.73, prior -7.17) sigma [1.0, 0.71, 0.19, 0.0] P(symp) [0.24, 0.35, 0.07] maternal 95d base_beta 1.90 extras {'ve': 0.277794489659251, 'p_U': nan, 'T': 0.6} nit 80 wall 75min
+seed 603: objective -1465.25 (no-prior logL -1458.09, NH logL -1456.74, prior -7.17) sigma [1.0, 0.71, 0.19, 0.0] P(symp) [0.24, 0.35, 0.07] maternal 95d base_beta 1.90 extras {'ve': 0.2778391496396604, 'p_U': nan, 'T': 0.6} nit 80 wall 57min
+baseline: exp124 infnum shape fit (best of 2 seeds, seed 111): case-age logL -1451.10 (unscaled, no priors), P(symp) [0.1, 0.59, 0.13], maternal 54d

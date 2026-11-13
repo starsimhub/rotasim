@@ -1,0 +1,5 @@
+--- Bangladesh MAL-ED cohort ---
+seed 701: objective -219.08 (no-prior logL -211.10, NH logL -208.64, prior -7.99) sigma [1.0, 0.85, 0.54, 0.41] P(symp) [0.43, 0.47, 0.32] maternal 54d base_beta 0.07 extras {'ve1': 0.4435200009159821, 've2': 0.3631030574693158, 'course_take': 0.9802674653009306} nit 60 wall 45min
+seed 702: objective -219.41 (no-prior logL -212.24, NH logL -210.03, prior -7.17) sigma [1.0, 0.82, 0.49, 0.45] P(symp) [0.43, 0.46, 0.3] maternal 60d base_beta 0.07 extras {'ve1': 0.456081324521329, 've2': 0.33462434405645824, 'course_take': 0.9791049573147949} nit 60 wall 22min
+seed 703: objective -219.42 (no-prior logL -212.57, NH logL -210.29, prior -6.86) sigma [1.0, 0.8, 0.5, 0.44] P(symp) [0.42, 0.46, 0.3] maternal 62d base_beta 0.07 extras {'ve1': 0.4616339021996262, 've2': 0.3416909155350226, 'course_take': 0.99} nit 60 wall 26min
+baseline: exp102 bd_infnum_freetake best of 6 (seed 2): joint logL -205.39, NH logL -202.52, course take 0.990, sigma [1, 1.0, 0.32, 0.32], P(symp) [0.39, 0.73, 0.56]; maternal duration not recomputed
