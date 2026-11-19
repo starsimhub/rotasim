@@ -1,0 +1,27 @@
+site model variant seed | objective | cohort_composite | hasso_nh(unscaled) x scale | log_prior | take | mat_d | base_beta | base_beta_hasso | sigma | sym
+bangladesh agebinned sepfoi 901 | -1784.4 | -213.7 | -11386.7 x0.137 | -10.0 | 0.67 | 95 | 1.99 | 1.93 | [1.0, 0.83, 0.0, 0.0] | [0.22, 0.75, 0.64] | 3334s
+bangladesh agebinned sepfoi 902 | -1783.9 | -210.8 | -11396.3 x0.137 | -11.1 | 0.68 | 88 | 1.75 | 1.87 | [1.0, 0.9, 0.0, 0.0] | [0.24, 0.81, 0.67] | 2883s
+bangladesh agebinned shared 901 | -1784.9 | -214.2 | -11384.9 x0.137 | -10.2 | 0.71 | 97 | 1.95 | 1.95 | [1.0, 0.86, 0.0, 0.0] | [0.26, 0.83, 0.67] | 2771s
+bangladesh agebinned shared 902 | -1784.5 | -209.2 | -11406.1 x0.137 | -12.0 | 0.72 | 81 | 1.80 | 1.80 | [1.0, 0.95, 0.0, 0.0] | [0.21, 0.79, 0.65] | 4636s
+bangladesh infnum sepfoi 901 | -1802.3 | -243.0 | -11344.1 x0.137 | -4.4 | 0.71 | 217 | 5.32 | 2.20 | [1.0, 0.64, 0.49, 0.01] | [0.42, 0.39, 0.09] | 2320s
+bangladesh infnum sepfoi 902 | -1799.3 | -230.4 | -11323.1 x0.137 | -16.9 | 0.94 | 81 | 1.84 | 2.24 | [1.0, 0.74, 0.54, 0.0] | [0.03, 0.69, 0.21] | 4039s
+bangladesh infnum shared 901 | -1801.9 | -230.4 | -11313.2 x0.137 | -20.9 | 0.81 | 71 | 0.15 | 0.15 | [1.0, 0.74, 0.4, 0.21] | [0.03, 0.78, 0.0] | 2922s
+bangladesh infnum shared 902 | -1800.2 | -231.7 | -11315.2 x0.137 | -17.6 | 0.86 | 82 | 1.91 | 1.91 | [1.0, 0.76, 0.51, 0.0] | [0.04, 0.71, 0.14] | 7889s
+india agebinned sepfoi 901 | -1967.4 | -275.8 | -1681.3 x1.000 | -10.2 | 0.61 | 66 | 0.47 | 1.62 | [1.0, 0.71, 0.0, 0.0] | [0.2, 0.41, 0.33] | 2478s
+india agebinned sepfoi 902 | -1967.1 | -275.8 | -1680.7 x1.000 | -10.7 | 0.63 | 67 | 0.43 | 1.46 | [1.0, 0.79, 0.01, 0.0] | [0.23, 0.45, 0.35] | 6282s
+india agebinned shared 901 | -1992.4 | -295.5 | -1685.0 x1.000 | -11.9 | 0.55 | 72 | 1.36 | 1.36 | [1.0, 0.92, 0.0, 0.0] | [0.12, 0.19, 0.12] | 3010s
+india agebinned shared 902 | -1993.6 | -295.4 | -1686.7 x1.000 | -11.5 | 0.52 | 66 | 1.48 | 1.48 | [1.0, 0.86, 0.0, 0.0] | [0.12, 0.22, 0.13] | 2313s
+india infnum sepfoi 901 | -1969.2 | -282.9 | -1677.5 x1.000 | -8.8 | 0.86 | 66 | 0.35 | 0.97 | [1.0, 0.76, 0.42, 0.02] | [0.13, 0.45, 0.1] | 4287s
+india infnum sepfoi 902 | -1968.9 | -283.0 | -1676.9 x1.000 | -9.0 | 0.87 | 66 | 0.37 | 1.19 | [1.0, 0.76, 0.39, 0.01] | [0.12, 0.46, 0.12] | 3665s
+india infnum shared 901 | -1992.6 | -290.3 | -1693.1 x1.000 | -9.2 | 0.37 | 106 | 0.59 | 0.59 | [1.0, 0.58, 0.48, 0.01] | [0.3, 0.0, 0.0] | 2734s
+india infnum shared 902 | -1996.7 | -290.7 | -1693.1 x1.000 | -12.9 | 0.37 | 108 | 0.69 | 0.69 | [1.0, 0.58, 0.01, 0.01] | [0.3, 0.0, 0.07] | 4210s
+
+best-of-2-seeds objective (higher is better) and shared -> sepfoi gain:
+bangladesh agebinned: shared -1784.5  sepfoi -1783.9  gain +0.7  | cohort -209.2 -> -210.8  hasso_nh -11406.1 -> -11396.3  | beta_cohort 1.75 beta_hasso 1.87 (ratio 1.06)
+bangladesh infnum: shared -1800.2  sepfoi -1799.3  gain +0.9  | cohort -231.7 -> -230.4  hasso_nh -11315.2 -> -11323.1  | beta_cohort 1.84 beta_hasso 2.24 (ratio 1.21)
+india agebinned: shared -1992.4  sepfoi -1967.1  gain +25.3  | cohort -295.5 -> -275.8  hasso_nh -1685.0 -> -1680.7  | beta_cohort 0.43 beta_hasso 1.46 (ratio 3.41)
+india infnum: shared -1992.6  sepfoi -1968.9  gain +23.7  | cohort -290.3 -> -283.0  hasso_nh -1693.1 -> -1676.9  | beta_cohort 0.37 beta_hasso 1.19 (ratio 3.20)
+bangladesh shared: agebinned -1784.5 vs infnum -1800.2  (agebinned - infnum +15.6)
+bangladesh sepfoi: agebinned -1783.9 vs infnum -1799.3  (agebinned - infnum +15.4)
+india shared: agebinned -1992.4 vs infnum -1992.6  (agebinned - infnum +0.2)
+india sepfoi: agebinned -1967.1 vs infnum -1968.9  (agebinned - infnum +1.9)

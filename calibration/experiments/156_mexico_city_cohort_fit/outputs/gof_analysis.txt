@@ -1,0 +1,7 @@
+infections per 100 child-months: observed [7.01, 10.02, 8.63] (events [79, 99, 136], child-months [1128, 989, 1575]); infnum prior: [8.01, 9.14, 7.96]; infnum noprior: [7.98, 9.03, 8.2]; agebinned prior: [8.01, 9.13, 7.96]; agebinned noprior: [7.98, 9.03, 8.2]
+diarrhea episodes per 100 child-months: observed [3.64, 2.93, 1.21] (events [41, 29, 19], child-months [1128, 989, 1575]); infnum prior: [3.0, 2.68, 1.7]; infnum noprior: [3.04, 2.65, 1.7]; agebinned prior: [4.18, 2.63, 1.13]; agebinned noprior: [4.15, 2.63, 1.15]
+diarrhea fraction by order (observed ['65/164', '16/101', '7/39', '1/10'] = [0.396, 0.158, 0.179, 0.1]): infnum prior: [0.383, 0.174, 0.165, 0.17]; infnum noprior: [0.398, 0.155, 0.163, 0.158]; agebinned prior: [0.372, 0.196, 0.147, 0.137]; agebinned noprior: [0.372, 0.196, 0.154, 0.127]
+diarrhea fraction by age at infection (observed ['41/79', '29/99', '19/136'] = [0.519, 0.293, 0.14]): infnum prior: [0.374, 0.293, 0.214]; infnum noprior: [0.381, 0.293, 0.207]; agebinned prior: [0.522, 0.288, 0.141]; agebinned noprior: [0.519, 0.291, 0.141]
+repeat fraction (infections that are 2nd or later): observed 0.478; prior: 0.514; noprior: 0.523
+seeds used (highest objective of n seeds): infnum prior: seed 1101 of 1, loglik -2229.1; infnum noprior: seed 1101 of 1, loglik -2226.8; agebinned prior: seed 1101 of 1, loglik -2222.5; agebinned noprior: seed 1101 of 1, loglik -2220.3
+first-infection CDF at 180/365/600 days: observed [0.392, 0.728, 0.922]; model with priors [0.453, 0.779, 0.93]; no priors [0.447, 0.761, 0.918]

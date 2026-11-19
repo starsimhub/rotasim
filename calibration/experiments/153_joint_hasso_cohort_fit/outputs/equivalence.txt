@@ -1,0 +1,5 @@
+equilibrium FOI: hasso harness 0.006911  cohort worker 0.006911  rel diff 0.00e+00
+unvaccinated cumulative symptomatic episodes per child at [3.0, 6.0, 9.0, 12.0, 18.0, 24.0] m:
+  hasso harness [0.05453, 0.17554, 0.27789, 0.37011, 0.52735, 0.65395]
+  cohort worker [0.05453, 0.17554, 0.27789, 0.37011, 0.52735, 0.65395]
+  max rel diff 0.00e+00
