@@ -1,0 +1,17 @@
+site | group | n | VE primary-only 2034 / 2045 | VE with 2035 booster 2036 / 2045 | booster increment 2036 / 2045
+malawi | Malawi surveillance infnum+age | 6 | 52.2 / 67.7 | 77.6 / 96.2 | 23.5 / 28.5
+malawi | earlier Hasso fits (exp132/127/141) | 4 | 50.2 / 62.8 | 81.0 / 93.3 | 29.0 / 30.6
+malawi | exp161 free (infnum) | 1 | 36.4 / 40.3 | 68.4 / 80.8 | 31.8 / 40.5
+malawi | exp161 Velazquez sigma fixed | 1 | 72.5 / 89.8 | 88.8 / 100.0 | 13.0 / 10.2
+malawi | exp161 Gladstone sigma fixed | 1 | 72.3 / 87.9 | 88.3 / 100.0 | 13.1 / 12.1
+bangladesh | cohort age_binned | 6 | 43.8 / 57.9 | 87.7 / 99.3 | 42.7 / 41.4
+bangladesh | earlier Hasso fits (exp132/127/141) | 1 | 30.0 / 42.4 | 72.6 / 97.8 | 41.4 / 55.4
+bangladesh | exp161 free (infnum) | 1 | 49.0 / 67.6 | 86.0 / 99.3 | 33.7 / 31.6
+bangladesh | exp161 Velazquez sigma fixed | 1 | 49.1 / 89.5 | 67.6 / 99.6 | 16.4 / 10.2
+bangladesh | exp161 Gladstone sigma fixed | 1 | 49.2 / 88.9 | 67.8 / 99.6 | 16.4 / 10.7
+bangladesh | exp161 Vellore values fixed | 1 | 37.3 / 86.5 | 58.0 / 99.9 | 14.6 / 13.5
+india | cohort age_binned | 6 | 63.7 / 82.5 | 93.9 / 100.0 | 27.2 / 17.5
+india | earlier Hasso fits (exp132/127/141) | 4 | 47.8 / 65.3 | 88.5 / 99.6 | 33.1 / 29.5
+india | exp161 free (infnum) | 1 | 30.4 / 34.2 | 75.9 / 93.1 | 45.3 / 58.9
+india | exp161 Velazquez sigma fixed | 1 | 17.1 / 24.4 | 39.5 / 77.6 | 24.4 / 53.2
+india | exp161 Gladstone sigma fixed | 1 | 17.2 / 23.0 | 39.7 / 77.0 | 24.5 / 53.9

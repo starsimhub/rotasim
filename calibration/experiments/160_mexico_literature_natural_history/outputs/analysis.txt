@@ -1,0 +1,13 @@
+model variant | seeds | loglik (range) | cost vs exp159 | df, threshold | verdict | first / repeat / diarrhea cost | sym | base_beta (exp159) | FOI/day (exp159)
+infnum sigmat | 3 | -2299.35 (-2299.35 to -2299.35) | 72.67 | 4, 4.74 | REJECTED | 72.02 / 0.66 / -0.00 | [0.4, 0.16, 0.16] | 0.0940 (0.0454) | 0.0084 (0.0045)
+agebinned sigmat | 3 | -2292.85 (-2292.85 to -2292.85) | 72.67 | 4, 4.74 | REJECTED | 72.02 / 0.66 / 0.00 | [0.52, 0.29, 0.14] | 0.0940 (0.0454) | 0.0084 (0.0045)
+infnum all | 3 | -2307.06 (-2307.06 to -2307.06) | 80.39 | 7, 7.03 | REJECTED | 72.02 / 0.66 / 7.71 | [0.3, 0.28, 0.19] | 0.0940 (0.0454) | 0.0084 (0.0045)
+infnum velaz | 3 | -2239.20 (-2239.20 to -2239.20) | 12.52 | 3, 3.91 | REJECTED | 5.43 / 7.09 / -0.00 | [0.4, 0.16, 0.16] | 0.0834 (0.0454) | 0.0057 (0.0045)
+agebinned velaz | 3 | -2232.70 (-2232.70 to -2232.70) | 12.52 | 3, 3.91 | REJECTED | 5.43 / 7.09 / 0.00 | [0.52, 0.29, 0.14] | 0.0834 (0.0454) | 0.0057 (0.0045)
+
+best-fit nuisance parameters (seed spread in maternal_efficacy/titer parameters = flat directions; loglik identical to 0.01):
+infnum sigmat (mat 180 d): log_base_beta=-2.365, sus_after_1=0.610, sus_r2=0.787, sus_r3=0.688, log_titer_median=3.901, titer_gsd=4.678, titer_half_life_days=63.998, hill_slope=5.613, maternal_efficacy=0.500
+agebinned sigmat (mat 180 d): log_base_beta=-2.365, sus_after_1=0.610, sus_r2=0.787, sus_r3=0.688, log_titer_median=3.384, titer_gsd=4.793, titer_half_life_days=50.306, hill_slope=4.171, maternal_efficacy=0.733
+infnum all (mat 180 d): log_base_beta=-2.365, sus_after_1=0.610, sus_r2=0.787, sus_r3=0.688, log_titer_median=2.795, titer_gsd=2.170, titer_half_life_days=65.585, hill_slope=5.990, maternal_efficacy=0.681
+infnum velaz (mat 61 d): log_base_beta=-2.484, sus_after_1=0.620, sus_r2=0.645, sus_r3=0.850, log_titer_median=3.588, titer_gsd=2.966, titer_half_life_days=49.448, hill_slope=4.785, maternal_efficacy=0.239
+agebinned velaz (mat 61 d): log_base_beta=-2.484, sus_after_1=0.620, sus_r2=0.645, sus_r3=0.850, log_titer_median=2.432, titer_gsd=3.471, titer_half_life_days=40.966, hill_slope=4.157, maternal_efficacy=0.426

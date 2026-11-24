@@ -1,0 +1,12 @@
+Exp 163 verification
+
+(1) take=0 india [cohort_tn|age_binned seed 20260817]: max |VE| or averted over all measures = 5.29e-04 (n=120)
+(1) take=0 bangladesh [cohort_bd|age_binned seed 20260817]: max |VE| or averted over all measures = 5.22e-04 (n=132)
+(1) take=0 malawi [hasso_its|agebinned seed 211]: max |VE| or averted over all measures = 2.67e-04 (n=108)
+    PASS (tolerance 2e-3: numerical floor from BDF restarts at dose times, largest in the 0-6 m window where cases per birth are ~0.06; averted counts are per 100 births)
+(4) bangladesh free fit (seed 1401, T=0.700): stored anchor VE [0.3494, 0.5203] vs recomputed [0.3494, 0.5203]  PASS
+(4) india free fit (seed 1401, T=0.387): stored anchor VE [0.3575] vs recomputed [0.3575]  PASS
+(2) the ODE own detected-symptomatic accumulator vs the separately integrated symptomatic accumulator x detection, max relative error over 58 runs and both arms = 1.10e-14 PASS
+(3) cohort mass deviation from 1 (max over runs) = 2.22e-11 PASS
+(5) net averted (C_u - C_v) from the ODE accumulator vs the separate accumulator (max abs, per birth) = 9.88e-15 PASS
+infeasible runs (take unreachable at the fit's maternal duration): 0 of 58
