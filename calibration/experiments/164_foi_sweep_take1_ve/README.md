@@ -18,3 +18,7 @@ Added at AK's request after the first sweep: (a) the sweep is repeated with mate
 (2026-11-24) Fitted-take curves added (`fitted_take.py`: India exp102 cohort_tn T 0.70; Bangladesh free-take fits). Found and fixed an India take-conversion bug in `cf_ve` use (exp101 two-dose `solve_p_U` vs exp102's three-dose); the take-1 sweep is unaffected (per-dose take 1) but the pinned/fitted India curves use the corrected conversion. Dose schedules checked against the trials; see SUMMARY.
 
 (2026-11-24) Malawi Madhi-schedule curve (42/70/98 d, pinned per-dose take) added to the Malawi rows (`fitted_take.py` kind `madhi_schedule_pinned`).
+
+(2026-11-24) Booster-ceiling addendum: `sweep_booster.py`, `plot_booster.py` (take-1 booster at 9 and 6 months on top of the take-1 primary series, same FOI sweep); see SUMMARY.
+
+(2026-11-24) Booster addendum 2: primary series at its own take, booster take 1 (`sweep_booster_imperfect.py`, plots with prefix boosterP); the take-1-everywhere booster result is kept as an upper bound.

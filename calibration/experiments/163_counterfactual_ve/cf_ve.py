@@ -53,7 +53,7 @@ def rhs_aug(t, y, cp):
     return dy
 
 
-def simulate_aug(cp, max_age_months, n_eval, dose_ages_days=None, coverage=0.0, take=0.0, take_M=None):
+def simulate_aug(cp, max_age_months, n_eval, dose_ages_days=None, coverage=0.0, take=0.0, take_M=None, take_list=None, take_M_list=None):
     """same segmentation as exp101 simulate_cohort (doses applied to the base states at dose ages), with the accumulators carried through"""
     from scipy.integrate import solve_ivp
     t_final = max_age_months * MD; y = np.zeros(NB + 4); y[0] = 1.0
@@ -62,12 +62,12 @@ def simulate_aug(cp, max_age_months, n_eval, dose_ages_days=None, coverage=0.0, 
         n_this = max(int(n_eval * (tb - t_prev) / t_final), 5); te = np.linspace(t_prev, tb, n_this)
         sol = solve_ivp(rhs_aug, (t_prev, tb), y, args=(cp,), method='BDF', t_eval=te, rtol=1e-9, atol=1e-10, max_step=1.0)
         st = 1 if T else 0; T.append(sol.t[st:]); Y.append(sol.y[:, st:]); y = sol.y[:, -1].copy()
-        if i < len(bounds) - 1: y[:NB] = C._apply_vaccine_dose(y[:NB], coverage, take, take_M)
+        if i < len(bounds) - 1: y[:NB] = C._apply_vaccine_dose(y[:NB], coverage, take if take_list is None else take_list[i], take_M if take_M_list is None else take_M_list[i])   # per-dose take (take_list, in dose-day order) lets a booster take differently from the primary series
         t_prev = tb
     return np.concatenate(T), np.concatenate(Y, axis=1)
 
 
-def solve_arms(bp, spec, site, T, doses, n_eval=7300, take_override=None, p_u_fn=None):
+def solve_arms(bp, spec, site, T, doses, n_eval=7300, take_override=None, p_u_fn=None, extra_doses=None):
     """-> dict(feasible, pU, grid(days), per-arm cumulative arrays) or dict(feasible=False)"""
     p = make_params(bp, *RATES[site]); foi = foi_eq(p)
     cp = C.CohortParams(foi_eq=foi, sigma=p.sigma, mat_mean_duration_days=p.mat_mean_duration, p_symp_age=spec['p_age'], order_mult=list(spec['order_mult']))
@@ -76,7 +76,10 @@ def solve_arms(bp, spec, site, T, doses, n_eval=7300, take_override=None, p_u_fn
     if not feas: return dict(feasible=False, Tmax=Tmax, mat=float(p.mat_mean_duration))
     grid = np.linspace(0, HORIZON * MD, int(HORIZON * 30) + 1)
     out = dict(feasible=True, pU=float(pU), foi=float(foi), mat=float(p.mat_mean_duration), grid=grid, cp=cp)
-    for arm, kw in (('u', {}), ('v', dict(dose_ages_days=doses, coverage=1.0, take=pU, take_M=M_FIX * pU))):
+    ex = sorted(extra_doses or [])   # [(day, per-dose take)] appended after the primary doses, vaccinated arm only
+    vkw = dict(dose_ages_days=list(doses) + [d for d, _ in ex], coverage=1.0, take=pU, take_M=M_FIX * pU)
+    if ex: vkw.update(take_list=[pU] * len(doses) + [t for _, t in ex], take_M_list=[M_FIX * pU] * len(doses) + [M_FIX * t for _, t in ex])
+    for arm, kw in (('u', {}), ('v', vkw)):
         t, Y = simulate_aug(cp, HORIZON, n_eval, **kw); ip = lambda y: np.interp(grid, t, y)
         Smass = sum(_s_blocks(Y, j) for j in range(C.N_ORDERS)); mat = Y[C.IDX_MAT].sum(0) + Y[C.N_COHORT_STATE_NOMV:NB].sum(0)
         out[arm] = dict(odecum=ip(Y[C.IDX_CUM_SYMP]), det=ip(Y[C.IDX_CUM_SYMP]), sym=ip(Y[I_SYM]), all=ip(Y[I_ALL]), sev=ip(Y[I_SEV]), S=ip(Y[I_S]), Sm=ip(Smass),
