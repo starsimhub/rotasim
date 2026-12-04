@@ -42,12 +42,12 @@ At take 0.6 by fit family: `age_binned` Hasso+ITS 0.42 (above target, inside), c
 
 ## Acceptance
 
-Usable for the question asked: how much headroom the booster has above 75% at Malawi under different primary take pins, conditional on the assumed transmission decline. It does not show that a booster alone closes the gap. Limits: the pin and the fits were both tuned to the same ITS anchor, so matching it is expected, not independent; the under-1 check uses the 2022 state of the forecast model (actual rollout series, force of infection at the fitted value), not the exp127 grid cell (steady state, coverage 0.89, 6 mo layout), and the ITS anchor is a preprint; booster take 0.85 and coverage 0.89 are not varied; the vaccine skips maternally immune infants (open issue, matters most at Malawi's maternal durations); late-year VE is not quotable (near-elimination, no importation); VE includes herd effects; ten fits are not independent draws (seeds agree closely within a structure).
+Usable for the question asked: how much headroom the booster has above 75% at Malawi under different primary take pins, conditional on the assumed transmission decline. It does not show that a booster alone closes the gap. Limits: the pin and the fits were both tuned to the same ITS anchor, so matching it is expected, not independent; the under-1 check uses the 2022 state of the forecast model (actual rollout series, force of infection at the fitted value), not the exp127 grid cell (steady state, coverage 0.89, 6 mo layout), and the ITS anchor is a preprint; booster take 0.85 and coverage 0.89 are not varied; maternal-antibody interference is modelled as a reduced take in maternally immune infants (m = 0.43 of the unprotected take, the ROTAHOST top-vs-bottom IgG-quartile seroconversion ratio, exp101; m is fixed, not fitted, and exp164 shows the Malawi ceiling is sensitive to it); late-year VE is not quotable (near-elimination, no importation); VE includes herd effects; ten fits are not independent draws (seeds agree closely within a structure).
 
 ## Next
 
 - Vary booster take and coverage (0.85 / 0.89 are conventions) to see whether they recover headroom lost at lower primary take.
-- Fix the maternal-skip issue (awaits the literature reading) and rerun the Malawi sweep.
+- Test sensitivity to the maternal take factor m (0.43 here; exp164 shows the Malawi ceiling depends on it) and rerun the Malawi sweep.
 - Repeat the take sweep for Bangladesh and India at their own pins to compare headroom across sites.
 - Test the transmission-decline dependence: the same sweep with a slower decline (the exp149 slow and no-decline scenarios) to see how much headroom is left when the decline stalls.
 
