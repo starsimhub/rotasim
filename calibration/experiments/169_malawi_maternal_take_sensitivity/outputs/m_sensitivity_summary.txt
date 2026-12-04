@@ -1,0 +1,60 @@
+Infeasible fits (scenario, design, m, fit, seed): [('fast', 'A', 0.2, 'hasso_its|agebinned', 211), ('fast', 'A', 0.2, 'hasso_its|agebinned', 212), ('fast', 'A', 0.2, 'infnum+age r2=0.75', 41), ('fast', 'A', 0.2, 'infnum+age r2=0.75', 42), ('fast', 'A', 0.2, 'infnum+age r2=0.75', 43), ('fast', 'A', 0.2, 'infnum+age r2=1.0', 41), ('fast', 'A', 0.2, 'infnum+age r2=1.0', 42), ('fast', 'A', 0.2, 'infnum+age r2=1.0', 43), ('none', 'A', 0.2, 'hasso_its|agebinned', 211), ('none', 'A', 0.2, 'hasso_its|agebinned', 212), ('none', 'A', 0.2, 'infnum+age r2=0.75', 41), ('none', 'A', 0.2, 'infnum+age r2=0.75', 42), ('none', 'A', 0.2, 'infnum+age r2=0.75', 43), ('none', 'A', 0.2, 'infnum+age r2=1.0', 41), ('none', 'A', 0.2, 'infnum+age r2=1.0', 42), ('none', 'A', 0.2, 'infnum+age r2=1.0', 43), ('slow', 'A', 0.2, 'hasso_its|agebinned', 211), ('slow', 'A', 0.2, 'hasso_its|agebinned', 212), ('slow', 'A', 0.2, 'infnum+age r2=0.75', 41), ('slow', 'A', 0.2, 'infnum+age r2=0.75', 42), ('slow', 'A', 0.2, 'infnum+age r2=0.75', 43), ('slow', 'A', 0.2, 'infnum+age r2=1.0', 41), ('slow', 'A', 0.2, 'infnum+age r2=1.0', 42), ('slow', 'A', 0.2, 'infnum+age r2=1.0', 43)]
+
+===== booster 2035: <2 y symptomatic VE with booster at course take 0.6, median [min-max] over fits that were feasible; fits >= 75%
+  fast  design A m 0.20 | 2036: P 31% -> B 62% [61-63] (0/2) | 2045: P 39% -> B 77% [76-79] (2/2) | ever >= 75%: 2/2, median first year 2044, infeasible 8
+  fast  design A m 0.43 | 2036: P 44% -> B 72% [61-85] (2/10) | 2045: P 56% -> B 90% [77-97] (10/10) | ever >= 75%: 10/10, median first year 2038
+  fast  design A m 0.70 | 2036: P 42% -> B 71% [62-85] (2/10) | 2045: P 52% -> B 89% [78-97] (10/10) | ever >= 75%: 10/10, median first year 2038
+  fast  design A m 1.00 | 2036: P 41% -> B 72% [62-86] (2/10) | 2045: P 51% -> B 90% [79-97] (10/10) | ever >= 75%: 10/10, median first year 2038
+  fast  design B m 0.20 | 2036: P 29% -> B 60% [54-68] (0/10) | 2045: P 38% -> B 76% [67-87] (5/10) | ever >= 75%: 10/10, median first year 2045
+  fast  design B m 0.70 | 2036: P 61% -> B 84% [69-98] (8/10) | 2045: P 75% -> B 99% [88-100] (10/10) | ever >= 75%: 10/10, median first year 2035
+  fast  design B m 1.00 | 2036: P 79% -> B 98% [77-100] (10/10) | 2045: P 93% -> B 100% [97-100] (10/10) | ever >= 75%: 10/10, median first year 2035
+
+  slow  design A m 0.20 | 2036: P 28% -> B 52% [52-53] (0/2) | 2045: P 30% -> B 59% [58-60] (0/2) | ever >= 75%: 0/2, median first year never, infeasible 8
+  slow  design A m 0.43 | 2036: P 41% -> B 67% [51-75] (0/10) | 2045: P 47% -> B 76% [58-79] (8/10) | ever >= 75%: 8/10, median first year 2043
+  slow  design A m 0.70 | 2036: P 40% -> B 67% [52-74] (0/10) | 2045: P 44% -> B 76% [58-79] (5/10) | ever >= 75%: 8/10, median first year 2043
+  slow  design A m 1.00 | 2036: P 39% -> B 68% [52-75] (0/10) | 2045: P 43% -> B 76% [59-79] (5/10) | ever >= 75%: 8/10, median first year 2043
+  slow  design B m 0.20 | 2036: P 27% -> B 54% [46-63] (0/10) | 2045: P 31% -> B 63% [51-67] (0/10) | ever >= 75%: 0/10, median first year never
+  slow  design B m 0.70 | 2036: P 58% -> B 80% [59-82] (8/10) | 2045: P 64% -> B 89% [66-91] (8/10) | ever >= 75%: 8/10, median first year 2035
+  slow  design B m 1.00 | 2036: P 75% -> B 91% [69-97] (8/10) | 2045: P 82% -> B 98% [76-99] (10/10) | ever >= 75%: 10/10, median first year 2035
+
+  none  design A m 0.20 | 2036: P 25% -> B 44% [43-44] (0/2) | 2045: P 25% -> B 44% [43-44] (0/2) | ever >= 75%: 0/2, median first year never, infeasible 8
+  none  design A m 0.43 | 2036: P 37% -> B 54% [42-63] (0/10) | 2045: P 37% -> B 53% [42-64] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design A m 0.70 | 2036: P 36% -> B 54% [42-63] (0/10) | 2045: P 36% -> B 54% [42-64] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design A m 1.00 | 2036: P 36% -> B 55% [42-64] (0/10) | 2045: P 36% -> B 55% [42-64] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design B m 0.20 | 2036: P 23% -> B 41% [38-52] (0/10) | 2045: P 23% -> B 41% [38-52] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design B m 0.70 | 2036: P 53% -> B 67% [48-78] (2/10) | 2045: P 53% -> B 67% [48-77] (2/10) | ever >= 75%: 2/10, median first year 2035
+  none  design B m 1.00 | 2036: P 70% -> B 81% [57-87] (8/10) | 2045: P 70% -> B 81% [57-89] (8/10) | ever >= 75%: 8/10, median first year 2035
+
+===== booster 2040: <2 y symptomatic VE with booster at course take 0.6, median [min-max] over fits that were feasible; fits >= 75%
+  fast  design A m 0.20 | 2041: P 35% -> B 66% [65-67] (0/2) | 2050: P 48% -> B 93% [92-94] (2/2) | ever >= 75%: 2/2, median first year 2044, infeasible 8
+  fast  design A m 0.43 | 2041: P 49% -> B 80% [65-96] (8/10) | 2050: P 73% -> B 100% [93-100] (10/10) | ever >= 75%: 10/10, median first year 2041
+  fast  design A m 0.70 | 2041: P 47% -> B 79% [66-96] (8/10) | 2050: P 69% -> B 100% [94-100] (10/10) | ever >= 75%: 10/10, median first year 2041
+  fast  design A m 1.00 | 2041: P 46% -> B 80% [67-97] (8/10) | 2050: P 67% -> B 100% [95-100] (10/10) | ever >= 75%: 10/10, median first year 2041
+  fast  design B m 0.20 | 2041: P 33% -> B 64% [58-84] (2/10) | 2050: P 53% -> B 95% [82-97] (10/10) | ever >= 75%: 10/10, median first year 2045
+  fast  design B m 0.70 | 2041: P 67% -> B 96% [79-99] (10/10) | 2050: P 93% -> B 100% [99-100] (10/10) | ever >= 75%: 10/10, median first year 2040
+  fast  design B m 1.00 | 2041: P 85% -> B 100% [93-100] (10/10) | 2050: P 100% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2040
+
+  slow  design A m 0.20 | 2041: P 29% -> B 56% [55-57] (0/2) | 2050: P 32% -> B 62% [61-64] (0/2) | ever >= 75%: 0/2, median first year never, infeasible 8
+  slow  design A m 0.43 | 2041: P 44% -> B 71% [55-74] (0/10) | 2050: P 51% -> B 82% [61-85] (8/10) | ever >= 75%: 8/10, median first year 2043
+  slow  design A m 0.70 | 2041: P 42% -> B 71% [56-74] (0/10) | 2050: P 48% -> B 81% [62-85] (8/10) | ever >= 75%: 8/10, median first year 2043
+  slow  design A m 1.00 | 2041: P 41% -> B 71% [56-74] (0/10) | 2050: P 47% -> B 82% [63-85] (8/10) | ever >= 75%: 8/10, median first year 2043
+  slow  design B m 0.20 | 2041: P 29% -> B 59% [49-66] (0/10) | 2050: P 35% -> B 69% [54-72] (0/10) | ever >= 75%: 0/10, median first year never
+  slow  design B m 0.70 | 2041: P 61% -> B 83% [64-87] (8/10) | 2050: P 68% -> B 94% [71-96] (8/10) | ever >= 75%: 8/10, median first year 2040
+  slow  design B m 1.00 | 2041: P 78% -> B 98% [73-99] (9/10) | 2050: P 86% -> B 100% [81-100] (10/10) | ever >= 75%: 10/10, median first year 2040
+
+  none  design A m 0.20 | 2041: P 25% -> B 44% [43-44] (0/2) | 2050: P 25% -> B 44% [43-44] (0/2) | ever >= 75%: 0/2, median first year never, infeasible 8
+  none  design A m 0.43 | 2041: P 37% -> B 54% [42-63] (0/10) | 2050: P 37% -> B 53% [42-64] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design A m 0.70 | 2041: P 36% -> B 54% [42-63] (0/10) | 2050: P 36% -> B 54% [42-64] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design A m 1.00 | 2041: P 36% -> B 55% [42-64] (0/10) | 2050: P 36% -> B 55% [42-64] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design B m 0.20 | 2041: P 23% -> B 41% [38-52] (0/10) | 2050: P 23% -> B 41% [38-52] (0/10) | ever >= 75%: 0/10, median first year never
+  none  design B m 0.70 | 2041: P 53% -> B 67% [48-78] (2/10) | 2050: P 53% -> B 67% [48-77] (2/10) | ever >= 75%: 2/10, median first year 2040
+  none  design B m 1.00 | 2041: P 70% -> B 81% [57-87] (8/10) | 2050: P 70% -> B 81% [57-89] (8/10) | ever >= 75%: 8/10, median first year 2040
+
+===== under-1 VE in 2022 (fast trajectory) against ITS 0.37 (0.25-0.47), by design and m; fits not refit at each m
+  design A m 0.20: median 0.239 range 0.234-0.245; inside CI 0/2; |median-0.37| 0.131; infeasible 8
+  design A m 0.43: median 0.350 range 0.208-0.423; inside CI 8/10; |median-0.37| 0.020
+  design A m 0.70: median 0.338 range 0.193-0.412; inside CI 8/10; |median-0.37| 0.032
+  design A m 1.00: median 0.332 range 0.185-0.406; inside CI 8/10; |median-0.37| 0.038
+  design B m 0.20: median 0.226 range 0.178-0.294; inside CI 2/10; |median-0.37| 0.144
+  design B m 0.70: median 0.494 range 0.261-0.576; inside CI 2/10; |median-0.37| 0.124
+  design B m 1.00: median 0.655 range 0.345-0.738; inside CI 2/10; |median-0.37| 0.285

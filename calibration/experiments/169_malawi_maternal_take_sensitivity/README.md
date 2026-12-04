@@ -1,0 +1,14 @@
+# Exp 169 — Malawi booster headroom: sensitivity to the maternal take factor m
+
+**Date:** 2026-12-04 (written before any run).
+
+**Question.** Maternal-antibody interference with the vaccine is modelled (exp101) as a reduced take in maternally immune infants, p_M = m * p_U, with m = 0.43 fixed (ROTAHOST top-vs-bottom IgG-quartile seroconversion ratio; a proxy for take, not protection). [Exp164](../164_foi_sweep_take1_ve/SUMMARY.md) showed the Malawi steady-state VE ceiling depends on m when per-dose take is held at 1 (0.52 -> 0.97 age_binned, 0.41 -> 0.81 infnum). How much do the booster headroom results of [exp167](../167_malawi_booster_take_headroom/SUMMARY.md) and [exp168](../168_malawi_booster_headroom_slow_decline/SUMMARY.md) depend on m when the primary course take is held at the 0.6 pin?
+
+**Design.** Exp167's machinery (Malawi, the same 10 fits, actual ROTAC rollout series, booster take 0.85 and coverage 0.89 = MCV1, booster 2035 or 2040, 2022-2050), course take 0.6, under three burden trajectories: fast (-4.29%/yr, mode B, k from exp139), slow (-1.45%/yr, mode B, k from exp149) and no decline. The fits are not refit: they were calibrated at m = 0.43, so changing m moves them off the ITS anchor, which is reported. Two ways to change m:
+- **Design A (course take re-pinned):** per-dose p_U is re-solved so the average course take over each fit's own maternal status stays 0.6, for m in {0.2, 0.43, 0.7, 1.0}. Isolates how the pinned take is distributed across maternally immune and non-immune infants (m = 1: p_U = 0.6 for everyone). Course take 0.6 may be unreachable at low m with long maternal durations (reported as infeasible).
+- **Design B (per-dose take fixed):** p_U is held at its m = 0.43 value and only p_M = m * p_U changes, for m in {0.2, 0.7, 1.0}. The average course take then rises (or falls) with m. Isolates the assumed reduced response itself, as exp164 did (exp164 used per-dose take 1; here the m = 0.43 per-dose take for a 0.6 course).
+The booster maternal take is p_Mb = m * 0.85 in both designs (few infants are maternally immune at 9 months).
+
+**Outputs and expectation (stated before running, to be checked).** For each design, m and trajectory: the under-1 VE in 2022 against the ITS anchor (37%, 95% CI 25-47) and the booster VE in the year after introduction and later, fits at or above 75%, first year at or above 75%. Expectation: design A is only mildly sensitive to m (the pin re-solves p_U), design B is strongly sensitive (a larger m raises overall take and lowers the years to 75%), and the fits with long maternal duration (the `age_binned` and Hasso fits) are the most sensitive.
+
+**Caveats.** Fits not refit at each m, so VE away from m = 0.43 is partly an anchor mismatch; Malawi cohort fits follow the slow decline poorly; fitted FOI taken to represent 2022; no importation; VE includes herd effects; booster take and coverage unchanged.
