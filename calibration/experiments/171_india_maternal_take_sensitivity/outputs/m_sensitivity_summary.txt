@@ -1,0 +1,99 @@
+Infeasible fits (scenario, take, design, m, fit, seed): none
+
+===== booster 2035: <2 y symptomatic VE, median [min-max] over feasible fits; P primary only, B with booster
+  take 0.6 fast  design A m 0.20 | 2036: P 50% -> B 87% [51-92] (8/10) | 2045: P 63% -> B 100% [83-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.6 fast  design A m 0.43 | 2036: P 52% -> B 89% [51-93] (8/10) | 2045: P 66% -> B 100% [85-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.6 fast  design A m 0.70 | 2036: P 56% -> B 91% [52-94] (8/10) | 2045: P 69% -> B 100% [86-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.6 fast  design A m 1.00 | 2036: P 59% -> B 92% [52-95] (9/10) | 2045: P 74% -> B 100% [88-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.6 fast  design B m 0.20 | 2036: P 49% -> B 86% [51-92] (8/10) | 2045: P 62% -> B 100% [82-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.6 fast  design B m 0.70 | 2036: P 57% -> B 91% [52-96] (9/10) | 2045: P 72% -> B 100% [87-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.6 fast  design B m 1.00 | 2036: P 61% -> B 93% [53-99] (9/10) | 2045: P 77% -> B 100% [89-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+
+  take 0.6 slow  design A m 0.20 | 2036: P 40% -> B 77% [54-84] (6/10) | 2045: P 40% -> B 75% [55-79] (4/10) | ever >= 75%: 8/10, median first year 2036.0
+  take 0.6 slow  design A m 0.43 | 2036: P 42% -> B 79% [54-86] (6/10) | 2045: P 42% -> B 77% [55-80] (8/10) | ever >= 75%: 8/10, median first year 2036.0
+  take 0.6 slow  design A m 0.70 | 2036: P 44% -> B 81% [54-87] (6/10) | 2045: P 45% -> B 78% [55-83] (8/10) | ever >= 75%: 8/10, median first year 2036.0
+  take 0.6 slow  design A m 1.00 | 2036: P 45% -> B 83% [54-89] (6/10) | 2045: P 47% -> B 81% [56-85] (8/10) | ever >= 75%: 8/10, median first year 2036.0
+  take 0.6 slow  design B m 0.20 | 2036: P 38% -> B 77% [54-84] (6/10) | 2045: P 38% -> B 74% [55-79] (3/10) | ever >= 75%: 6/10, median first year 2036.0
+  take 0.6 slow  design B m 0.70 | 2036: P 45% -> B 81% [54-88] (8/10) | 2045: P 45% -> B 81% [56-83] (8/10) | ever >= 75%: 8/10, median first year 2036.0
+  take 0.6 slow  design B m 1.00 | 2036: P 48% -> B 84% [55-89] (8/10) | 2045: P 49% -> B 83% [57-89] (8/10) | ever >= 75%: 8/10, median first year 2036.0
+
+  take 0.6 none  design A m 0.20 | 2036: P 37% -> B 73% [53-80] (3/10) | 2045: P 37% -> B 70% [53-75] (1/10) | ever >= 75%: 3/10, median first year 2036.0
+  take 0.6 none  design A m 0.43 | 2036: P 39% -> B 75% [53-82] (6/10) | 2045: P 39% -> B 72% [54-77] (2/10) | ever >= 75%: 6/10, median first year 2036.0
+  take 0.6 none  design A m 0.70 | 2036: P 40% -> B 77% [53-84] (6/10) | 2045: P 40% -> B 73% [54-79] (3/10) | ever >= 75%: 6/10, median first year 2036.0
+  take 0.6 none  design A m 1.00 | 2036: P 43% -> B 80% [53-86] (6/10) | 2045: P 42% -> B 75% [54-81] (5/10) | ever >= 75%: 6/10, median first year 2036.0
+  take 0.6 none  design B m 0.20 | 2036: P 36% -> B 73% [52-80] (3/10) | 2045: P 35% -> B 70% [52-75] (1/10) | ever >= 75%: 3/10, median first year 2036.0
+  take 0.6 none  design B m 0.70 | 2036: P 43% -> B 78% [53-84] (6/10) | 2045: P 42% -> B 74% [54-80] (3/10) | ever >= 75%: 6/10, median first year 2036.0
+  take 0.6 none  design B m 1.00 | 2036: P 46% -> B 80% [54-86] (8/10) | 2045: P 46% -> B 77% [54-82] (7/10) | ever >= 75%: 8/10, median first year 2036.0
+
+  take 0.5 fast  design A m 0.20 | 2036: P 39% -> B 80% [48-89] (8/10) | 2045: P 49% -> B 98% [78-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.5 fast  design A m 0.43 | 2036: P 41% -> B 82% [48-90] (8/10) | 2045: P 52% -> B 99% [79-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.5 fast  design A m 0.70 | 2036: P 44% -> B 84% [48-91] (8/10) | 2045: P 55% -> B 100% [81-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.5 fast  design A m 1.00 | 2036: P 47% -> B 85% [49-92] (8/10) | 2045: P 59% -> B 100% [83-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.5 fast  design B m 0.20 | 2036: P 39% -> B 80% [48-88] (6/10) | 2045: P 49% -> B 97% [77-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.5 fast  design B m 0.70 | 2036: P 45% -> B 86% [49-91] (8/10) | 2045: P 58% -> B 100% [82-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+  take 0.5 fast  design B m 1.00 | 2036: P 49% -> B 88% [50-95] (8/10) | 2045: P 62% -> B 100% [84-100] (10/10) | ever >= 75%: 10/10, median first year 2036.0
+
+  take 0.5 slow  design A m 0.20 | 2036: P 31% -> B 70% [51-78] (1/10) | 2045: P 32% -> B 69% [53-75] (1/10) | ever >= 75%: 1/10, median first year 2036.0
+  take 0.5 slow  design A m 0.43 | 2036: P 33% -> B 72% [51-80] (3/10) | 2045: P 33% -> B 70% [53-76] (1/10) | ever >= 75%: 3/10, median first year 2036.0
+  take 0.5 slow  design A m 0.70 | 2036: P 35% -> B 74% [51-82] (3/10) | 2045: P 35% -> B 72% [53-77] (2/10) | ever >= 75%: 3/10, median first year 2036.0
+  take 0.5 slow  design A m 1.00 | 2036: P 36% -> B 76% [51-83] (6/10) | 2045: P 37% -> B 73% [53-78] (3/10) | ever >= 75%: 6/10, median first year 2036.0
+  take 0.5 slow  design B m 0.20 | 2036: P 30% -> B 70% [51-78] (1/10) | 2045: P 30% -> B 69% [53-75] (1/10) | ever >= 75%: 1/10, median first year 2036.0
+  take 0.5 slow  design B m 0.70 | 2036: P 36% -> B 74% [51-82] (3/10) | 2045: P 36% -> B 74% [53-77] (5/10) | ever >= 75%: 5/10, median first year 2036.0
+  take 0.5 slow  design B m 1.00 | 2036: P 38% -> B 76% [51-84] (7/10) | 2045: P 38% -> B 76% [54-82] (5/10) | ever >= 75%: 8/10, median first year 2036.0
+
+  take 0.5 none  design A m 0.20 | 2036: P 29% -> B 66% [50-73] (0/10) | 2045: P 29% -> B 64% [50-70] (0/10) | ever >= 75%: 0/10, median first year never
+  take 0.5 none  design A m 0.43 | 2036: P 31% -> B 68% [50-75] (0/10) | 2045: P 30% -> B 65% [50-71] (0/10) | ever >= 75%: 0/10, median first year never
+  take 0.5 none  design A m 0.70 | 2036: P 32% -> B 70% [50-77] (1/10) | 2045: P 32% -> B 67% [51-73] (0/10) | ever >= 75%: 1/10, median first year 2036.0
+  take 0.5 none  design A m 1.00 | 2036: P 34% -> B 72% [50-79] (2/10) | 2045: P 33% -> B 69% [50-74] (0/10) | ever >= 75%: 2/10, median first year 2036.0
+  take 0.5 none  design B m 0.20 | 2036: P 28% -> B 66% [49-73] (0/10) | 2045: P 28% -> B 64% [49-70] (0/10) | ever >= 75%: 0/10, median first year never
+  take 0.5 none  design B m 0.70 | 2036: P 34% -> B 70% [50-77] (1/10) | 2045: P 34% -> B 67% [51-73] (0/10) | ever >= 75%: 1/10, median first year 2036.0
+  take 0.5 none  design B m 1.00 | 2036: P 37% -> B 73% [50-79] (3/10) | 2045: P 36% -> B 72% [51-75] (0/10) | ever >= 75%: 3/10, median first year 2036.0
+
+===== booster 2040: <2 y symptomatic VE, median [min-max] over feasible fits; P primary only, B with booster
+  take 0.6 fast  design A m 0.20 | 2041: P 55% -> B 90% [51-93] (9/10) | 2050: P 83% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.6 fast  design A m 0.43 | 2041: P 58% -> B 91% [52-95] (9/10) | 2050: P 84% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.6 fast  design A m 0.70 | 2041: P 62% -> B 92% [53-95] (9/10) | 2050: P 86% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.6 fast  design A m 1.00 | 2041: P 65% -> B 94% [55-96] (9/10) | 2050: P 90% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2040.5
+  take 0.6 fast  design B m 0.20 | 2041: P 55% -> B 88% [50-93] (9/10) | 2050: P 78% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.6 fast  design B m 0.70 | 2041: P 64% -> B 93% [54-98] (9/10) | 2050: P 90% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.6 fast  design B m 1.00 | 2041: P 68% -> B 95% [56-99] (9/10) | 2050: P 94% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2040.5
+
+  take 0.6 slow  design A m 0.20 | 2041: P 40% -> B 77% [54-85] (6/10) | 2050: P 40% -> B 76% [55-79] (7/10) | ever >= 75%: 8/10, median first year 2041.0
+  take 0.6 slow  design A m 0.43 | 2041: P 42% -> B 79% [53-86] (6/10) | 2050: P 43% -> B 78% [55-82] (8/10) | ever >= 75%: 8/10, median first year 2041.0
+  take 0.6 slow  design A m 0.70 | 2041: P 44% -> B 81% [53-88] (6/10) | 2050: P 45% -> B 80% [55-84] (8/10) | ever >= 75%: 8/10, median first year 2041.0
+  take 0.6 slow  design A m 1.00 | 2041: P 46% -> B 83% [54-89] (6/10) | 2050: P 47% -> B 82% [56-87] (8/10) | ever >= 75%: 8/10, median first year 2041.0
+  take 0.6 slow  design B m 0.20 | 2041: P 38% -> B 77% [53-84] (6/10) | 2050: P 38% -> B 75% [54-79] (5/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.6 slow  design B m 0.70 | 2041: P 45% -> B 81% [54-88] (8/10) | 2050: P 46% -> B 81% [56-85] (8/10) | ever >= 75%: 8/10, median first year 2041.0
+  take 0.6 slow  design B m 1.00 | 2041: P 49% -> B 85% [55-90] (8/10) | 2050: P 49% -> B 83% [57-90] (8/10) | ever >= 75%: 8/10, median first year 2041.0
+
+  take 0.6 none  design A m 0.20 | 2041: P 37% -> B 73% [53-80] (3/10) | 2050: P 37% -> B 70% [53-75] (1/10) | ever >= 75%: 3/10, median first year 2041.0
+  take 0.6 none  design A m 0.43 | 2041: P 39% -> B 75% [53-82] (6/10) | 2050: P 39% -> B 72% [54-77] (2/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.6 none  design A m 0.70 | 2041: P 40% -> B 77% [53-84] (6/10) | 2050: P 40% -> B 73% [54-79] (3/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.6 none  design A m 1.00 | 2041: P 42% -> B 79% [53-86] (6/10) | 2050: P 42% -> B 75% [54-81] (5/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.6 none  design B m 0.20 | 2041: P 35% -> B 73% [52-80] (3/10) | 2050: P 35% -> B 70% [52-75] (1/10) | ever >= 75%: 3/10, median first year 2041.0
+  take 0.6 none  design B m 0.70 | 2041: P 43% -> B 78% [53-84] (6/10) | 2050: P 42% -> B 74% [54-80] (3/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.6 none  design B m 1.00 | 2041: P 46% -> B 80% [54-86] (8/10) | 2050: P 46% -> B 77% [54-82] (7/10) | ever >= 75%: 8/10, median first year 2041.0
+
+  take 0.5 fast  design A m 0.20 | 2041: P 44% -> B 84% [47-90] (9/10) | 2050: P 67% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.5 fast  design A m 0.43 | 2041: P 46% -> B 86% [47-91] (9/10) | 2050: P 68% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.5 fast  design A m 0.70 | 2041: P 49% -> B 87% [48-92] (9/10) | 2050: P 71% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.5 fast  design A m 1.00 | 2041: P 52% -> B 89% [50-93] (9/10) | 2050: P 74% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.5 fast  design B m 0.20 | 2041: P 43% -> B 82% [46-89] (9/10) | 2050: P 63% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.5 fast  design B m 0.70 | 2041: P 51% -> B 88% [49-95] (9/10) | 2050: P 75% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+  take 0.5 fast  design B m 1.00 | 2041: P 54% -> B 90% [51-98] (9/10) | 2050: P 80% -> B 100% [100-100] (10/10) | ever >= 75%: 10/10, median first year 2041.0
+
+  take 0.5 slow  design A m 0.20 | 2041: P 31% -> B 71% [51-79] (2/10) | 2050: P 32% -> B 70% [52-75] (0/10) | ever >= 75%: 2/10, median first year 2041.0
+  take 0.5 slow  design A m 0.43 | 2041: P 33% -> B 72% [51-80] (3/10) | 2050: P 33% -> B 71% [52-76] (1/10) | ever >= 75%: 3/10, median first year 2041.0
+  take 0.5 slow  design A m 0.70 | 2041: P 35% -> B 74% [51-82] (3/10) | 2050: P 36% -> B 73% [53-77] (3/10) | ever >= 75%: 3/10, median first year 2041.0
+  take 0.5 slow  design A m 1.00 | 2041: P 36% -> B 76% [51-84] (6/10) | 2050: P 37% -> B 74% [53-78] (3/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.5 slow  design B m 0.20 | 2041: P 30% -> B 70% [51-79] (1/10) | 2050: P 30% -> B 69% [52-75] (0/10) | ever >= 75%: 1/10, median first year 2041.0
+  take 0.5 slow  design B m 0.70 | 2041: P 36% -> B 75% [51-82] (4/10) | 2050: P 36% -> B 74% [53-78] (5/10) | ever >= 75%: 6/10, median first year 2041.0
+  take 0.5 slow  design B m 1.00 | 2041: P 38% -> B 77% [51-84] (8/10) | 2050: P 39% -> B 77% [53-84] (6/10) | ever >= 75%: 8/10, median first year 2041.0
+
+  take 0.5 none  design A m 0.20 | 2041: P 29% -> B 66% [50-73] (0/10) | 2050: P 29% -> B 64% [50-70] (0/10) | ever >= 75%: 0/10, median first year never
+  take 0.5 none  design A m 0.43 | 2041: P 31% -> B 68% [50-75] (0/10) | 2050: P 30% -> B 65% [50-71] (0/10) | ever >= 75%: 0/10, median first year never
+  take 0.5 none  design A m 0.70 | 2041: P 32% -> B 70% [50-77] (1/10) | 2050: P 32% -> B 67% [51-73] (0/10) | ever >= 75%: 1/10, median first year 2041.0
+  take 0.5 none  design A m 1.00 | 2041: P 33% -> B 72% [50-79] (2/10) | 2050: P 33% -> B 69% [50-74] (0/10) | ever >= 75%: 2/10, median first year 2041.0
+  take 0.5 none  design B m 0.20 | 2041: P 28% -> B 66% [49-73] (0/10) | 2050: P 28% -> B 64% [49-70] (0/10) | ever >= 75%: 0/10, median first year never
+  take 0.5 none  design B m 0.70 | 2041: P 34% -> B 70% [50-77] (1/10) | 2050: P 33% -> B 67% [51-73] (0/10) | ever >= 75%: 1/10, median first year 2041.0
+  take 0.5 none  design B m 1.00 | 2041: P 36% -> B 73% [50-79] (3/10) | 2050: P 36% -> B 71% [51-75] (0/10) | ever >= 75%: 3/10, median first year 2041.0
