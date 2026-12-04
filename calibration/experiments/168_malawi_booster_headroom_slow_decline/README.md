@@ -1,0 +1,13 @@
+# Exp 168 — Malawi booster headroom against the 75% VE goal when the burden decline is slow or absent
+
+**Date:** 2026-12-04 (written before any run).
+
+**Question.** [Exp167](../167_malawi_booster_take_headroom/SUMMARY.md) found that, at the 0.6 primary-take pin, a 2035 booster reaches 75% under-2 VE only about 3-4 years after introduction and that most of the rise in VE comes from the assumed transmission decline (-4.29%/yr, the IRV AFRO core rate), not from the booster. [Exp149](../149_booster_forecast_slow_and_no_decline/SUMMARY.md) ran slow (-1.45%/yr) and no decline at take 0.7 for all sites: Malawi booster VE in 2045 (2035 booster, cohort fits) was 84% under slow decline and 60% with no decline, against 96% under the fast decline. If the decline is slow or stalls, does a booster reach 75% at Malawi at the 0.6 pin, and how much primary take is needed?
+
+**Design.** Exp149's machinery restricted to Malawi (`run.py` adapted from exp167's runner): the 10 Malawi fits of exp139/140/149, rollout by the IRV ROTAC series, FOI held at the fitted value until 2022, blind 9-month booster (take 0.85, coverage = MCV1 0.89) from 2035 or 2040, 2022-2050. Two burden trajectories: **slow** (mode B, per-fit exponential decay constants k reused from exp149's `raw_slow.jsonl`; target -1.45%/yr in unvaccinated <2 y symptomatic incidence) and **none** (base_beta constant). Primary course take swept 0.7, 0.6, 0.5, 0.4 (as exp167). The fast scenario for comparison is exp167's output (same fits, same takes), not rerun.
+
+**Outputs.** For each scenario and take: <2 y symptomatic VE (1 - incidence ratio to the unvaccinated run; under no decline there is no 5% masking issue) for primary only and with booster in the year after introduction and 5 and 10 years later, the number of fits at or above 75%, the first year at or above 75%, and the highest VE any fit reaches. Medians and min-max over the 10 fits, cohort/surveillance and Hasso families separately.
+
+**Expectation (stated before running, to be checked).** No decline: 75% is not reached at any take, because exp149 gives about 60% in 2045 at take 0.7 and lower takes are lower. Slow decline: reached late (around 2040-2045) at take 0.7 and later or never at 0.6 and below. If either is wrong, say so in the SUMMARY.
+
+**Caveats carried over.** Fitted FOI taken to represent 2022, no decline before 2022, constant demography, no importation, VE includes herd effects, the vaccine skips maternally immune infants (open issue), booster take and coverage not varied, Malawi mode B follows the assumed slow decline poorly in the cohort fits (exp149 observation 5: unvaccinated incidence stays near 1.0 until about 2030 and falls to 0.56 by 2050 against the assumed 0.66).
