@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 3.0.0 (2026-10-30)
+## Version 3.0.0 (2026-12-10)
 
 Rotasim now runs on Starsim 4, and includes the model developed for calibration to the MAL-ED study and to surveillance data.
 
