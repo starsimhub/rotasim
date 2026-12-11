@@ -1,0 +1,57 @@
+--- malawi, fast decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (exp127 ITS)    seed 211: 2036 29% -> 62% | 2045 37% -> 79% | first >= 75%: 2044
+  replaced fit (exp127 ITS)    seed 212: 2036 27% -> 61% | 2045 34% -> 77% | first >= 75%: 2045
+  refit wide                   seed 1721: 2036 33% -> 64% | 2045 45% -> 84% | first >= 75%: 2042
+  refit tight                  seed 1721: 2036 44% -> 70% | 2045 52% -> 85% | first >= 75%: 2039
+
+--- malawi, slow decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (exp127 ITS)    seed 211: 2036 26% -> 52% | 2045 28% -> 59% | first >= 75%: never
+  replaced fit (exp127 ITS)    seed 212: 2036 25% -> 51% | 2045 26% -> 58% | first >= 75%: never
+  refit wide                   seed 1721: 2036 28% -> 56% | 2045 31% -> 63% | first >= 75%: never
+  refit tight                  seed 1721: 2036 40% -> 64% | 2045 43% -> 69% | first >= 75%: never
+
+--- malawi, none decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (exp127 ITS)    seed 212: 2036 23% -> 42% | 2045 23% -> 42% | first >= 75%: never
+  replaced fit (exp127 ITS)    seed 211: 2036 24% -> 43% | 2045 24% -> 43% | first >= 75%: never
+  refit wide                   seed 1721: 2036 26% -> 46% | 2045 26% -> 46% | first >= 75%: never
+  refit tight                  seed 1721: 2036 36% -> 53% | 2045 36% -> 53% | first >= 75%: never
+
+--- india, fast decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (shape-only)    seed 111: 2036 21% -> 51% | 2045 42% -> 85% | first >= 75%: 2045
+  replaced fit (shape-only)    seed 112: 2036 27% -> 71% | 2045 32% -> 94% | first >= 75%: 2039
+  refit wide                   seed 1721: 2036 40% -> 74% | 2045 63% -> 100% | first >= 75%: 2037
+  refit tight                  seed 1721: 2036 43% -> 76% | 2045 69% -> 100% | first >= 75%: 2036
+
+--- india, slow decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (shape-only)    seed 111: 2036 26% -> 54% | 2045 23% -> 55% | first >= 75%: never
+  replaced fit (shape-only)    seed 112: 2036 24% -> 58% | 2045 24% -> 60% | first >= 75%: never
+  refit wide                   seed 1721: 2036 27% -> 55% | 2045 29% -> 60% | first >= 75%: never
+  refit tight                  seed 1721: 2036 28% -> 54% | 2045 31% -> 59% | first >= 75%: never
+
+--- india, none decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (shape-only)    seed 111: 2036 29% -> 53% | 2045 29% -> 54% | first >= 75%: never
+  replaced fit (shape-only)    seed 112: 2036 24% -> 54% | 2045 24% -> 54% | first >= 75%: never
+  refit wide                   seed 1721: 2036 23% -> 48% | 2045 23% -> 48% | first >= 75%: never
+  refit tight                  seed 1721: 2036 23% -> 46% | 2045 23% -> 46% | first >= 75%: never
+
+--- bangladesh, fast decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (shape-only)    seed 111: 2036 21% -> 60% | 2045 25% -> 89% | first >= 75%: 2042
+  refit wide                   seed 1721: 2036 26% -> 67% | 2045 37% -> 96% | first >= 75%: 2039
+  refit tight                  seed 1721: 2036 60% -> 83% | 2045 84% -> 100% | first >= 75%: 2035
+
+--- bangladesh, slow decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (shape-only)    seed 111: 2036 19% -> 52% | 2045 20% -> 56% | first >= 75%: never
+  refit wide                   seed 1721: 2036 21% -> 56% | 2045 23% -> 61% | first >= 75%: never
+  refit tight                  seed 1721: 2036 52% -> 70% | 2045 60% -> 82% | first >= 75%: 2041
+
+--- bangladesh, none decline, course take 0.6, booster 2035: per fit [primary-only -> booster] in 2036 and 2045; first year at or above 75%
+  replaced fit (shape-only)    seed 111: 2036 18% -> 46% | 2045 19% -> 47% | first >= 75%: never
+  replaced fit (shape-only)    seed 112: 2036 59% -> 78% | 2045 61% -> 81% | first >= 75%: 2035
+  refit wide                   seed 1721: 2036 20% -> 50% | 2045 21% -> 51% | first >= 75%: never
+  refit tight                  seed 1721: 2036 44% -> 57% | 2045 46% -> 59% | first >= 75%: never
+
+--- Malawi under-1 VE in 2022 (fast trajectory), ITS 0.37 (0.25-0.47)
+  replaced fit (exp127 ITS)    seed 211: 0.215
+  replaced fit (exp127 ITS)    seed 212: 0.208
+  refit wide                   seed 1721: 0.238
+  refit tight                  seed 1721: 0.351
