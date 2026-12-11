@@ -1,0 +1,19 @@
+Fit comparison (cap 10 = exp172, cap 30 = exp174). nh = case-age log-lik. Anchors: Malawi (ITS, Madhi); India (TN VE, -); Bangladesh (PROVIDE Y1, Y2)
+  malawi wide: nh -1451.33 -> -1451.28 (+0.06); joint -1454.69 -> -1454.40 (+0.29); anchors (0.230, 0.580) -> (0.234, 0.572); base_beta 10.0 -> 14.9; maternal 75 -> 79 d; p_U 0.611 -> 0.631
+  india wide: nh -1678.93 -> -1678.58 (+0.35); joint -1680.84 -> -1679.64 (+1.20); anchors (0.425, nan) -> (0.408, nan); base_beta 10.0 -> 21.6; maternal 103 -> 107 d; p_U 0.733 -> 0.745
+  india tight: nh -1682.99 -> -1680.74 (+2.25); joint -1683.63 -> -1681.00 (+2.63); anchors (0.369, nan) -> (0.364, nan); base_beta 10.0 -> 28.3; maternal 123 -> 122 d; p_U 0.782 -> 0.780
+  bangladesh tight: nh -11321.27 -> -11314.28 (+6.99); joint -11327.53 -> -11321.35 (+6.18); anchors (0.489, 0.426) -> (0.477, 0.432); base_beta 10.0 -> 30.0; maternal 296 -> 303 d; p_U 0.834 -> 0.836
+
+Booster 2035, course take 0.6, under-2 VE: exp173 fit (cap 10) -> exp174 fit (cap 30); first year at or above 75%
+  malawi     wide  fast: 2036 64% -> 65% (+0.4) | 2045 84% -> 84% (+0.2) | first >=75%: 2042 -> 2041
+  malawi     wide  slow: 2036 56% -> 57% (+0.5) | 2045 63% -> 64% (+0.8) | first >=75%: never -> never
+  malawi     wide  none: 2036 46% -> 46% (+0.1) | 2045 46% -> 46% (+0.2) | first >=75%: never -> never
+  india      wide  fast: 2036 74% -> 72% (-1.8) | 2045 100% -> 99% (-0.7) | first >=75%: 2037 -> 2037
+  india      wide  slow: 2036 55% -> 55% (-0.2) | 2045 60% -> 60% (+0.2) | first >=75%: never -> never
+  india      wide  none: 2036 48% -> 47% (-0.5) | 2045 48% -> 48% (-0.4) | first >=75%: never -> never
+  india      tight fast: 2036 76% -> 69% (-6.2) | 2045 100% -> 95% (-4.6) | first >=75%: 2036 -> 2038
+  india      tight slow: 2036 54% -> 54% (-0.4) | 2045 59% -> 59% (-0.1) | first >=75%: never -> never
+  india      tight none: 2036 46% -> 46% (-0.2) | 2045 46% -> 46% (-0.1) | first >=75%: never -> never
+  bangladesh tight fast: 2036 83% -> 69% (-13.5) | 2045 100% -> 87% (-13.4) | first >=75%: 2035 -> 2040
+  bangladesh tight slow: 2036 70% -> 67% (-2.9) | 2045 82% -> 81% (-0.4) | first >=75%: 2041 -> 2042
+  bangladesh tight none: 2036 57% -> 55% (-2.0) | 2045 59% -> 57% (-2.0) | first >=75%: never -> never
