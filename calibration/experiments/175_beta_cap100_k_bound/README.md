@@ -1,0 +1,11 @@
+# Exp 175 — `base_beta` cap at 100 and a wider decay-constant bound for the fast-decline forecast
+
+**Date:** 2026-12-11 (written before any run).
+
+**Question.** [Exp174](../174_hasso_infnum_beta_cap30/SUMMARY.md) raised the `base_beta` cap from 10 to 30. Bangladesh tight ended exactly at 30 and India tight at 28.3, so they may still be bound. Also, the mode-B decay constant `k` of the fast-decline forecast (searched on 0 to 0.12) ended on its bound for Bangladesh tight (exp173 and exp174) and for India wide and tight (exp174), so those fast-decline forecasts do not follow the assumed -7.66%/yr unvaccinated path. (A) Do the two tight fits keep gaining likelihood with the cap at 100? (B) With `k` searched on 0 to 0.5, what do the fast-decline forecasts for the exp172 and exp174 fits (and for the cap 100 fits) say, and does the exp173 Bangladesh-tight result (75% by 2036) survive once the unvaccinated incidence actually follows the decline?
+
+**Design.** (A) `run.py`: India tight and Bangladesh tight, cap 100, seed 1751, warm start from the exp174 fits, everything else as exp174 (popsize 25, 150 generations, take fixed 0.6, sigma/3), zebra, 60 workers each. (B) `run_forecast.py`: exp173 forecast code, fast decline only, course take 0.6, booster 2035 and 2040, `k` bound 0.5 (env `KMAX`), for the 10 fits from exp172 (six) and exp174 (four), then for the two cap 100 fits. The tracking error of `k` (`kfit` records) is checked against exp173's.
+
+**Expectation (stated before running).** (A) India tight gains under 1 log-lik (it was 1.7 below the bound) and Bangladesh tight gains another 1 to 5, with `base_beta` between 30 and 100 for Bangladesh tight; anchors move by under 0.03. (B) `k` finds an interior value (under 0.5) for all fits with a tracking error comparable to the Malawi fit (sse under 3); fast-decline 2036 booster VE for the capped fits moves back toward the cap 10 values (India tight about 74% to 76%, Bangladesh tight about 78 to 85%), so the exp174 drops are mostly the `k` bound. Wrong if the cap 30 fast drops (69%, 69%) remain after `k` is free.
+
+**Caveats.** Point fits, one seed; a very high `base_beta` may make the ODE solver slow; the `k` fit is a one-parameter least-squares on log incidence over all years, not a per-year match.

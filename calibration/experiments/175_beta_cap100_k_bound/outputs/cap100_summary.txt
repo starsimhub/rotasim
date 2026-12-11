@@ -1,0 +1,16 @@
+Fits: exp174 (cap 30) -> exp175 (cap 100), tight variants
+  india: nh -1680.74 -> -1680.74 (-0.00); VE1 0.364 -> 0.364; VE2 nan -> nan; base_beta 28.3 -> 28.3; maternal 122 -> 122 d; wall 1735 s
+  bangladesh: nh -11314.28 -> -11310.91 (+3.36); VE1 0.477 -> 0.483; VE2 0.432 -> 0.444; base_beta 30.0 -> 90.8; maternal 303 -> 310 d; wall 1913 s
+
+Fast decline, booster 2035, course take 0.6: 2036 / 2045 VE and first year at or above 75% with k <= 0.12 (exp173/174) and k <= 0.5 (here); k and its squared error
+  bangladesh tight c10 : k<=0.12 83% / 100% first 2035 | k<=0.5 87% / 100% first 2035; k 0.131 sse 7.64
+  bangladesh tight c100: k<=0.12 - | k<=0.5 74% / 100% first 2037; k 0.199 sse 15.91
+  bangladesh tight c30 : k<=0.12 69% / 87% first 2040 | k<=0.5 80% / 100% first 2036; k 0.164 sse 11.74
+  bangladesh wide  c10 : k<=0.12 67% / 96% first 2039 | k<=0.5 67% / 96% first 2039; k 0.091 sse 2.78
+  india      tight c10 : k<=0.12 76% / 100% first 2036 | k<=0.5 76% / 100% first 2036; k 0.114 sse 1.65
+  india      tight c30 : k<=0.12 69% / 95% first 2038 | k<=0.5 75% / 100% first 2036; k 0.136 sse 1.14
+  india      wide  c10 : k<=0.12 74% / 100% first 2037 | k<=0.5 74% / 100% first 2037; k 0.107 sse 1.25
+  india      wide  c30 : k<=0.12 72% / 99% first 2037 | k<=0.5 74% / 100% first 2037; k 0.124 sse 0.99
+  malawi     tight c10 : k<=0.12 70% / 85% first 2039 | k<=0.5 70% / 85% first 2039; k 0.081 sse 0.99
+  malawi     wide  c10 : k<=0.12 64% / 84% first 2042 | k<=0.5 64% / 84% first 2042; k 0.102 sse 0.82
+  malawi     wide  c30 : k<=0.12 65% / 84% first 2041 | k<=0.5 65% / 84% first 2041; k 0.108 sse 0.78
