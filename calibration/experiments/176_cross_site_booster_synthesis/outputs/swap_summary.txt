@@ -1,0 +1,90 @@
+Natural-immunity swap, Hasso infnum fits, course take 0.6, booster 2035, 2036 VE: own fit -> fit with the donor fit sus_after_1, sus_r2, sus_r3 (base_beta re-matched to own incidence)
+
+  bangladesh 111 <- bangladesh 112 fast: 60% -> 85% (+25) (same site); beta 3.00 -> 2.15, match err 6.7e-09
+  bangladesh 111 <- bangladesh 112 none: 46% -> 49% (+3) (same site); beta 3.00 -> 2.15, match err 6.7e-09
+  bangladesh 111 <- india      111 fast: 60% -> 41% (-19); beta 3.00 -> 0.24, match err 2.5e-08
+  bangladesh 111 <- india      111 none: 46% -> 37% (-9); beta 3.00 -> 0.24, match err 2.5e-08
+  bangladesh 111 <- india      112 fast: 60% -> 65% (+5); beta 3.00 -> 3.15, match err 2.9e-09
+  bangladesh 111 <- india      112 none: 46% -> 48% (+2); beta 3.00 -> 3.15, match err 2.9e-09
+  bangladesh 111 <- malawi     211 fast: 60% -> 66% (+6); beta 3.00 -> 2.95, match err 2.3e-09
+  bangladesh 111 <- malawi     211 none: 46% -> 47% (+1); beta 3.00 -> 2.95, match err 2.3e-09
+  bangladesh 111 <- malawi     212 fast: 60% -> 66% (+6); beta 3.00 -> 3.11, match err 2.8e-09
+  bangladesh 111 <- malawi     212 none: 46% -> 47% (+1); beta 3.00 -> 3.11, match err 2.8e-09
+  bangladesh 112 <- bangladesh 111 fast: 98% -> 95% (-4) (same site); beta 1.08 -> 1.11, match err 3.8e-09
+  bangladesh 112 <- bangladesh 111 none: 78% -> 77% (-1) (same site); beta 1.08 -> 1.11, match err 3.8e-09
+  bangladesh 112 <- india      111 fast: 98% -> 98% (-0); beta 1.08 -> 0.17, match err 3.0e-08
+  bangladesh 112 <- india      111 none: 78% -> 71% (-7); beta 1.08 -> 0.17, match err 3.0e-08
+  bangladesh 112 <- india      112 fast: 98% -> 96% (-2); beta 1.08 -> 1.09, match err 5.0e-09
+  bangladesh 112 <- india      112 none: 78% -> 76% (-2); beta 1.08 -> 1.09, match err 5.0e-09
+  bangladesh 112 <- malawi     211 fast: 98% -> 96% (-2); beta 1.08 -> 1.09, match err 4.9e-09
+  bangladesh 112 <- malawi     211 none: 78% -> 77% (-1); beta 1.08 -> 1.09, match err 4.9e-09
+  bangladesh 112 <- malawi     212 fast: 98% -> 96% (-2); beta 1.08 -> 1.10, match err 4.9e-09
+  bangladesh 112 <- malawi     212 none: 78% -> 77% (-1); beta 1.08 -> 1.10, match err 4.9e-09
+  india      111 <- bangladesh 111 fast: 51% -> 67% (+16); beta 0.23 -> 2.21, match err 4.2e-09
+  india      111 <- bangladesh 111 none: 53% -> 54% (+1); beta 0.23 -> 2.21, match err 4.2e-09
+  india      111 <- bangladesh 112 fast: 51% -> 88% (+37); beta 0.23 -> 1.77, match err 6.0e-09
+  india      111 <- bangladesh 112 none: 53% -> 60% (+7); beta 0.23 -> 1.77, match err 6.0e-09
+  india      111 <- india      112 fast: 51% -> 71% (+20) (same site); beta 0.23 -> 2.41, match err 1.3e-09
+  india      111 <- india      112 none: 53% -> 57% (+3) (same site); beta 0.23 -> 2.41, match err 1.3e-09
+  india      111 <- malawi     211 fast: 51% -> 73% (+22); beta 0.23 -> 2.20, match err 3.5e-09
+  india      111 <- malawi     211 none: 53% -> 56% (+2); beta 0.23 -> 2.20, match err 3.5e-09
+  india      111 <- malawi     212 fast: 51% -> 74% (+23); beta 0.23 -> 2.31, match err 9.1e-09
+  india      111 <- malawi     212 none: 53% -> 56% (+3); beta 0.23 -> 2.31, match err 9.1e-09
+  india      112 <- bangladesh 111 fast: 71% -> 66% (-5); beta 2.89 -> 2.74, match err 6.7e-09
+  india      112 <- bangladesh 111 none: 54% -> 52% (-2); beta 2.89 -> 2.74, match err 6.7e-09
+  india      112 <- bangladesh 112 fast: 71% -> 88% (+17); beta 2.89 -> 2.20, match err 1.0e-09
+  india      112 <- bangladesh 112 none: 54% -> 52% (-2); beta 2.89 -> 2.20, match err 1.0e-09
+  india      112 <- india      111 fast: 71% -> 39% (-32) (same site); beta 2.89 -> 0.22, match err 8.3e-08
+  india      112 <- india      111 none: 54% -> 35% (-19) (same site); beta 2.89 -> 0.22, match err 8.3e-08
+  india      112 <- malawi     211 fast: 71% -> 72% (+1); beta 2.89 -> 2.77, match err 7.2e-10
+  india      112 <- malawi     211 none: 54% -> 53% (-1); beta 2.89 -> 2.77, match err 7.2e-10
+  india      112 <- malawi     212 fast: 71% -> 73% (+2); beta 2.89 -> 2.92, match err 6.4e-09
+  india      112 <- malawi     212 none: 54% -> 53% (-1); beta 2.89 -> 2.92, match err 6.4e-09
+  malawi     211 <- bangladesh 111 fast: 62% -> 60% (-2); beta 2.91 -> 2.82, match err 1.1e-10
+  malawi     211 <- bangladesh 111 none: 43% -> 42% (-0); beta 2.91 -> 2.82, match err 1.1e-10
+  malawi     211 <- bangladesh 112 fast: 62% -> 69% (+6); beta 2.91 -> 2.70, match err 2.6e-09
+  malawi     211 <- bangladesh 112 none: 43% -> 36% (-7); beta 2.91 -> 2.70, match err 2.6e-09
+  malawi     211 <- india      111 fast: 62% -> 39% (-23); beta 2.91 -> 0.24, match err 2.8e-08
+  malawi     211 <- india      111 none: 43% -> 31% (-12); beta 2.91 -> 0.24, match err 2.8e-08
+  malawi     211 <- india      112 fast: 62% -> 62% (-0); beta 2.91 -> 2.92, match err 1.2e-09
+  malawi     211 <- india      112 none: 43% -> 44% (+1); beta 2.91 -> 2.92, match err 1.2e-09
+  malawi     211 <- malawi     212 fast: 62% -> 63% (+0) (same site); beta 2.91 -> 3.08, match err 7.0e-10
+  malawi     211 <- malawi     212 none: 43% -> 43% (+0) (same site); beta 2.91 -> 3.08, match err 7.0e-10
+  malawi     212 <- bangladesh 111 fast: 61% -> 59% (-2); beta 3.00 -> 2.75, match err 4.5e-11
+  malawi     212 <- bangladesh 111 none: 42% -> 42% (-1); beta 3.00 -> 2.75, match err 4.5e-11
+  malawi     212 <- bangladesh 112 fast: 61% -> 67% (+6); beta 3.00 -> 2.67, match err 6.1e-09
+  malawi     212 <- bangladesh 112 none: 42% -> 36% (-7); beta 3.00 -> 2.67, match err 6.1e-09
+  malawi     212 <- india      111 fast: 61% -> 38% (-23); beta 3.00 -> 0.24, match err 3.1e-08
+  malawi     212 <- india      111 none: 42% -> 30% (-12); beta 3.00 -> 0.24, match err 3.1e-08
+  malawi     212 <- india      112 fast: 61% -> 61% (-1); beta 3.00 -> 2.85, match err 1.3e-09
+  malawi     212 <- india      112 none: 42% -> 43% (+1); beta 3.00 -> 2.85, match err 1.3e-09
+  malawi     212 <- malawi     211 fast: 61% -> 61% (-0) (same site); beta 3.00 -> 2.84, match err 6.8e-10
+  malawi     212 <- malawi     211 none: 42% -> 42% (-0) (same site); beta 3.00 -> 2.84, match err 6.8e-10
+
+Mean change in 2036 VE (points) by recipient site, decline and donor type
+  bangladesh fast donor other site: mean -1.2, range -19 to +6 (n=8)
+  bangladesh fast donor same site: mean +10.9, range -4 to +25 (n=2)
+  bangladesh none donor other site: mean -2.2, range -9 to +2 (n=8)
+  bangladesh none donor same site: mean +0.8, range -1 to +3 (n=2)
+  india      fast donor other site: mean +14.0, range -5 to +37 (n=8)
+  india      fast donor same site: mean -6.0, range -32 to +20 (n=2)
+  india      none donor other site: mean +0.9, range -2 to +7 (n=8)
+  india      none donor same site: mean -7.8, range -19 to +3 (n=2)
+  malawi     fast donor other site: mean -4.8, range -23 to +6 (n=8)
+  malawi     fast donor same site: mean -0.0, range -0 to +0 (n=2)
+  malawi     none donor other site: mean -4.6, range -12 to +1 (n=8)
+  malawi     none donor same site: mean -0.0, range -0 to +0 (n=2)
+
+Own-fit 2036 VE by fit
+  bangladesh 111 fast: 60%
+  bangladesh 111 none: 46%
+  bangladesh 112 fast: 98%
+  bangladesh 112 none: 78%
+  india      111 fast: 51%
+  india      111 none: 53%
+  india      112 fast: 71%
+  india      112 none: 54%
+  malawi     211 fast: 62%
+  malawi     211 none: 43%
+  malawi     212 fast: 61%
+  malawi     212 none: 42%

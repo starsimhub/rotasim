@@ -1,0 +1,39 @@
+Course take 0.6, blind 9-month booster 2035, under-2 symptomatic VE, median [min-max] over all structures and seeds per site (exp167/168 Malawi, exp170 India and Bangladesh)
+  india      fast n=10 primary 2036 52% -> booster 89% [51-93] (+36) | 2045 100% | ever >= 75%: 10/10, median first year 2036
+  india      slow n=10 primary 2036 42% -> booster 79% [54-86] (+37) | 2045 77% | ever >= 75%: 8/10, median first year 2036
+  india      none n=10 primary 2036 39% -> booster 75% [53-82] (+37) | 2045 72% | ever >= 75%: 6/10, median first year 2036
+  malawi     fast n=10 primary 2036 44% -> booster 72% [61-85] (+27) | 2045 90% | ever >= 75%: 10/10, median first year 2038
+  malawi     slow n=10 primary 2036 41% -> booster 67% [51-75] (+26) | 2045 76% | ever >= 75%: 8/10, median first year 2043
+  malawi     none n=10 primary 2036 37% -> booster 54% [42-63] (+17) | 2045 53% | ever >= 75%: 0/10
+  bangladesh fast n=13 primary 2036 37% -> booster 73% [60-83] (+37) | 2045 95% | ever >= 75%: 13/13, median first year 2037
+  bangladesh slow n=13 primary 2036 29% -> booster 57% [42-63] (+28) | 2045 63% | ever >= 75%: 0/13
+  bangladesh none n=14 primary 2036 27% -> booster 55% [38-78] (+28) | 2045 57% | ever >= 75%: 1/14, median first year 2035
+
+Per-dose take 1 (maternally immune infants m x 1), booster 2035, 2036 VE, median [min-max], fits ever at or above 75%
+  pd1_bt085_m043  india      fast primary 100% booster 100% [85-100] ever 10/10
+  pd1_bt085_m043  india      slow primary 100% booster 100% [83-100] ever 10/10
+  pd1_bt085_m043  india      none primary 99% booster 100% [81-100] ever 10/10
+  pd1_bt085_m043  malawi     fast primary 59% booster 81% [79-98] ever 10/10
+  pd1_bt085_m043  malawi     slow primary 55% booster 77% [71-85] ever 10/10
+  pd1_bt085_m043  malawi     none primary 49% booster 63% [57-81] ever 2/10
+  pd1_bt085_m043  bangladesh fast primary 90% booster 99% [78-100] ever 14/14
+  pd1_bt085_m043  bangladesh slow primary 72% booster 92% [63-97] ever 13/14
+  pd1_bt085_m043  bangladesh none primary 68% booster 86% [54-92] ever 11/14
+  pd1_bt1_m043    india      fast primary 100% booster 100% [86-100] ever 10/10
+  pd1_bt1_m043    india      slow primary 100% booster 100% [84-100] ever 10/10
+  pd1_bt1_m043    india      none primary 99% booster 100% [82-100] ever 10/10
+  pd1_bt1_m043    malawi     fast primary 59% booster 86% [84-100] ever 10/10
+  pd1_bt1_m043    malawi     slow primary 55% booster 81% [75-90] ever 10/10
+  pd1_bt1_m043    malawi     none primary 49% booster 66% [60-84] ever 2/10
+  pd1_bt1_m043    bangladesh fast primary 90% booster 99% [87-100] ever 14/14
+  pd1_bt1_m043    bangladesh slow primary 72% booster 96% [68-98] ever 14/14
+  pd1_bt1_m043    bangladesh none primary 68% booster 90% [59-95] ever 12/14
+  pd1_bt1_m1      india      fast primary 100% booster 100% [92-100] ever 10/10
+  pd1_bt1_m1      india      slow primary 100% booster 100% [90-100] ever 10/10
+  pd1_bt1_m1      india      none primary 100% booster 100% [88-100] ever 10/10
+  pd1_bt1_m1      malawi     fast primary 99% booster 100% [100-100] ever 10/10
+  pd1_bt1_m1      malawi     slow primary 97% booster 100% [100-100] ever 10/10
+  pd1_bt1_m1      malawi     none primary 93% booster 98% [95-100] ever 10/10
+  pd1_bt1_m1      bangladesh fast primary 100% booster 100% [99-100] ever 14/14
+  pd1_bt1_m1      bangladesh slow primary 91% booster 99% [82-100] ever 14/14
+  pd1_bt1_m1      bangladesh none primary 87% booster 99% [75-100] ever 14/14
