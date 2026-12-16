@@ -1,0 +1,12 @@
+# dk03 settings (recorded at close, 2026-12-16; passed as launch.py arguments, see run.sh and jobs.jsonl)
+target: target_eq.py          # exp180 flat-prior likelihood with dk02 fast.py phase1="eq"; exp180 bounds
+sampler: dk01 smc_slice.TemperedSMC
+replicates: 4                 # seeds [20261216, replicate]
+particles: 20000
+ess_frac: 0.5
+min_sweeps: 2
+max_sweeps: 30
+corr_target: 0.1
+max_stages: 200
+compute: {vm: Standard_F32als_v7, processes: 32, spot_policy: spot, max_retries: 12, job_timeout: 12 hours, region: westus2}
+evaluator: {chunk_per_proc: 4, max_tasks_per_process: 20000, stall_s: 600}

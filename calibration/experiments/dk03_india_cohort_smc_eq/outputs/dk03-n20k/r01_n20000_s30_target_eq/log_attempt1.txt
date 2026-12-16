@@ -1,0 +1,11 @@
+19:54:16 r01_n20000_s30_target_eq: 20000 particles, 32 processes, seed [20261216, 1], fresh start
+19:54:20 init: drew 20000, feasible so far 17058
+19:54:24 init: drew 40000, feasible so far 34052
+19:58:24 stage 1: phi 0.00525  ESS 10000  sweeps 30  corr 0.44  mu 1.000  exp/(exp+con) 0.16  evals/update 1.6  stage evals 970559  logL med -372.1 max -278.5  [239s]
+20:03:42 stage 2: phi 0.02527  ESS 10000  sweeps 30  corr 0.47  mu 0.500  exp/(exp+con) 0.35  evals/update 2.2  stage evals 1300712  logL med -317.1 max -276.9  [297s]
+20:09:54 stage 3: phi 0.0788  ESS 10000  sweeps 30  corr 0.51  mu 0.353  exp/(exp+con) 0.47  evals/update 2.6  stage evals 1571232  logL med -298.1 max -275.9  [350s]
+20:16:28 stage 4: phi 0.1837  ESS 10000  sweeps 30  corr 0.57  mu 0.331  exp/(exp+con) 0.45  evals/update 2.8  stage evals 1667055  logL med -288.9 max -275.1  [373s]
+20:23:30 stage 5: phi 0.3595  ESS 10000  sweeps 30  corr 0.62  mu 0.300  exp/(exp+con) 0.45  evals/update 3.0  stage evals 1777920  logL med -283.5 max -274.8  [399s]
+20:30:50 stage 6: phi 0.6409  ESS 10000  sweeps 30  corr 0.67  mu 0.272  exp/(exp+con) 0.45  evals/update 3.1  stage evals 1876944  logL med -280.2 max -274.7  [417s]
+20:38:33 stage 7: phi 1  ESS 11935  sweeps 30  corr 0.70  mu 0.244  exp/(exp+con) 0.46  evals/update 3.3  stage evals 1978542  logL med -278.3 max -274.3  [439s]
+20:38:57 r01_n20000_s30_target_eq: done, 11182964 model runs, log evidence -287.56
