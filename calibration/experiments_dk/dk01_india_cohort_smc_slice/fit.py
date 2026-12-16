@@ -33,7 +33,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-TARGET_DEFAULT = "calibration/experiments/dk01_india_cohort_smc_slice/target.py"   # exp180-identical
+TARGET_DEFAULT = "calibration/experiments_dk/dk01_india_cohort_smc_slice/target.py"   # exp180-identical
 sys.path.insert(0, str(HERE))
 from smc_slice import TemperedSMC  # noqa: E402
 from store import Store, vm_metadata  # noqa: E402

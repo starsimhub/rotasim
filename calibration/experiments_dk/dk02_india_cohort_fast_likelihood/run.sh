@@ -10,7 +10,7 @@ PY=(uv run --project "$REPO" python)
 
 "${PY[@]}" check_pieces.py                                     # generators, dose map, exp148 fits
 "${PY[@]}" parity.py 1200 2026 6                               # uniform prior  -> outputs/parity_2026_1200.npz
-SAMPLES=../180_india_cohort_mcmc/outputs/posterior_samples_flat.npy \
+SAMPLES=../../experiments/180_india_cohort_mcmc/outputs/posterior_samples_flat.npy \
   "${PY[@]}" parity.py 600 180 6                               # exp180 posterior -> outputs/parity_post_180_600.npz
 for f in outputs/parity_2026_1200.npz outputs/parity_post_180_600.npz; do
   "${PY[@]}" parity_mode.py "$f" lsoda 6                       # exact-reproduction mode

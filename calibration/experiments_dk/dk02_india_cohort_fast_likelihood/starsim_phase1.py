@@ -1,7 +1,7 @@
 """Phase 1 (ode_model_age.py) declared in Starsim v4 (4.0.3), with its equilibrium from Disease.equilibrium().
 
 Run in the separate env: uv run --project starsim_env python starsim_phase1.py [N]
-The model, as in ../55_india_age_structured_ode/ode_model_age.py:
+The model, as in ../../experiments/55_india_age_structured_ode/ode_model_age.py:
   M (6-stage Erlang, mean = maternal mean duration) -> S0;  S_j -> IS_j at 7*beta*sigma_j*(sum IS + 0.1 sum IA) / N;
   IS_j -> IA_j (mean 5 d) -> R_j (mean 8 d) -> S_{j+1} (mean 91 d; R_2, R_3 -> S_3);
   age groups 0-6 m, 6-12 m, 12-24 m, 24-36 m, 36 m+ with exit rate 1/width; births b*N into M of the youngest group;

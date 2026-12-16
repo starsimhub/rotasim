@@ -1,15 +1,15 @@
 """The exp180 target, unchanged: exp148's India (Vellore/TN) cohort composite log-likelihood with exp180's flat
 prior (uniform on exp180's bounds, including exp180's widened log_base_beta bound and the course-take floor).
 
-What is the same as exp180 (../180_india_cohort_mcmc/mcmc.py, `logp(x, 'flat')`):
-  - B.composite_logL from ../148_india_cohort_infnum_litprior/run_one_seed_india_infnum.py, which includes the
+What is the same as exp180 (../../experiments/180_india_cohort_mcmc/mcmc.py, `logp(x, 'flat')`):
+  - B.composite_logL from ../../experiments/148_india_cohort_infnum_litprior/run_one_seed_india_infnum.py, which includes the
     N(0.5, 0.25) prior on course take that is part of that worker;
   - B.BOUNDS[0] widened to (log 0.05, log 6.0); course_take bounded by (B.T_FLOOR, 0.99);
   - a value that is not finite, is <= -1e5 (the worker's -1e6 sentinel: solver failure, zero predicted incidence,
     unreachable course take) or raises, is -inf.
 
 One addition: Alicia's committed process_incidence_maled.REPEAT_FRAC has no India entry, so the worker fails at
-import from her commit. Her India runs logged `repeat=9/65` (e.g. ../69_india_pareto_frontier_map/run_log.txt),
+import from her commit. Her India runs logged `repeat=9/65` (e.g. ../../experiments/69_india_pareto_frontier_map/run_log.txt),
 matching calibration/maled_data/repeat_fraction.csv, so it is inserted here at runtime; her file is not changed.
 
 The model is a deterministic pair of ODEs (scipy solve_ivp, BDF); there is no simulation noise.
@@ -23,8 +23,8 @@ import sys
 import numpy as np
 
 HERE = pathlib.Path(__file__).resolve().parent
-EXPS = HERE.parent
-CALIB = EXPS.parent
+CALIB = HERE.parents[1]                  # calibration/ (this file is in calibration/experiments_dk/<exp>/)
+EXPS = CALIB / "experiments"             # Alicia's track, where exp148 lives
 E148 = EXPS / "148_india_cohort_infnum_litprior"
 REPEAT_INDIA = dict(frac=9 / 65, n=65)
 

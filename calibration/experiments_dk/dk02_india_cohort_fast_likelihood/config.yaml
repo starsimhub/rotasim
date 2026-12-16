@@ -2,7 +2,7 @@
 reference: dk01_india_cohort_smc_slice/target.py semantics via ref.py   # exp148 composite_logL, exp180 bounds, REPEAT_FRAC india 9/65
 parity:
   prior:     {draws: 1200, seed: 2026, box: exp180 flat bounds}
-  posterior: {draws: 600, seed: 180, source: ../180_india_cohort_mcmc/outputs/posterior_samples_flat.npy}
+  posterior: {draws: 600, seed: 180, source: ../../experiments/180_india_cohort_mcmc/outputs/posterior_samples_flat.npy}
   workers: 6
 fast_modes:
   eq:    {phase1: direct equilibrium (brentq in log FOI, bracket (0, 7*beta]), phase2: closed form (expm)}

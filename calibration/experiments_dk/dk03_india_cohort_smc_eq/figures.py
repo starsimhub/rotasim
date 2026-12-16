@@ -23,7 +23,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 RUN = HERE / "outputs" / "dk03-n20k"
 FIG = HERE / "figures"
-EXP180 = HERE.parent / "180_india_cohort_mcmc" / "outputs" / "posterior_samples_flat.npy"
+EXP180 = HERE.parents[1] / "experiments" / "180_india_cohort_mcmc" / "outputs" / "posterior_samples_flat.npy"
 FIG.mkdir(exist_ok=True)
 
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"          # default palette, light, slots 1-3

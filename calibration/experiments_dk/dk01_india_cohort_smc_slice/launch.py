@@ -40,7 +40,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-REL = "calibration/experiments/dk01_india_cohort_smc_slice"
+REL = "calibration/experiments_dk/dk01_india_cohort_smc_slice"
 BUNDLE_PATHS = [
     f"{REL}/smc_slice.py", f"{REL}/target.py", f"{REL}/fit.py", f"{REL}/store.py", f"{REL}/task.py",
     "calibration/process_incidence_maled.py",
@@ -51,12 +51,12 @@ BUNDLE_PATHS = [
     "calibration/experiments/148_india_cohort_infnum_litprior/cohort_india_infnum_maternal.py",
     "calibration/experiments/102_india_bangladesh_maternal_vaccine_interaction/maternal_common.py",
     # dk03: the equilibrium + closed-form model (dk02) and its target
-    "calibration/experiments/dk02_india_cohort_fast_likelihood/fast.py",
-    "calibration/experiments/dk02_india_cohort_fast_likelihood/ref.py",
-    "calibration/experiments/dk03_india_cohort_smc_eq/target_eq.py",
+    "calibration/experiments_dk/dk02_india_cohort_fast_likelihood/fast.py",
+    "calibration/experiments_dk/dk02_india_cohort_fast_likelihood/ref.py",
+    "calibration/experiments_dk/dk03_india_cohort_smc_eq/target_eq.py",
 ]
-TARGETS = {"exp180": "calibration/experiments/dk01_india_cohort_smc_slice/target.py",
-           "eq": "calibration/experiments/dk03_india_cohort_smc_eq/target_eq.py"}
+TARGETS = {"exp180": "calibration/experiments_dk/dk01_india_cohort_smc_slice/target.py",
+           "eq": "calibration/experiments_dk/dk03_india_cohort_smc_eq/target_eq.py"}
 DATA = REPO / "calibration" / "maled_data"
 WORKSPACE = "idm-coiled-idmad-r2"
 VCPUS = re.compile(r"Standard_[A-Z]+(\d+)")

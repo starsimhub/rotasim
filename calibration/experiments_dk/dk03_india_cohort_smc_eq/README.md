@@ -1,7 +1,8 @@
 # dk03 — India cohort posterior on the corrected, 186x-faster likelihood (tempered SMC, ensemble slice)
 
 **Parent:** `dk02_india_cohort_fast_likelihood`
-**Uses:** `dk01_india_cohort_smc_slice` (sampler, runner, launcher), `180_india_cohort_mcmc` (bounds)
+**Uses:** `dk01_india_cohort_smc_slice` (sampler, runner, launcher)
+**From Alicia's track:** `../experiments/180_india_cohort_mcmc` (bounds, and its samples for comparison)
 **Expectation:** (header added 2026-12-16 at the track's move to the plugin; it restates the "Expectations (stated
 before running)" section below) replicates agree (R-hat < 1.05, log evidence within 0.2); the posterior stays wide
 in `sus_r2`, `sus_r3`, `p_symp_order3plus`; slightly less mass at small `sus_r2`/`sus_r3` than dk01;
@@ -53,6 +54,6 @@ resumed bit-for-bit.
 
     cd ../dk01_india_cohort_smc_slice
     uv run python fit.py --out outputs/local/dk03 --particles 64 --max-sweeps 3 --processes 6 \
-        --target calibration/experiments/dk03_india_cohort_smc_eq/target_eq.py
+        --target calibration/experiments_dk/dk03_india_cohort_smc_eq/target_eq.py
     uv run python launch.py plan   --run dk03-n20k --target eq --particles 20000 --max-sweeps 30
     uv run python launch.py submit --run dk03-n20k --target eq --particles 20000 --max-sweeps 30 --container <c> --yes

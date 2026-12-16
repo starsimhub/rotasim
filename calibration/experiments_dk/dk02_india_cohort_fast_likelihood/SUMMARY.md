@@ -1,7 +1,7 @@
 # dk02 — A fast India cohort likelihood: direct equilibrium plus closed-form cohort
 
 **Date:** 2026-12-16 (study run 11:00–11:40 PST on Dan Klein's laptop; closed 2026-12-16).
-**Parent:** [`148_india_cohort_infnum_litprior`](../148_india_cohort_infnum_litprior/SUMMARY.md).
+**Parent:** [`148_india_cohort_infnum_litprior`](../../experiments/148_india_cohort_infnum_litprior/SUMMARY.md).
 **Uses:** `180_india_cohort_mcmc` (bounds, 600 posterior draws), `54_india_ode_approximation` and
 `55_india_age_structured_ode` (phase-1 model), `dk01_india_cohort_smc_slice` (`target.py`, the reference wrapper).
 

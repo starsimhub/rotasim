@@ -1,7 +1,8 @@
 # dk01 — India cohort posterior by tempered SMC with ensemble slice moves (head-to-head with exp180)
 
-**Parent:** `148_india_cohort_infnum_litprior`
-**Uses:** `180_india_cohort_mcmc`
+**Parent:** `root` (of this track; it builds on exp148 in Alicia's track)
+**From Alicia's track:** `../experiments/148_india_cohort_infnum_litprior` (the likelihood),
+`../experiments/180_india_cohort_mcmc` (bounds, and the MCMC it is compared with)
 **Expectation:** (header added 2026-12-16 at the track's move to the plugin; it restates the "Expectations (stated
 before running)" section below) independent replicates agree (R-hat across replicates < 1.1); the posterior stays
 as wide as exp180's in `sus_r2`, `sus_r3`, `p_symp_order3plus`; log evidence agrees across replicates within ~0.5;

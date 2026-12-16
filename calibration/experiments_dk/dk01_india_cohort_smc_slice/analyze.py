@@ -7,7 +7,7 @@ Writes <run>/comparison.csv, <run>/summary.txt and figures/<run>_{marginals,corr
 R-hat here is the classic between/within statistic computed with each replicate (or exp180 ensemble) as one
 "chain" of draws. For SMC replicates the draws within a replicate are an equally weighted particle set, not a Markov
 chain, so this measures agreement between independent runs, which is the question.
-exp180's pooled, thinned samples (../180_india_cohort_mcmc/outputs/posterior_samples_flat.npy) are ordered
+exp180's pooled, thinned samples (../../experiments/180_india_cohort_mcmc/outputs/posterior_samples_flat.npy) are ordered
 ensemble-major (4 ensembles x 28 walkers x thinned steps), so they split back into the 4 ensembles.
 """
 from __future__ import annotations
@@ -19,7 +19,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-E180 = HERE.parent / "180_india_cohort_mcmc" / "outputs" / "posterior_samples_flat.npy"
+E180 = HERE.parents[1] / "experiments" / "180_india_cohort_mcmc" / "outputs" / "posterior_samples_flat.npy"
 Q = (0.05, 0.5, 0.95)
 
 

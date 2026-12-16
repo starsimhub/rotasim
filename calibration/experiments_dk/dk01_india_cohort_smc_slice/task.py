@@ -23,7 +23,7 @@ import time
 import zipfile
 from pathlib import Path
 
-REL = "calibration/experiments/dk01_india_cohort_smc_slice"
+REL = "calibration/experiments_dk/dk01_india_cohort_smc_slice"
 
 
 def main():

@@ -16,8 +16,8 @@ import sys
 import numpy as np
 
 HERE = pathlib.Path(__file__).resolve().parent
-EXPS = HERE.parent
-CALIB = EXPS.parent
+CALIB = HERE.parents[1]                  # calibration/ (this file is in calibration/experiments_dk/<exp>/)
+EXPS = CALIB / "experiments"             # Alicia's track, where exp148 lives
 E148 = EXPS / "148_india_cohort_infnum_litprior"
 FITS = E148 / "outputs" / "fits_india_cohort_infnum_litprior.jsonl"
 

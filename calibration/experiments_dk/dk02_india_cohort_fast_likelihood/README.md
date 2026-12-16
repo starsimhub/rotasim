@@ -1,7 +1,10 @@
 # dk02: a fast exp148/exp180 India cohort likelihood (feasibility study)
 
-**Parent:** `148_india_cohort_infnum_litprior`
-**Uses:** `180_india_cohort_mcmc`, `54_india_ode_approximation`, `55_india_age_structured_ode`, `dk01_india_cohort_smc_slice`
+**Parent:** `root` (of this track; it builds on exp148 in Alicia's track)
+**Uses:** `dk01_india_cohort_smc_slice`
+**From Alicia's track:** `../experiments/148_india_cohort_infnum_litprior` (the reference likelihood),
+`../experiments/180_india_cohort_mcmc` (bounds, 600 posterior draws), `../experiments/54_india_ode_approximation`
+and `../experiments/55_india_age_structured_ode` (the phase-1 model)
 **Expectation:** (not written here before the study; restated at close from Dan Klein's request of 2026-12-16,
 made before the study began) a direct equilibrium solver, possibly Starsim v4's built-in one, makes the 60-year
 phase-1 ODE unnecessary, and the phase-2 cohort ODE has a closed form; together much faster than the reference.
