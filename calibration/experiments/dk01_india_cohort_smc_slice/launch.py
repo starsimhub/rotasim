@@ -50,7 +50,13 @@ BUNDLE_PATHS = [
     "calibration/experiments/148_india_cohort_infnum_litprior/run_one_seed_india_infnum.py",
     "calibration/experiments/148_india_cohort_infnum_litprior/cohort_india_infnum_maternal.py",
     "calibration/experiments/102_india_bangladesh_maternal_vaccine_interaction/maternal_common.py",
+    # dk03: the equilibrium + closed-form model (dk02) and its target
+    "calibration/experiments/dk02_india_cohort_fast_likelihood/fast.py",
+    "calibration/experiments/dk02_india_cohort_fast_likelihood/ref.py",
+    "calibration/experiments/dk03_india_cohort_smc_eq/target_eq.py",
 ]
+TARGETS = {"exp180": "calibration/experiments/dk01_india_cohort_smc_slice/target.py",
+           "eq": "calibration/experiments/dk03_india_cohort_smc_eq/target_eq.py"}
 DATA = REPO / "calibration" / "maled_data"
 WORKSPACE = "idm-coiled-idmad-r2"
 VCPUS = re.compile(r"Standard_[A-Z]+(\d+)")
@@ -104,7 +110,11 @@ def build_bundle(g):
 
 
 def units_of(a):
-    return [dict(replicate=r, particles=a.particles, max_sweeps=a.max_sweeps) for r in range(a.replicates)]
+    u = [dict(replicate=r, particles=a.particles, max_sweeps=a.max_sweeps) for r in range(a.replicates)]
+    if a.target != "exp180":                 # dk01 unit names stay as they were
+        for d in u:
+            d["target"] = TARGETS[a.target]
+    return u
 
 
 def hours(text):
@@ -124,7 +134,8 @@ def plan(a, units):
     print(f"run {a.run}: {len(units)} fits, one per VM, {a.vm_type} ({vcpus} vCPU, {procs} processes), "
           f"policy {a.spot_policy}, up to {a.max_retries} restarts per fit, job timeout {a.job_timeout}")
     for i, u in enumerate(units):
-        print(f"  task {i:2d}  replicate {u['replicate']}  {u['particles']} particles  {u['max_sweeps']} sweeps/stage")
+        print(f"  task {i:2d}  replicate {u['replicate']}  {u['particles']} particles  {u['max_sweeps']} sweeps/stage  "
+              f"target {u.get('target', TARGETS['exp180'])}")
     print(f"estimate per fit: ~{evals / 1e3:.0f}k model runs ({a.stages} stages assumed), {a.sec_per_eval} s each, "
           f"{a.utilisation:.0%} core use -> ~{h_fit:.1f} h")
     credits = len(units) * vcpus * h_fit
@@ -164,7 +175,7 @@ def submit(a, units):
     inputs.write("bundle.zip", blob)
     inputs.write("units.json", json.dumps(units, indent=1).encode())
     coiled = Path(sys.executable).parent / "coiled"
-    cmd = [str(coiled), "batch", "run", "--workspace", WORKSPACE, "--name", f"rotasim-dk01-{a.run}-{g['commit'][:7]}",
+    cmd = [str(coiled), "batch", "run", "--workspace", WORKSPACE, "--name", f"rotasim-{a.run}-{g['commit'][:7]}",
            "--vm-type", a.vm_type, "--ntasks", str(len(units)), "--max-workers", str(len(units)),
            "--no-task-on-scheduler", "--spot-policy", a.spot_policy, "--max-retries", str(a.max_retries),
            "--job-timeout", a.job_timeout, "--no-implicit-file-upload",
@@ -178,8 +189,8 @@ def submit(a, units):
     record = dict(submitted=time.strftime("%Y-%m-%dT%H:%M:%S%z"), run=a.run, git=g, bundle=bundle, units=units,
                   vm_type=a.vm_type, spot_policy=a.spot_policy, job_timeout=a.job_timeout, max_retries=a.max_retries,
                   cluster_id=cluster.group(1) if cluster else None, returncode=out.returncode,
-                  command=[c if not c.startswith("COILED_STORAGE_ACCOUNT=") else "COILED_STORAGE_ACCOUNT=<from env>"
-                           for c in cmd])
+                  command=[("COILED_STORAGE_ACCOUNT=<from env>" if c.startswith("COILED_STORAGE_ACCOUNT=")
+                            else c.replace(str(Path.home()), "~")) for c in cmd])
     out_dir = HERE / "outputs" / a.run
     out_dir.mkdir(parents=True, exist_ok=True)
     with open(out_dir / "jobs.jsonl", "a") as fh:
@@ -241,6 +252,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("stage", choices=["plan", "bundle", "submit", "status", "collect"])
     ap.add_argument("--run", required=True, help="short name for this set of fits; also its folder in blob storage")
+    ap.add_argument("--target", default="exp180", choices=sorted(TARGETS), help="exp180 (dk01) or eq (dk03)")
     ap.add_argument("--replicates", type=int, default=4)
     ap.add_argument("--particles", type=int, default=1000)
     ap.add_argument("--max-sweeps", type=int, default=12)

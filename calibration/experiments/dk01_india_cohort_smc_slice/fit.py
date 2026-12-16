@@ -4,7 +4,8 @@
 
 What survives losing the machine (the design of the TB prototype's fit_unit.py):
   1. the sampler's whole state, written to the store after the initial draw and after every stage;
-  2. every batch of log-likelihoods of the stage in progress, written as it is computed.
+  2. every batch of log-likelihoods of the stage in progress, written as it is computed (with a SHA-256 of
+     the batch's inputs, so a replay is checked point for point without storing the inputs).
 A restarted fit loads (1) and repeats the interrupted stage with the same random stream. It asks for the same
 batches in the same order, finds them in (2) (checked point for point), and reaches the point of interruption
 without running the model again. The stage's batches are deleted once its checkpoint is safe.
@@ -14,6 +15,7 @@ The seed comes from the fit's identity (replicate), never from the machine.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import io
 import json
 import multiprocessing as mp
@@ -30,19 +32,34 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
+TARGET_DEFAULT = "calibration/experiments/dk01_india_cohort_smc_slice/target.py"   # exp180-identical
 sys.path.insert(0, str(HERE))
 from smc_slice import TemperedSMC  # noqa: E402
 from store import Store, vm_metadata  # noqa: E402
 
 DEFAULTS = dict(replicate=0, particles=1000, ess_frac=0.5, min_sweeps=2, max_sweeps=12, corr_target=0.1,
-                max_stages=200)
+                max_stages=200, target=TARGET_DEFAULT)
 THREAD_VARS = ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS",
                "NUMEXPR_NUM_THREADS")
 
 
 def unit_name(spec):
     s = {**DEFAULTS, **spec}
-    return f"r{s['replicate']:02d}_n{s['particles']}_s{s['max_sweeps']}"
+    tag = "" if s["target"] == TARGET_DEFAULT else "_" + Path(s["target"]).stem
+    return f"r{s['replicate']:02d}_n{s['particles']}_s{s['max_sweeps']}{tag}"
+
+
+def load_target(rel):
+    """Import a target module (NAMES, D, LO, HI, to_x, loglik_u, log_prior_u, sample_prior_u) by repo-relative path."""
+    import importlib.util
+    path = REPO / rel
+    if str(path.parent) not in sys.path:
+        sys.path.insert(0, str(path.parent))
+    spec = importlib.util.spec_from_file_location(f"target_{path.stem}", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def unit_seed(spec):
@@ -53,12 +70,11 @@ def unit_seed(spec):
 _T = None
 
 
-def _init_worker():
+def _init_worker(target_rel=TARGET_DEFAULT):
     for v in THREAD_VARS:
         os.environ[v] = "1"
     global _T
-    import target as T                       # loads exp148's worker once per process
-    _T = T
+    _T = load_target(target_rel)             # loads the model once per process
 
 
 def _one(u):
@@ -71,8 +87,9 @@ class Evaluator:
     """Log-likelihoods for a batch of unit-box points across worker processes (spawned, retired after
     max_tasks runs each so that any per-solve memory growth cannot accumulate)."""
 
-    def __init__(self, processes, max_tasks=400):
-        self.processes, self.max_tasks = processes, max_tasks
+    def __init__(self, processes, max_tasks=400, target_rel=TARGET_DEFAULT, chunk_per_proc=0):
+        self.processes, self.max_tasks, self.target_rel = processes, max_tasks, target_rel
+        self.chunk_per_proc = chunk_per_proc   # 0: one point per task (slow models); k: ~k chunks per process
         self._pool = None
         self.busy_s = self.wall_s = 0.0
         self.n = self.rebuilds = 0
@@ -80,14 +97,17 @@ class Evaluator:
     def _get(self):
         if self._pool is None:
             self._pool = ProcessPoolExecutor(self.processes, mp_context=mp.get_context("spawn"),
-                                             initializer=_init_worker, max_tasks_per_child=self.max_tasks)
+                                             initializer=_init_worker, initargs=(self.target_rel,),
+                                             max_tasks_per_child=self.max_tasks)
         return self._pool
 
     def __call__(self, U):
         t0 = time.perf_counter()
         for attempt in range(3):
             try:
-                out = list(self._get().map(_one, list(np.asarray(U, float)), chunksize=1))
+                pts = list(np.asarray(U, float))
+                cs = 1 if not self.chunk_per_proc else max(1, -(-len(pts) // (self.processes * self.chunk_per_proc)))
+                out = list(self._get().map(_one, pts, chunksize=cs))
                 break
             except BrokenProcessPool:
                 self._pool, self.rebuilds = None, self.rebuilds + 1
@@ -122,14 +142,15 @@ class ReplayCache:
         fname = f"b{self.j:05d}.npz"
         rel = f"{self.prefix}/s{self.stage:03d}/{fname}"
         self.j += 1
+        h = np.frombuffer(hashlib.sha256(np.ascontiguousarray(U).tobytes() + str(U.shape).encode()).digest(), np.uint8)
         if fname in self.saved:
             z = np.load(io.BytesIO(self.store.read(rel)))
-            if z["U"].shape == U.shape and np.array_equal(z["U"], U):
+            if np.array_equal(z["h"], h):            # same inputs, point for point (SHA-256 of the batch)
                 self.hits += 1
                 return z["ll"]
         ll = self.ev(U)
         buf = io.BytesIO()
-        np.savez(buf, U=U, ll=ll)
+        np.savez(buf, h=h, ll=ll)
         self.store.write(rel, buf.getvalue())
         self.misses += 1
         self.progress(self.stage, self.j, len(U))
@@ -156,7 +177,10 @@ def run_fit(spec, store, processes, log=print):
         log(f"{name}: already finished")
         return json.loads(store.read(f"{name}/result.json"))
 
-    ev = Evaluator(processes)
+    T = load_target(spec["target"])          # in this process too: names, bounds
+    fast = "dk01_india_cohort_smc_slice/target.py" not in spec["target"]
+    ev = Evaluator(processes, max_tasks=(20000 if fast else 400), target_rel=spec["target"],
+                   chunk_per_proc=(4 if fast else 0))
     lines = []
 
     def logl(m):
@@ -179,7 +203,6 @@ def run_fit(spec, store, processes, log=print):
 
     st_rel = f"{name}/ckpt/state.pkl"
     state = pickle.loads(store.read(st_rel)) if store.exists(st_rel) else None
-    import target as T                       # in this process too: names, bounds
     smc = TemperedSMC(cache, T.log_prior_u, T.sample_prior_u, spec["particles"], T.D,
                       rng=np.random.default_rng(unit_seed(spec)), ess_frac=spec["ess_frac"],
                       min_sweeps=spec["min_sweeps"], max_sweeps=spec["max_sweeps"], corr_target=spec["corr_target"],
@@ -216,9 +239,10 @@ def main():
     ap.add_argument("--max-sweeps", type=int, default=DEFAULTS["max_sweeps"])
     ap.add_argument("--max-stages", type=int, default=DEFAULTS["max_stages"])
     ap.add_argument("--processes", type=int, default=os.cpu_count())
+    ap.add_argument("--target", default=TARGET_DEFAULT, help="repo-relative path of the target module")
     a = ap.parse_args()
-    run_fit(dict(replicate=a.replicate, particles=a.particles, max_sweeps=a.max_sweeps, max_stages=a.max_stages),
-            Store(a.out), a.processes)
+    run_fit(dict(replicate=a.replicate, particles=a.particles, max_sweeps=a.max_sweeps, max_stages=a.max_stages,
+                 target=a.target), Store(a.out), a.processes)
 
 
 if __name__ == "__main__":

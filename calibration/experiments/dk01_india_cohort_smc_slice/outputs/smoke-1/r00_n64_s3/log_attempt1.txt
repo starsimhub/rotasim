@@ -1,0 +1,11 @@
+19:40:43 r00_n64_s3: 64 particles, 32 processes, seed [20261216, 0], fresh start
+19:40:46 init: drew 64, feasible so far 50
+19:40:49 init: drew 128, feasible so far 106
+19:42:32 stage 1: phi 0.004366  ESS 32  sweeps 3  corr 0.92  mu 1.000  exp/(exp+con) 0.33  evals/update 2.2  stage evals 432  logL med -408.6 max -292.8  [104s]
+19:43:31 stage 2: phi 0.01829  ESS 32  sweeps 3  corr 0.80  mu 0.653  exp/(exp+con) 0.42  evals/update 2.3  stage evals 436  logL med -315.0 max -287.2  [57s]
+19:44:28 stage 3: phi 0.08992  ESS 32  sweeps 3  corr 0.86  mu 0.552  exp/(exp+con) 0.59  evals/update 2.8  stage evals 542  logL med -299.0 max -287.3  [56s]
+19:45:26 stage 4: phi 0.2679  ESS 32  sweeps 3  corr 0.86  mu 0.647  exp/(exp+con) 0.44  evals/update 2.9  stage evals 560  logL med -292.1 max -285.5  [57s]
+19:47:18 stage 5: phi 0.568  ESS 32  sweeps 3  corr 0.91  mu 0.566  exp/(exp+con) 0.54  evals/update 3.5  stage evals 672  logL med -289.2 max -284.5  [111s]
+19:48:40 stage 6: phi 0.9855  ESS 32  sweeps 3  corr 0.82  mu 0.609  exp/(exp+con) 0.55  evals/update 3.6  stage evals 697  logL med -286.2 max -282.8  [80s]
+19:49:50 stage 7: phi 1  ESS 64  sweeps 3  corr 0.89  mu 0.667  exp/(exp+con) 0.35  evals/update 3.2  stage evals 621  logL med -285.7 max -282.6  [69s]
+19:49:51 r00_n64_s3: done, 4088 model runs, log evidence -294.26

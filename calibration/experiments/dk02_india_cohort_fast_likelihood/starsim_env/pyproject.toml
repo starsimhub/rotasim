@@ -1,0 +1,9 @@
+[project]
+name = "dk02-starsim-env"
+version = "0.0.0"
+description = "Separate env for the dk02 Starsim v4 equilibrium evaluation (does not touch the rotasim env)"
+requires-python = ">=3.12,<3.14"
+dependencies = ["starsim==4.0.3", "numpy", "scipy", "pandas"]
+
+[tool.uv]
+package = false
