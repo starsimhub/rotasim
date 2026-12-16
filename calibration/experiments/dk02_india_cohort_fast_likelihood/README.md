@@ -1,5 +1,13 @@
 # dk02: a fast exp148/exp180 India cohort likelihood (feasibility study)
 
+**Parent:** `148_india_cohort_infnum_litprior`
+**Uses:** `180_india_cohort_mcmc`, `54_india_ode_approximation`, `55_india_age_structured_ode`, `dk01_india_cohort_smc_slice`
+**Expectation:** (not written here before the study; restated at close from Dan Klein's request of 2026-12-16,
+made before the study began) a direct equilibrium solver, possibly Starsim v4's built-in one, makes the 60-year
+phase-1 ODE unnecessary, and the phase-2 cohort ODE has a closed form; together much faster than the reference.
+**Refuted if:** (restated at close, same source) the fast version cannot reproduce the reference likelihood where
+the reference is well conditioned, or the speed-up is too small to matter for sampling.
+
 This study asks whether the exp180 target (`B.composite_logL` from exp148, which ../dk01_india_cohort_smc_slice/target.py wraps) can be reproduced much faster.
 It is a set of prototypes with measured parity, not a production rewrite. Nothing outside this folder was edited.
 `ref.py` loads the reference exactly as target.py does, including the runtime `REPEAT_FRAC['india'] = 9/65` patch.

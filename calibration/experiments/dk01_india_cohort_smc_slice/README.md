@@ -1,5 +1,13 @@
 # dk01 — India cohort posterior by tempered SMC with ensemble slice moves (head-to-head with exp180)
 
+**Parent:** `148_india_cohort_infnum_litprior`
+**Uses:** `180_india_cohort_mcmc`
+**Expectation:** (header added 2026-12-16 at the track's move to the plugin; it restates the "Expectations (stated
+before running)" section below) independent replicates agree (R-hat across replicates < 1.1); the posterior stays
+as wide as exp180's in `sus_r2`, `sus_r3`, `p_symp_order3plus`; log evidence agrees across replicates within ~0.5;
+cost per replicate within 2x of exp180's 336k model runs.
+**Refuted if:** (from the same section) any replicate lands in a different region: R-hat > 1.3 for a main parameter.
+
 **Date:** 2026-12-16 (written before any production run). Dan Klein's track; `dk` prefix so it never collides with
 Alicia Kraay's experiment numbers. Local branch `smc_slice_dk` from her `fd79fdf`.
 

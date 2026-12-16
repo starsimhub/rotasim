@@ -1,5 +1,14 @@
 # dk03 — India cohort posterior on the corrected, 186x-faster likelihood (tempered SMC, ensemble slice)
 
+**Parent:** `dk02_india_cohort_fast_likelihood`
+**Uses:** `dk01_india_cohort_smc_slice` (sampler, runner, launcher), `180_india_cohort_mcmc` (bounds)
+**Expectation:** (header added 2026-12-16 at the track's move to the plugin; it restates the "Expectations (stated
+before running)" section below) replicates agree (R-hat < 1.05, log evidence within 0.2); the posterior stays wide
+in `sus_r2`, `sus_r3`, `p_symp_order3plus`; slightly less mass at small `sus_r2`/`sus_r3` than dk01;
+`maternal_efficacy` and `titer_half_life_days` stay piled at their lower bounds.
+**Refuted if:** (implied by the same section) replicates disagree (R-hat ≥ 1.05 or log evidence spread > 0.2), or the
+ridge parameters become well determined (90% width ≤ 0.5 of the range).
+
 **Date:** 2026-12-16 (written before any production run). Dan Klein's track, branch `smc_slice_dk`.
 
 ## Why

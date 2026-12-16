@@ -1,0 +1,11 @@
+# dk02 settings (recorded at close, 2026-12-16; the scripts take them as arguments, see run.sh)
+reference: dk01_india_cohort_smc_slice/target.py semantics via ref.py   # exp148 composite_logL, exp180 bounds, REPEAT_FRAC india 9/65
+parity:
+  prior:     {draws: 1200, seed: 2026, box: exp180 flat bounds}
+  posterior: {draws: 600, seed: 180, source: ../180_india_cohort_mcmc/outputs/posterior_samples_flat.npy}
+  workers: 6
+fast_modes:
+  eq:    {phase1: direct equilibrium (brentq in log FOI, bracket (0, 7*beta]), phase2: closed form (expm)}
+  lsoda: {phase1: 60-year run, LSODA rtol 1e-10 with analytic Jacobian, fallback to reference BDF after 20k RHS calls, phase2: closed form}
+starsim: {version: 4.0.3, env: starsim_env/, init: equilibrium, draws: all rows of each parity set}
+feasibility_rule: logL finite and > -1e5 (the reference's -1e6 sentinels are infeasible)
