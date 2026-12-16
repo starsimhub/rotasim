@@ -25,7 +25,7 @@ import platform
 import socket
 import sys
 import time
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from concurrent.futures.process import BrokenProcessPool
 from pathlib import Path
 
@@ -83,36 +83,79 @@ def _one(u):
     return v, time.perf_counter() - t
 
 
-class Evaluator:
-    """Log-likelihoods for a batch of unit-box points across worker processes (spawned, retired after
-    max_tasks runs each so that any per-solve memory growth cannot accumulate)."""
+def _many(us):
+    return [_one(u) for u in us]
 
-    def __init__(self, processes, max_tasks=400, target_rel=TARGET_DEFAULT, chunk_per_proc=0):
+
+class PoolStalled(RuntimeError):
+    pass
+
+
+class Evaluator:
+    """Log-likelihoods for a batch of unit-box points across spawned worker processes.
+
+    The pool is retired whole, between batches, once each process has run about max_tasks points, so any
+    per-solve memory growth cannot accumulate. (Not max_tasks_per_child: on Python 3.13.3 ProcessPoolExecutor
+    deadlocks while replacing retired workers. dk01-n1000's four fits all hung at 64 x 400 runs.)
+    A watchdog terminates the pool and retries the batch if no chunk finishes within stall_s seconds."""
+
+    def __init__(self, processes, max_tasks=400, target_rel=TARGET_DEFAULT, chunk_per_proc=0, stall_s=600.0):
         self.processes, self.max_tasks, self.target_rel = processes, max_tasks, target_rel
         self.chunk_per_proc = chunk_per_proc   # 0: one point per task (slow models); k: ~k chunks per process
+        self.stall_s = stall_s
         self._pool = None
+        self._pool_runs = 0
         self.busy_s = self.wall_s = 0.0
-        self.n = self.rebuilds = 0
+        self.n = self.rebuilds = self.recycles = self.stalls = 0
 
     def _get(self):
+        if self._pool is not None and self._pool_runs >= self.max_tasks * self.processes:
+            self.close()
+            self.recycles += 1
         if self._pool is None:
             self._pool = ProcessPoolExecutor(self.processes, mp_context=mp.get_context("spawn"),
-                                             initializer=_init_worker, initargs=(self.target_rel,),
-                                             max_tasks_per_child=self.max_tasks)
+                                             initializer=_init_worker, initargs=(self.target_rel,))
+            self._pool_runs = 0
         return self._pool
+
+    def _kill(self):
+        pool, self._pool = self._pool, None
+        if pool is None:
+            return
+        for proc in list((getattr(pool, "_processes", None) or {}).values()):
+            try:
+                proc.terminate()
+            except Exception:
+                pass
+        pool.shutdown(wait=False, cancel_futures=True)
+
+    def _map(self, pts, cs):
+        pool = self._get()
+        futs = [pool.submit(_many, pts[i:i + cs]) for i in range(0, len(pts), cs)]
+        pending = set(futs)
+        while pending:
+            done, pending = wait(pending, timeout=self.stall_s, return_when=FIRST_COMPLETED)
+            if not done:
+                raise PoolStalled(f"no chunk finished in {self.stall_s:.0f} s")
+        return [r for f in futs for r in f.result()]
 
     def __call__(self, U):
         t0 = time.perf_counter()
+        pts = list(np.asarray(U, float))
+        cs = 1 if not self.chunk_per_proc else max(1, -(-len(pts) // (self.processes * self.chunk_per_proc)))
         for attempt in range(3):
             try:
-                pts = list(np.asarray(U, float))
-                cs = 1 if not self.chunk_per_proc else max(1, -(-len(pts) // (self.processes * self.chunk_per_proc)))
-                out = list(self._get().map(_one, pts, chunksize=cs))
+                out = self._map(pts, cs)
                 break
             except BrokenProcessPool:
-                self._pool, self.rebuilds = None, self.rebuilds + 1
+                self._kill()
+                self.rebuilds += 1
+            except PoolStalled:
+                self._kill()
+                self.stalls += 1
         else:
-            raise RuntimeError("worker pool broke three times on one batch")
+            raise RuntimeError("worker pool broke or stalled three times on one batch")
+        self._pool_runs += len(pts)
         self.wall_s += time.perf_counter() - t0
         self.busy_s += sum(t for _, t in out)
         self.n += len(out)
@@ -120,7 +163,7 @@ class Evaluator:
 
     def close(self):
         if self._pool is not None:
-            self._pool.shutdown(cancel_futures=True)
+            self._pool.shutdown(wait=True, cancel_futures=True)
             self._pool = None
 
 
@@ -220,7 +263,8 @@ def run_fit(spec, store, processes, log=print):
         stages=res["stages"], init=res["init"], attempts=len(attempts),
         wall_seconds_this_attempt=time.time() - t_start,
         utilisation_this_attempt=ev.busy_s / max(ev.wall_s * processes, 1e-9),
-        model_runs_this_attempt=ev.n, pool_rebuilds=ev.rebuilds,
+        model_runs_this_attempt=ev.n, pool_rebuilds=ev.rebuilds, pool_recycles=ev.recycles,
+        pool_stalls=ev.stalls,
         replay=dict(batches_loaded=cache.loaded, hits=cache.hits, computed=cache.misses),
         provenance=json.loads(prov_path.read_text()) if prov_path.exists() else None)
     buf = io.BytesIO()

@@ -110,7 +110,8 @@ def build_bundle(g):
 
 
 def units_of(a):
-    u = [dict(replicate=r, particles=a.particles, max_sweeps=a.max_sweeps) for r in range(a.replicates)]
+    reps = [int(r) for r in a.only.split(",")] if a.only else range(a.replicates)
+    u = [dict(replicate=r, particles=a.particles, max_sweeps=a.max_sweeps) for r in reps]
     if a.target != "exp180":                 # dk01 unit names stay as they were
         for d in u:
             d["target"] = TARGETS[a.target]
@@ -254,6 +255,7 @@ def main():
     ap.add_argument("--run", required=True, help="short name for this set of fits; also its folder in blob storage")
     ap.add_argument("--target", default="exp180", choices=sorted(TARGETS), help="exp180 (dk01) or eq (dk03)")
     ap.add_argument("--replicates", type=int, default=4)
+    ap.add_argument("--only", default="", help="comma-separated replicates, e.g. 2: rerun just those fits")
     ap.add_argument("--particles", type=int, default=1000)
     ap.add_argument("--max-sweeps", type=int, default=12)
     ap.add_argument("--container", default=os.environ.get("EXP_CONTAINER", ""))
