@@ -12,6 +12,14 @@ cost per replicate within 2x of exp180's 336k model runs.
 **Date:** 2026-12-16 (written before any production run). Dan Klein's track; `dk` prefix so it never collides with
 Alicia Kraay's experiment numbers. Local branch `smc_slice_dk` from her `fd79fdf`.
 
+> **Paused (2026-12-17 00:25 UTC), by Dan Klein's choice, to free spot quota for dk04–dk07.** All four fits had
+> finished stage 5 (tempering exponent 0.35–0.37) and were partway through stage 6, with 270–380 batches of it cached in
+> blob. To resume, resubmit the same run from this folder (it reloads the stage-5 checkpoints and replays the cached
+> batches, each checked against a hash of its inputs):
+> `uv run python launch.py submit --yes --run dk01-n1000 --container 20261216-rotasim-smc-slice --replicates 4
+> --particles 1000 --max-sweeps 30 --vm-type Standard_F64als_v7 --spot-policy spot --max-retries 12 --job-timeout "24 hours"`.
+> Its result is a sampler run on the stale incidence targets (see the Correction under Target).
+
 ## Question
 
 Exp180 sampled the exp148 India (Vellore/TN) cohort likelihood with an affine-invariant ensemble MCMC (stretch
