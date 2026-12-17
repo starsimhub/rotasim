@@ -1,0 +1,5 @@
+2036 under-2 VE, 2035 booster, India posterior draws (exp181 draws), course take 0.6, booster take 0.85
+fast: n=60; median 9mo 89.5, 6mo 89.8, diff 0.14 (mean 0.20); share >=75%: 9mo 97%, 6mo 97%; primary-only median 66.8; increment (9mo) mean 24.4, median 23.7; 5-95% of 9mo VE 77-98
+mid: n=60; median 9mo 83.9, 6mo 84.4, diff 0.36 (mean 0.38); share >=75%: 9mo 87%, 6mo 90%; primary-only median 54.5; increment (9mo) mean 31.4, median 32.1; 5-95% of 9mo VE 70-96
+slow: n=60; median 9mo 78.3, 6mo 78.5, diff 0.66 (mean 0.69); share >=75%: 9mo 68%, 6mo 70%; primary-only median 45.4; increment (9mo) mean 33.8, median 35.7; 5-95% of 9mo VE 58-93
+none: n=60; median 9mo 74.7, 6mo 75.0, diff 0.91 (mean 0.95); share >=75%: 9mo 47%, 6mo 50%; primary-only median 41.3; increment (9mo) mean 33.4, median 35.0; 5-95% of 9mo VE 52-91

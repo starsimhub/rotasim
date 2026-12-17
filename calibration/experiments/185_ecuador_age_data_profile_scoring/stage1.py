@@ -8,6 +8,7 @@ _sp = importlib.util.spec_from_file_location('run177', EXPS / '177_mexico_city_b
 PM = R.PM; NAMES = ['log_base_beta', 'sus_after_1', 'sus_r2', 'sus_r3', 'log_titer_median', 'titer_gsd', 'titer_half_life_days', 'hill_slope', 'maternal_efficacy', 'p_symp_order1', 'p_symp_order2', 'p_symp_order3plus']
 # data (aggregates; see data/): 2-week RV-positive diarrhea proportion (%), its 95% interval, all-cause diarrhea (%), asymptomatic detection among non-diarrhea community controls (prev %, eff_n)
 D = dict(g=['<1', '1-4y', '5+y'], rvd=[3.2, 1.3, 0.2], lo=[1.9, 0.9, 0.1], hi=[5.4, 2.0, 0.3], dia=[10.5, 9.6, 0.8], ctl=[10.1, 3.7, 3.6], eff=[28, 78, 502])
+SENS = float(os.environ.get('ASYM_SENS', 1.0))   # EIA sensitivity for asymptomatic / low-shedding infection relative to PCR (1 = as the model counts them)
 GROUPS = [[0, 1], [2, 3], [4]]   # model canonical bins per data group: <1 = <6m + 6-11m; 1-4 = 12-23m + 24-35m (ages 1-3; 3-4 y fall in 36m+); 5+ = 36m+
 
 
@@ -33,7 +34,7 @@ def model_groups(ridge, lb):
     y, vp = R.steady(rg, S, lay, 1.0, 0.0); B = bin_stats(y, vp, ridge['spec']); out = []
     for g, ids in enumerate(GROUPS):
         n = sum(B[i]['n'] for i in ids); a = lambda k: sum(B[i][k] * B[i]['n'] for i in ids) / n; dia = D['dia'][g] / 100
-        sym2w = a('sym_inc') * 14.0; asym = max(a('det') - a('sym_pt'), 0.0) / (1 - dia)       # 2-week symptomatic proportion; detection among non-diarrhea people
+        sym2w = a('sym_inc') * 14.0; asym = SENS * max(a('det') - a('sym_pt'), 0.0) / (1 - dia)       # 2-week symptomatic proportion; detection among non-diarrhea people
         rvd = sym2w + max(dia - sym2w, 0) * asym                                                  # RV-positive diarrhea: attributable plus incidental detection among other-cause diarrhea
         out.append(dict(sym2w=sym2w, asym=asym, rvd=rvd, det=a('det'), all_inc=a('all_inc') * 365.25, sym_inc=a('sym_inc') * 365.25))
     return out
@@ -62,4 +63,4 @@ if __name__ == '__main__':
     F = [json.loads(l) for l in open(EXPS / '184_india_profile_likelihood_booster_ve/outputs/profile_fits.jsonl')]; t0 = time.time()
     if os.environ.get('ONE'): print(score_fit((0, F[int(os.environ['ONE'])])), time.time() - t0); sys.exit()
     with mp.get_context('spawn').Pool(int(os.environ.get('WORKERS', 8))) as pool: rows = pool.map(score_fit, list(enumerate(F)), chunksize=1)
-    T = pd.DataFrame(rows); T.to_csv(HERE / 'outputs/stage1_scores.csv', index=False); print(f'done {time.time() - t0:.0f}s'); print(T[['param', 'value', 'cohort_logp', 'll_new', 'll_rvd_5p', 'll_ctl_5p', 'symshare_5p', 'inf_ratio_lt1_5p']].round(3).to_string())
+    T = pd.DataFrame(rows); T.to_csv(HERE / ('outputs/stage1_scores.csv' if SENS == 1.0 else f'outputs/stage1_scores_sens{SENS}.csv'), index=False); print(f'done {time.time() - t0:.0f}s'); print(T[['param', 'value', 'cohort_logp', 'll_new', 'll_rvd_5p', 'll_ctl_5p', 'symshare_5p', 'inf_ratio_lt1_5p']].round(3).to_string())

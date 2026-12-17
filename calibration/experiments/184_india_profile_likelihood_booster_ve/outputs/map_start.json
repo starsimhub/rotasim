@@ -1,0 +1,34 @@
+{
+ "names": [
+  "log_base_beta",
+  "sus_after_1",
+  "sus_r2",
+  "sus_r3",
+  "log_titer_median",
+  "titer_gsd",
+  "titer_half_life_days",
+  "hill_slope",
+  "maternal_efficacy",
+  "p_symp_order1",
+  "p_symp_order2",
+  "p_symp_order3plus",
+  "course_take"
+ ],
+ "x": [
+  -2.8587002769168555,
+  0.944004336570062,
+  0.9977820420729943,
+  0.42833862377967624,
+  1.4175077007508567,
+  2.3132800621675633,
+  25.860004855738033,
+  3.0430134177896795,
+  0.5095948380568968,
+  0.4057551529972787,
+  0.17960788833768226,
+  0.1823880920977483,
+  0.687154311581474
+ ],
+ "logp": -274.4447396877852,
+ "source": "exp180 chain_flat.npz, step 2121 of ensemble 1 (interim 6126-step copy)"
+}

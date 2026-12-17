@@ -1,0 +1,54 @@
+MEXICO CITY BOOSTER HEADROOM (2036 under-2 symptomatic VE, 2035 booster, 12 fits: agebinned/infnum x noprior/prior x 3 seeds); median [min-max]
+
+pd1_bt1    m=0.43 take=pd1   fast : primary   49%  booster   55% [29-75]  incr    7  2045   99%  >=75% in 2036: 0/12  ever: 12/12 (median first year 2040.0)
+pd1_bt1    m=0.43 take=pd1   mid  : primary   40%  booster   45% [23-63]  incr    5  2045   77%  >=75% in 2036: 0/12  ever: 9/12 (median first year 2045.0)
+pd1_bt1    m=0.43 take=pd1   none : primary   27%  booster   29% [14-41]  incr    3  2045   30%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+pd1_bt1    m=0.43 take=pd1   slow : primary   32%  booster   36% [17-50]  incr    4  2045   43%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+pd1_bt1    m=1.0  take=pd1   fast : primary   61%  booster   66% [36-84]  incr    3  2045  100%  >=75% in 2036: 3/12  ever: 12/12 (median first year 2038.5)
+pd1_bt1    m=1.0  take=pd1   mid  : primary   50%  booster   53% [28-72]  incr    3  2045   89%  >=75% in 2036: 0/12  ever: 12/12 (median first year 2043.0)
+pd1_bt1    m=1.0  take=pd1   none : primary   33%  booster   35% [18-48]  incr    2  2045   35%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+pd1_bt1    m=1.0  take=pd1   slow : primary   39%  booster   42% [21-58]  incr    2  2045   49%  >=75% in 2036: 0/12  ever: 3/12 (median first year 2050.0)
+take06_05  m=0.43 take=0.5   fast : primary   18%  booster   29% [12-44]  incr   11  2045   73%  >=75% in 2036: 0/12  ever: 12/12 (median first year 2045.5)
+take06_05  m=0.43 take=0.5   mid  : primary   15%  booster   24% [10-37]  incr    9  2045   44%  >=75% in 2036: 0/12  ever: 3/12 (median first year 2049.0)
+take06_05  m=0.43 take=0.5   none : primary   10%  booster   15% [6-23]  incr    5  2045   16%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=0.43 take=0.5   slow : primary   12%  booster   19% [8-29]  incr    7  2045   24%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=0.43 take=0.6   fast : primary   22%  booster   32% [14-48]  incr   11  2045   79%  >=75% in 2036: 0/12  ever: 12/12 (median first year 2044.5)
+take06_05  m=0.43 take=0.6   mid  : primary   18%  booster   27% [12-40]  incr    9  2045   48%  >=75% in 2036: 0/12  ever: 4/12 (median first year 2047.0)
+take06_05  m=0.43 take=0.6   none : primary   12%  booster   17% [7-26]  incr    5  2045   18%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=0.43 take=0.6   slow : primary   15%  booster   21% [9-32]  incr    7  2045   26%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=1.0  take=0.5   fast : primary   21%  booster   32% [14-47]  incr   11  2045   78%  >=75% in 2036: 0/12  ever: 12/12 (median first year 2045.5)
+take06_05  m=1.0  take=0.5   mid  : primary   17%  booster   26% [11-40]  incr    9  2045   47%  >=75% in 2036: 0/12  ever: 3/12 (median first year 2048.0)
+take06_05  m=1.0  take=0.5   none : primary   12%  booster   17% [7-25]  incr    5  2045   18%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=1.0  take=0.5   slow : primary   14%  booster   21% [9-31]  incr    7  2045   26%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=1.0  take=0.6   fast : primary   26%  booster   36% [16-52]  incr   10  2045   84%  >=75% in 2036: 0/12  ever: 12/12 (median first year 2044.0)
+take06_05  m=1.0  take=0.6   mid  : primary   22%  booster   30% [13-44]  incr    8  2045   52%  >=75% in 2036: 0/12  ever: 6/12 (median first year 2047.5)
+take06_05  m=1.0  take=0.6   none : primary   15%  booster   19% [8-29]  incr    5  2045   20%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+take06_05  m=1.0  take=0.6   slow : primary   17%  booster   24% [10-35]  incr    6  2045   29%  >=75% in 2036: 0/12  ever: 0/12 (median first year nan)
+
+BY STRUCTURE (take 0.6, m 0.43)
+  agebinned  fast : booster 21% [14-28]
+  infnum     fast : booster 43% [37-48]
+  agebinned  mid  : booster 16% [12-20]
+  infnum     mid  : booster 37% [34-40]
+  agebinned  none : booster 10% [7-12]
+  infnum     none : booster 24% [23-26]
+  agebinned  slow : booster 12% [9-15]
+  infnum     slow : booster 30% [28-32]
+
+NO-PRIOR FITS ONLY (primary set), take 0.6, m 0.43
+  fast : booster 26% [14-38], primary 17%
+  mid  : booster 23% [12-34], primary 15%
+  none : booster 15% [7-23], primary 11%
+  slow : booster 18% [9-29], primary 13%
+
+ANCHOR: direct VE of any symptomatic RV over 4.4-12 months vs course take (trial: 70%, CI 46-84), median [min-max] over fits
+  m=0.43 take=0.4: ve_det 14% [4-21]  ve_sev 7%  (n=12)
+  m=0.43 take=0.5: ve_det 18% [6-27]  ve_sev 10%  (n=12)
+  m=0.43 take=0.6: ve_det 21% [7-32]  ve_sev 12%  (n=12)
+  m=0.43 take=0.7: ve_det 26% [9-38]  ve_sev 15%  (n=12)
+  m=0.43 take=0.8: ve_det 30% [12-44]  ve_sev 18%  (n=12)
+  m=0.43 take=0.9: ve_det 36% [15-51]  ve_sev 22%  (n=12)
+  m=1.0 take=0.6: ve_det 20% [7-33]  ve_sev 10%  (n=6)
+  m=1.0 take=0.8: ve_det 28% [12-45]  ve_sev 15%  (n=6)
+  m=1.0 take=0.9: ve_det 33% [15-51]  ve_sev 18%  (n=6)
+  m=1.0 take=1.0: ve_det 43% [25-61]  ve_sev 27%  (n=6)

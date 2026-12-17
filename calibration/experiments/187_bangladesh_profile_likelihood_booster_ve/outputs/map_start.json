@@ -1,0 +1,34 @@
+{
+ "names": [
+  "log_base_beta",
+  "sus_after_1",
+  "sus_r2",
+  "sus_r3",
+  "log_titer_median",
+  "titer_gsd",
+  "titer_half_life_days",
+  "hill_slope",
+  "maternal_efficacy",
+  "p_symp_order1",
+  "p_symp_order2",
+  "p_symp_order3plus",
+  "course_take"
+ ],
+ "x": [
+  -2.8712133924977614,
+  0.9649339382755612,
+  0.6441589836214953,
+  0.8885379731065673,
+  1.457026942045779,
+  1.438784948272294,
+  27.55339033679859,
+  4.299893861441506,
+  0.5002225592547328,
+  0.2594127955514721,
+  0.8873754086472518,
+  0.2660378567563466,
+  0.9851707551703421
+ ],
+ "logp": -206.191406860506,
+ "source": "exp182 chain_bangladesh_flat.npz best sample (take free, 0.985)"
+}

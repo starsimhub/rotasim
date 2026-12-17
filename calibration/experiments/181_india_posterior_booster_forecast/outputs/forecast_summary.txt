@@ -1,0 +1,13 @@
+2036 fast: n=60; booster VE median 89% 50% [87, 95] 90% [77, 98]; share >=75%: 97%; primary only median 67% 90% [47, 78]; increment median 24
+2036 slow: n=60; booster VE median 78% 50% [73, 86] 90% [58, 93]; share >=75%: 68%; primary only median 45% 90% [31, 53]; increment median 36
+2036 none: n=60; booster VE median 75% 50% [68, 82] 90% [52, 91]; share >=75%: 47%; primary only median 41% 90% [29, 49]; increment median 35
+2045 fast: n=60; booster VE median 100% 50% [100, 100] 90% [100, 100]; share >=75%: 100%; primary only median 83% 90% [61, 96]; increment median 17
+2045 slow: n=60; booster VE median 81% 50% [74, 87] 90% [67, 95]; share >=75%: 70%; primary only median 46% 90% [31, 55]; increment median 34
+2045 none: n=60; booster VE median 73% 50% [67, 78] 90% [60, 86]; share >=75%: 43%; primary only median 41% 90% [29, 49]; increment median 32
+
+Spearman rank correlation of 2036 booster VE with sampled parameter (60 draws):
+  fast: log_base_beta +0.74, sus_after_1 -0.73, p_symp_order2 +0.53, sus_r2 -0.51, titer_half_life_days +0.32, titer_gsd +0.31
+  slow: log_base_beta +0.80, sus_r2 -0.66, sus_after_1 -0.59, p_symp_order2 +0.49, sus_r3 -0.38, titer_gsd +0.29
+  none: log_base_beta +0.77, sus_r2 -0.68, sus_after_1 -0.57, p_symp_order2 +0.49, sus_r3 -0.35, hill_slope -0.28
+
+fast-decline decay constant k: median 0.026, max 0.048 (bound 0.5); sse median 0.29, max 0.61
