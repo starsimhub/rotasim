@@ -1,0 +1,3 @@
+outputs/**/result.npz
+__pycache__/
+.venv/
