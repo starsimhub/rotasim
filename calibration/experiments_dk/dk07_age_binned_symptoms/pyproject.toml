@@ -1,0 +1,20 @@
+[project]
+name = "dk01-india-cohort-smc-slice"
+version = "0.1.0"
+description = "Tempered SMC with ensemble slice moves on the exp180 India cohort likelihood (runs locally and on Coiled)"
+requires-python = "==3.13.*"
+# Versions pinned to the rotasim env the likelihood was checked in (Python 3.13.3), so the laptop and the Coiled
+# VMs run the same numerics. coiled/adlfs/azure-identity are main dependencies: Coiled's package sync skips groups.
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "pandas==3.1.2",
+    "sciris==3.7.0",
+    "matplotlib==3.11.2",
+    "coiled==1.135.6",
+    "adlfs",
+    "azure-identity",
+]
+
+[tool.uv]
+package = false
