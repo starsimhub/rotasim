@@ -12,4 +12,4 @@ uv run python launch.py collect --run dk07-n20k-r23 --only 2,3 --container $C --
 mkdir -p outputs/dk07-pooled; for f in outputs/dk07-n20k/r0* outputs/dk07-n20k-r23/r0*; do ln -sfn "../$(basename $(dirname $f))/$(basename $f)" outputs/dk07-pooled/$(basename $f); done
 uv run python analyze.py outputs/dk07-pooled
 PYTHONDONTWRITEBYTECODE=1 uv run python figures.py outputs/dk07-pooled
-uv run python compare_models.py   # needs dk04-dk06's outputs/ppc_summary.json and ppc_draws.npz
+(cd .. && uv run --project dk04_india_cohort_corrected_targets python compare_models.py)   # track-level comparison of dk04-dk07

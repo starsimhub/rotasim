@@ -17,6 +17,10 @@ her diagnostics.
 - Experiments here use the `dk` prefix, so they never collide with the numbered experiments in Alicia's track
   (`../experiments/`). Her track is read, never edited.
 
+**Super summary:** [SUPER_SUMMARY.md](SUPER_SUMMARY.md): the whole track for a reader new to it, including the
+dk04–dk07 model comparison ([figures/model_structures.png](figures/model_structures.png),
+[figures/model_comparison.png](figures/model_comparison.png)).
+
 ## Status
 
 <!-- status:begin -->

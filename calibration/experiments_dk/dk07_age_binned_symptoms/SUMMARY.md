@@ -12,8 +12,8 @@ dk04 closed, by Dan Klein's choice (all four in parallel).
 - Produced:
   - all of that: runs `dk07-n20k` and `dk07-n20k-r23`, pooled in `outputs/dk07-pooled/`;
   - `posterior_thinned.npz`, `ppc_draws.npz` and `ppc_summary.json`;
-  - `compare_models.py` with `outputs/model_comparison.json`;
-  - four figures.
+  - three figures here, and the cross-model comparison at the track level (`../compare_models.py`, which draws
+    `../figures/model_comparison.png` and `../figures/model_structures.png`; moved there 2026-12-17).
 - The definition was taken from her code: `p_symp_of_age_months` in exp57 `cohort_model.py`, also in exp89/94/102.
 - A first cluster for replicates 3–4 never started: Azure's spot quota is 600 cores in westus2, and we were at 576.
   It ran once dk01 was paused. Nothing was lost.
@@ -74,7 +74,7 @@ infection-order structure, and how does it compare with the two smaller age mech
 
 ![Model comparison. Left: log evidence relative to dk04 for each replicate. dk05 and dk06 sit about 2.2–2.3 above dk04,
 dk07 about 7.3 above, and each model's four replicates overlap. Right: posterior predictive incidence by age for
-dk04–dk07 against the data. Only dk07 (solid) reaches the 6–11-month peak and the lower 12–23-month value](figures/model_comparison.png)
+dk04–dk07 against the data. Only dk07 (solid) reaches the 6–11-month peak and the lower 12–23-month value](../figures/model_comparison.png)
 
 ![Posterior predictive check for dk07. Incidence by age: model 0.42, 1.74 and 0.59 per 100 person-months against data
 of 0.40, 1.71 and 0.61, all inside the model's intervals. Repeat (0.09 against 0.14), VE (0.35 against 0.355) and first
