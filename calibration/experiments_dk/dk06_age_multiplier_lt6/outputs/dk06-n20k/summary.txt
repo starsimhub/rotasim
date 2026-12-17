@@ -1,0 +1,24 @@
+4 SMC replicates: r00_n20000_s30 (7 stages, 12666k runs, logZ -280.91, logL max -269.41), r01_n20000_s30 (7 stages, 12666k runs, logZ -280.87, logL max -269.30), r02_n20000_s30 (7 stages, 12664k runs, logZ -280.87, logL max -269.36), r03_n20000_s30 (7 stages, 12672k runs, logZ -280.92, logL max -269.43)
+
+param                        SMC 5/50/95 (pooled)   w90  Rhat | replicate medians
+---------------------------------------------------------------------------------
+log_base_beta            -2.450   -1.479   -0.873  0.33  1.00 | -1.483 -1.480 -1.470 -1.481
+sus_after_1               0.260    0.650    0.964  0.78  1.00 | 0.650 0.652 0.652 0.648
+sus_r2                    0.017    0.265    0.872  0.85  1.00 | 0.266 0.266 0.265 0.263
+sus_r3                    0.024    0.340    0.911  0.89  1.00 | 0.339 0.333 0.343 0.347
+log_maternal_mean_days    2.003    2.514    3.281  0.32  1.00 | 2.513 2.523 2.507 2.511
+p_symp_order1             0.303    0.463    0.669  0.37  1.00 | 0.464 0.463 0.463 0.462
+p_symp_order2             0.063    0.360    0.865  0.80  1.00 | 0.362 0.361 0.356 0.362
+p_symp_order3plus         0.038    0.411    0.925  0.89  1.00 | 0.412 0.411 0.413 0.409
+symp_mult_lt6             0.162    0.367    0.730  0.28  1.00 | 0.367 0.368 0.363 0.371
+course_take               0.420    0.601    0.819  0.57  1.00 | 0.601 0.600 0.601 0.601
+
+largest posterior correlations (SMC pooled):
+  log_base_beta          sus_r2                 -0.57
+  sus_after_1            p_symp_order2          -0.52
+  p_symp_order2          course_take            +0.48
+  p_symp_order1          course_take            -0.33
+  log_base_beta          sus_r3                 -0.32
+  log_base_beta          p_symp_order1          -0.28
+  log_base_beta          sus_after_1            -0.25
+  sus_r2                 sus_r3                 -0.22

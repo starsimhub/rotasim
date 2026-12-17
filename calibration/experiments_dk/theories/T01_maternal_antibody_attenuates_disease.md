@@ -1,6 +1,6 @@
 # T01 — Maternal antibody softens disease rather than only blocking infection
 
-**Status:** live
+**Status:** live (weakly supported; not needed once symptoms depend on age)
 **Class:** structure
 **Explains:** the flat symptomatic incidence by age in the India cohort (share of the incidence rate that falls under
 6 months: model about 31%, data 15% on Alicia's targets; dk03 Observation 5, re-triaged in dk04), together with the
@@ -41,4 +41,13 @@ plausible but untested in this model.
 **Belief:** not set
 **Evidence:** dk03 lever analysis (2026-12-16); Alicia's sweep: never tried in her track (maternal antibody reduces
 only susceptibility in the ABM, `rotasim/immunity.py`).
-**Tested by:** dk05_maternal_attenuates_symptoms
+**Tested by:** dk05_maternal_attenuates_symptoms (2026-12-17); proposed next: dk07 plus dk05's maternal parameters
+
+**Results (2026-12-17):**
+- dk05: +2.2 log evidence over dk04. Steps scored:
+  - step 3 held: maternal duration lengthens from 14 to 104 days once protection can be partial;
+  - the prediction held in direction but not size: under-6 incidence falls from 0.88 to 0.71, against data of 0.40;
+  - `p_symp_order2` stays above `p_symp_order1` (0.41 against 0.38);
+  - the symptom-reduction parameter is barely informed (contraction 0.03).
+- It cannot touch the 6–11-month peak, which carries most of the misfit on the corrected targets (dk04).
+- It ties with dk06's generic age multiplier (−281.00 against −280.89), and both trail dk07's age bands by about 5.

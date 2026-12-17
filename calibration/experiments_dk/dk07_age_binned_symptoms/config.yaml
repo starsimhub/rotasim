@@ -1,0 +1,11 @@
+# dk07_age_binned_symptoms settings (recorded at close, 2026-12-17; passed as launch.py arguments, see run.sh and jobs.jsonl)
+target: target.py                # model/fast.py 'eq' mode; data/constants/parameters in model/constants.py
+incidence_targets: Alicia's logged (5,1264) (23,1348) (16,2629) cases, person-months
+maternal: one parameter, log_maternal_mean_days, uniform on log 7 to log 400 days
+added_parameters: p_symp_lt6, p_symp_6_11, p_symp_12plus [0,1] replace p_symp_order1-3
+sampler: tempered SMC with ensemble slice moves (smc_slice.py)
+replicates: 4                    # seeds [20261216, replicate]
+particles: 20000
+max_sweeps: 30
+ess_frac: 0.5
+compute: {vm: Standard_F32als_v7, processes: 32, spot_policy: spot, max_retries: 12, region: westus2}

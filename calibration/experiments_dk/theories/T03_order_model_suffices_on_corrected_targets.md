@@ -1,6 +1,6 @@
 # T03 — Once the incidence targets are corrected, the infection-order model is adequate
 
-**Status:** live
+**Status:** refuted
 **Class:** observation
 **Explains:** part of dk03's misfit could come from the wrong person-time (local file 1,095 / 1,305 / 1,056 against
 Alicia's 1,264 / 1,348 / 2,629 person-months).
@@ -22,4 +22,8 @@ Alicia's 1,264 / 1,348 / 2,629 person-months).
 **Proposed belief:** 0.1
 **Belief:** not set
 **Evidence:** triage 2026-12-16.
-**Tested by:** dk04_india_cohort_corrected_targets
+**Tested by:** dk04_india_cohort_corrected_targets (2026-12-17)
+
+**Result (2026-12-17):** refuted by dk04. Shape test p = 0.004, with incidence 0.88 / 0.88 / 0.77 against
+0.40 / 1.71 / 0.61; the 6–11-month peak is the main miss. Every step of the chain held, and the prediction that
+refutes the theory came true.

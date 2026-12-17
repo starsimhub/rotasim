@@ -1,6 +1,6 @@
 # T02 — P(symptomatic) depends on age beyond infection order
 
-**Status:** live
+**Status:** supported
 **Class:** structure
 **Explains:** the flat symptomatic incidence by age (as T01), without a maternal mechanism.
 **Reasoning:**
@@ -30,4 +30,14 @@ P(symptomatic) by age band only (Alicia's age_binned).
 **Proposed belief:** 0.35
 **Belief:** not set
 **Evidence:** Alicia exp59, exp122, exp39/46/47 (only p_symp by age moves both bins); exp145.
-**Tested by:** dk06_age_multiplier_lt6, dk07_age_binned_symptoms
+**Tested by:** dk06_age_multiplier_lt6, dk07_age_binned_symptoms (2026-12-17)
+
+**Results (2026-12-17):**
+- dk06: the multiplier under 6 months is 0.37 [0.16–0.73], +2.3 over dk04; `p_symp_order2` falls below
+  `p_symp_order1`; maternal duration stays short. Every directional prediction held; the evidence gain was below
+  the +3 predicted.
+- dk07 (Alicia's age bands): +7.3 over dk04, with posterior predictive incidence 0.42 / 1.74 / 0.59 against
+  0.40 / 1.71 / 0.61 (shape p = 0.62).
+  - P(symptomatic) is 0.19 under 6 m, 0.82 at 6–11 m and 0.31 from 12 m, for every order.
+  - Steps 2–4 held, and step 4's point-fit result (+9) reproduces as +7.3 with converged posteriors.
+- Caveat: p_symp_6_11 presses toward 1. Check the 6–11-month data and detection before reading it as biology.

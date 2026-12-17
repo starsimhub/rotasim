@@ -1,0 +1,67 @@
+{
+ "dk04": {
+  "label": "infection order only",
+  "log_evidence_mean": -283.1934526344297,
+  "log_evidence_range": [
+   -283.21034377969744,
+   -283.17713433639096
+  ],
+  "delta_vs_dk04": 0.0,
+  "ppc_p_chisq_3bins": 0.004,
+  "ir_model_median": [
+   0.8813856698581138,
+   0.8837726609826346,
+   0.7712114830405898
+  ]
+ },
+ "dk05": {
+  "label": "+ maternal antibody softens disease",
+  "log_evidence_mean": -280.99686552201473,
+  "log_evidence_range": [
+   -281.02627264807154,
+   -280.9709769864105
+  ],
+  "delta_vs_dk04": 2.1965871124149885,
+  "ppc_p_chisq_3bins": 0.004,
+  "ir_model_median": [
+   0.713086217596927,
+   0.8563000814781875,
+   0.7850628902993735
+  ]
+ },
+ "dk06": {
+  "label": "+ symptom multiplier under 6 m",
+  "log_evidence_mean": -280.894341294263,
+  "log_evidence_range": [
+   -280.9235774476926,
+   -280.87189681330847
+  ],
+  "delta_vs_dk04": 2.2991113401667462,
+  "ppc_p_chisq_3bins": 0.042,
+  "ir_model_median": [
+   0.4057769887993222,
+   1.0332956094241759,
+   0.8382351685525571
+  ]
+ },
+ "dk07": {
+  "label": "symptoms by age band (Alicia's)",
+  "log_evidence_mean": -275.8779265613515,
+  "log_evidence_range": [
+   -275.90343234250724,
+   -275.8569172881595
+  ],
+  "delta_vs_dk04": 7.3155260730782175,
+  "ppc_p_chisq_3bins": 0.619,
+  "ir_model_median": [
+   0.4202081969450694,
+   1.7367561278153771,
+   0.594389547495472
+  ]
+ },
+ "ir_observed": [
+  0.39556962025316456,
+  1.7062314540059347,
+  0.6085964244960061
+ ]
+}

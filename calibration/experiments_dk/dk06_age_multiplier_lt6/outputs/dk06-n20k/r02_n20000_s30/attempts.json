@@ -1,0 +1,22 @@
+[
+ {
+  "time": "2026-12-17T00:29:16Z",
+  "host": "coiled-dask-idm-coifd-2586111-worker-spot4R2MY8",
+  "vm": {
+   "vmSize": "Standard_F32als_v7",
+   "priority": "Spot",
+   "location": "westus2",
+   "zone": ""
+  },
+  "processes": 32,
+  "python": "3.13.3",
+  "env": {
+   "GLIBC_TUNABLES": "glibc.malloc.mmap_threshold=33554432:glibc.malloc.trim_threshold=4294967296:glibc.malloc.top_pad=268435456",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "NUMEXPR_NUM_THREADS": null
+  }
+ }
+]
