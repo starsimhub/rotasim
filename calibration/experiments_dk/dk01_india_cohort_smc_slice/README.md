@@ -31,6 +31,13 @@ Not the question: whether the intervals get narrower. If the likelihood really i
 
 ## Target (identical to exp180's flat prior)
 
+> **Correction (2026-12-16):** not identical. The likelihood code and bounds are exp180's, but `target.py` read the
+> incidence targets from a stale local file (person-time 1,095 / 1,305 / 1,056 person-months) where exp180 used
+> 1,264 / 1,348 / 2,629. With exp180's targets this code reproduces her exp148 log-likelihoods to 0.002; with the
+> stale file it is 3.4–3.8 lower. dk01's comparison with exp180 is therefore confounded by the data as well as the
+> sampler. dk04 onward use her targets. The check that 'reproduced exp180' (−278.97 / −278.76 / −278.77) compared
+> against a reference reading the same stale file, so it could not catch this.
+
 `target.py`: exp148's `composite_logL` (Poisson symptomatic IR in 3 age bins, binomial repeat fraction, censored
 first-infection times, Gaussian TN direct-VE anchor, the N(0.5, 0.25) course-take prior inside the worker), uniform
 on exp180's bounds (13 parameters), non-finite or <= -1e5 values -> -inf. Deterministic ODEs (no simulation noise).

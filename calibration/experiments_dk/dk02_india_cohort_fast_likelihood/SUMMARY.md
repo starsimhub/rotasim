@@ -5,6 +5,12 @@
 **Uses:** `180_india_cohort_mcmc` (bounds, 600 posterior draws), `54_india_ode_approximation` and
 `55_india_age_structured_ode` (phase-1 model), `dk01_india_cohort_smc_slice` (`target.py`, the reference wrapper).
 
+> **Correction (2026-12-16, after closing):** the reference this study compared against (`ref.py`, via dk01's
+> `target.py`) read the incidence targets from a stale local file (person-time 1,095 / 1,305 / 1,056 person-months;
+> Alicia's runs used 1,264 / 1,348 / 2,629). Every comparison here is between two codes on the same data, so the
+> parity, the speed-up and the equilibrium correction stand. Absolute log-likelihoods are 3.4–3.8 lower than her
+> runs' at the exp148 fits. dk04 onward use her targets.
+
 **Requested and produced.** Dan asked whether the model behind exp180's likelihood could be made much faster
 by solving the phase-1 endemic equilibrium directly (and whether Starsim v4's built-in equilibrium solver could do
 it), by solving the phase-2 cohort in closed form, and by porting to numpy or JAX. Produced: `fast.py`

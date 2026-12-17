@@ -149,8 +149,8 @@ for k, bn in enumerate(B.IR_BINS):
     ax.errorbar(k + 0.18, obs[k], yerr=[[obs[k] - lo_ci], [hi_ci - obs[k]]], fmt="s", color=ORANGE, ms=4, lw=1.2)
 ax.set_xticks(range(3))
 ax.set_xticklabels(B.IR_BINS)
-ax.set_ylabel("symptomatic incidence per 100 child-years")
-ax.set_title("incidence by age", fontsize=8.5, color=INK, loc="left")
+ax.set_ylabel("symptomatic incidence per 100 person-months")
+ax.set_title("incidence by age (stale targets: see Corrections)", fontsize=8.5, color=INK, loc="left")
 ax.set_xlim(-0.5, 2.6)
 
 ax = axes[1]

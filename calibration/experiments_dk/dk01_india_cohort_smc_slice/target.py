@@ -1,4 +1,7 @@
-"""The exp180 target, unchanged: exp148's India (Vellore/TN) cohort composite log-likelihood with exp180's flat
+"""CORRECTION (2026-12-16): not exp180's target after all. The incidence targets come from a stale local file
+(person-time 1,095 / 1,305 / 1,056; exp180 used 1,264 / 1,348 / 2,629); see dk01 README. Original docstring:
+
+The exp180 target, unchanged: exp148's India (Vellore/TN) cohort composite log-likelihood with exp180's flat
 prior (uniform on exp180's bounds, including exp180's widened log_base_beta bound and the course-take floor).
 
 What is the same as exp180 (../../experiments/180_india_cohort_mcmc/mcmc.py, `logp(x, 'flat')`):

@@ -13,7 +13,7 @@ maternal parameters piling at their bounds.
    the titer curve; infants infected after it ends are as likely to be symptomatic as any first infection.
    [code: `54_india_ode_approximation/ode_model.py` `maternal_mean_duration_days`; dk02 `fast.py` `cohort_generator`]
 3. Lengthening maternal protection would lower under-6-month incidence but also delays first infection, which the
-   data rule out, so the fit shortens it to the floor of the box (about 27 days). [map: maternal parameters →
+   data rule out, so the fit shortens it to the floor of the box (about 25 days). [map: maternal parameters →
    ratio 6–11/<6 +0.3 to +0.44, first infection by 6 m −0.26 to −0.29; dk03 posterior duration 30–62 days]
 4. With no age lever on symptoms, the fit makes second infections more symptomatic than first ones (p_symp_order2
    near 1, above p_symp_order1), since second infections are older on average. [map: p_symp_order2 → ratio +0.42 in

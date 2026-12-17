@@ -1,5 +1,9 @@
 # dk03 — India cohort posterior on the corrected, 186x-faster likelihood (tempered SMC, ensemble slice)
 
+> **Corrections (2026-12-16, after the run):** the speed-up over 1,800 parity draws is 174x, not 186x (dk02's
+> SUMMARY, Observation 7), and this experiment's incidence targets came from a stale local file (see SUMMARY,
+> Corrections). The README is otherwise the pre-registration as written.
+
 **Parent:** `dk02_india_cohort_fast_likelihood`
 **Uses:** `dk01_india_cohort_smc_slice` (sampler, runner, launcher)
 **From Alicia's track:** `../experiments/180_india_cohort_mcmc` (bounds, and its samples for comparison)

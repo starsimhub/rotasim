@@ -5,6 +5,26 @@
 **Uses:** `dk01_india_cohort_smc_slice` (sampler, runner, launcher), `180_india_cohort_mcmc` (bounds, and its
 samples for comparison).
 
+> **Corrections (2026-12-16, written after this SUMMARY was committed; the original text is kept, with markers).**
+>
+> 1. **Wrong incidence data.** This fit read a stale local file, `calibration/maled_data/ir_by_age_symp_india.csv`,
+>    whose person-time is 1,095 / 1,305 / 1,056 person-months. All of Alicia's India runs, exp180 included, used
+>    1,264 / 1,348 / 2,629, and her exp148 log-likelihoods reproduce with hers to 0.002 (dk04 README). The observed
+>    incidence is therefore 0.40 / 1.71 / 0.61, a peak at 6–11 months, not 0.46 / 1.76 / 1.52.
+>    - Everything below that depends on the incidence target is for the wrong data: the posterior, the Learning table,
+>      the posterior predictive check, Observations 3–6, the log evidence and the Acceptance.
+>    - What still stands is data-independent: four independent replicates agree (R-hat 1.00, log evidence within
+>      0.05), the sampler recovers from spot evictions, and the cost per fit.
+>    - The corrected refit is dk04.
+> 2. **Observation 3 and the third Result bullet are withdrawn.** They attributed dk03's differences from exp180
+>    (mass at `sus_r2` ≈ 0, `p_symp_order2` near 1) to exp180's sampler. But dk03 and exp180 also used different
+>    incidence data. The stale file's 12–23-month incidence is 2.5× too high, which alone pushes `p_symp_order2` up.
+>    The comparison is confounded.
+> 3. **Units.** Incidence is per 100 **person-months**, not per 100 child-years (marked below, and in `figures/ppc.png`).
+> 4. **Maternal floor.** The five-parameter maternal box cannot produce a mean duration below about 25 days (the
+>    exp54 formula at the box's corner). That is the floor the bound-piling in Observation 4 pressed on. dk04 replaces
+>    the five parameters with one duration (see dk04's README and `../theories/T01_maternal_antibody_attenuates_disease.md`).
+
 **Requested and produced.** The README asked for four independent replicates of tempered SMC with ensemble slice
 moves on dk02's corrected (`eq`) likelihood, 20,000 particles each, compared with each other and with exp180.
 All four were produced, along with:
@@ -25,7 +45,7 @@ a ridge give a posterior that independent runs reproduce, and is that posterior 
   −287.60 and −287.58, a spread of 0.05.
 - **Still wide:** `sus_r2`, `sus_r3`, `p_symp_order3plus`, `titer_gsd` and `hill_slope` keep 86–90% of their prior
   range at 90% width, and contract by 0.00–0.10 from the flat prior.
-- **Not exp180's posterior:** several marginals differ from exp180's in directions the target change cannot explain.
+- **[Withdrawn: see Correction 2]** ~~**Not exp180's posterior:**~~ several marginals differ from exp180's in directions the target change cannot explain.
   `P(sus_r2 < 0.1)` is 0.23 against exp180's 0.08, and `P(p_symp_order2 > 0.8)` is 0.34 against 0.08.
 
 So the width Alicia asked about belongs to the data. The shape of exp180's posterior also reflected where its walkers
@@ -72,7 +92,7 @@ flat in titer_gsd, where exp180 favours low values. log_titer_median, titer_half
 at their lower bounds in both](figures/marginals.png)
 
 ![Posterior predictive check at 1,000 pooled draws against every likelihood term. The model's symptomatic incidence
-is flat across the three age bins (medians 1.00, 1.16, 1.06 per 100 child-years), while the data rise from 0.46 to
+is flat across the three age bins (medians 1.00, 1.16, 1.06 per 100 person-months [corrected; first written "child-years"]), while the data rise from 0.46 to
 1.76 and 1.52. The repeat fraction (model median 0.10 against 9/65 = 0.14) and the VE (model median 0.34 against
 0.355) sit inside the data's 95% intervals. The share with a first infection by 6, 12, 18 and 24 months (model
 0.087, 0.186, 0.254, 0.314; observed Kaplan–Meier 0.071, 0.204, 0.265, 0.278, with Greenwood 95% intervals) overlaps
@@ -102,7 +122,7 @@ p_symp_order3plus shows no ridge (+0.02): where sus_r3 is near 0, p_symp_order3p
    `hill_slope`, `sus_r3`, `p_symp_order3plus` and `sus_r2` (contraction 0.00–0.10).
    - Three are well determined: `log_base_beta`, `log_titer_median` and `titer_half_life_days` (0.83–0.89).
    - Tighter intervals for the rest would need new data or informative priors, not more sampling.
-3. **exp180's shape was partly where its walkers got stuck.** Against exp180, dk03 moves mass toward `sus_r2` ≈ 0,
+3. **[Withdrawn: see Correction 2]** ~~**exp180's shape was partly where its walkers got stuck.**~~ Against exp180, dk03 moves mass toward `sus_r2` ≈ 0,
    `p_symp_order2` ≈ 1 and higher `p_symp_order1` (figure 2).
    - The target change works the other way at small `sus_r2`: dk02 found the corrected likelihood up to 0.37 lower
      there, so the correction alone would move mass away from it.
@@ -112,7 +132,7 @@ p_symp_order3plus shows no ridge (+0.02): where sus_r3 is near 0, p_symp_order3p
    (5% of draws in the bottom 2%).
    - Where a bound has no biological basis, it is setting part of the answer.
 5. **The symptomatic incidence by age is a misfit** (figure 3). The posterior predicts a nearly flat age profile:
-   1.00, 1.16 and 1.06 per 100 child-years at under 6, 6–11 and 12–23 months. The data rise: 0.46 (5 cases),
+   1.00, 1.16 and 1.06 per 100 person-months [corrected; first written "child-years"] at under 6, 6–11 and 12–23 months. The data rise: 0.46 (5 cases),
    1.76 (23) and 1.52 (16).
    - Posterior predictive tail probabilities are 0.057 at under 6 months (too few observed) and 0.065 at 6–11
      months (too many).
@@ -136,6 +156,8 @@ p_symp_order3plus shows no ridge (+0.02): where sus_r3 is near 0, p_symp_order3p
 
 ## Acceptance
 
+**[Superseded: see Correction 1. Use dk04 instead.]**
+
 Usable downstream as the India cohort posterior under this model structure, with two caveats:
 - the bound-piling in observation 4;
 - the incidence-by-age misfit in observation 5.
@@ -147,7 +169,7 @@ first one on this likelihood that can be compared with other structures by Bayes
 ## Next
 
 Why does the model's symptomatic incidence by age stay flat when the data rise from 0.46 to 1.76 per 100
-child-years, while the age at first infection fits? — `misfit-diagnosis`.
+person-months [corrected; first written "child-years"], while the age at first infection fits? — `misfit-diagnosis`.
 Alternative: refit with the lower bounds on `maternal_efficacy`, `log_titer_median` and `titer_half_life_days`
 relaxed, where literature allows.
 

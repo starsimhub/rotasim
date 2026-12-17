@@ -34,7 +34,7 @@ targets and is the baseline that dk05–dk07 are compared with by Bayes factor.
    `model/constants.py`. Pending her confirmation (2026-12-17); if she corrects them, this experiment is rerun.
 2. **One maternal parameter.** The model reads the five titer parameters only through
    `maternal_mean_duration_days` (exp54), and `titer_gsd` not at all. They are replaced by `log_maternal_mean_days`,
-   uniform on log 7 to log 400 days. The old box could not go below 27 days, the floor dk03's posterior pressed on.
+   uniform on log 7 to log 400 days. The old box could not go below about 25 days, the floor dk03's posterior pressed on.
    The fit has 9 parameters: log_base_beta, sus_after_1, sus_r2, sus_r3, log_maternal_mean_days, p_symp_order1–3,
    course_take. Other bounds as exp180.
 3. **Own code:** the model modules (exp54 `ode_model.py`, exp55 `ode_model_age.py`, exp148

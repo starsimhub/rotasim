@@ -70,7 +70,7 @@ PARAM_NAMES = ["log_base_beta", "sus_after_1", "sus_r2", "sus_r3", "log_maternal
                "p_symp_order1", "p_symp_order2", "p_symp_order3plus"]
 BOUNDS = [(np.log(0.05), np.log(6.0)),        # exp180's widened base_beta bound
           (0.1, 1.0), (0.0, 1.0), (0.0, 1.0),
-          (np.log(7.0), np.log(400.0)),       # maternal mean duration, days (the old 5-parameter box spanned 27-400)
+          (np.log(7.0), np.log(400.0)),       # maternal mean duration, days (the old 5-parameter box spanned about 25-400)
           (0.0, 1.0), (0.0, 1.0), (0.0, 1.0)]
 NAMES = PARAM_NAMES + ["course_take"]
 LO = np.array([b[0] for b in BOUNDS] + [T_FLOOR])
