@@ -47,7 +47,8 @@ first infection.
 
 ## Plan
 
-2 replicates × 20,000 particles on Coiled spot; posterior predictive check as dk04; Bayes factor against dk04.
+4 replicates × 20,000 particles on Coiled spot (planned as 2; raised to 4 at Dan's request before results:
+replicates 1–2 as run `dk05-n20k`, 3–4 as `dk05-n20k-r23`); posterior predictive check as dk04; Bayes factor against dk04.
 
 ## Implementation notes
 

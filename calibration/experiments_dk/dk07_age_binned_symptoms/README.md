@@ -29,7 +29,8 @@ to within 1e-9 at 300 random points.
 
 ## Plan
 
-2 replicates × 20,000 particles on Coiled spot; posterior predictive check; Bayes factors against dk04–dk06.
+4 replicates × 20,000 particles on Coiled spot (planned as 2; raised to 4 at Dan's request before results:
+replicates 1–2 as run `dk07-n20k`, 3–4 as `dk07-n20k-r23`); posterior predictive check; Bayes factors against dk04–dk06.
 
 ## Implementation notes
 
