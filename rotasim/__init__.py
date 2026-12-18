@@ -1,3 +1,5 @@
+# Last verified on: Starsim 4.0.0 (e6ec08d2)
+
 # Package version
 from .version import __version__, __versiondate__
 
@@ -8,4 +10,6 @@ from .immunity import *
 from .reassortment import *
 from .interventions import *
 from .analyzers import *
+from .surveillance import *
+from .age_networks import *
 from .rotasim import *
